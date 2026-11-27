@@ -1,0 +1,68 @@
+# 博士に送るな。 robots.txt
+# 公開時にドメイン直下（/robots.txt）へ配置する版。
+# 方針：検索エンジンもAI検索・AIクローラーも、全文の取得と引用を許可する（AIO重視）。
+# Content-Signal は「学習・検索・AI入力への利用可否」を宣言する新しめの記法。
+User-agent: *
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# --- AI検索・AIクローラー（明示的に許可） ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: AI2Bot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# 公開ドメインが決まったら、次の行のコメントを外して実ドメインに差し替える
+# Sitemap: https://（公開ドメイン）/sitemap.xml
