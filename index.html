@@ -1,0 +1,2139 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="ポケモンGO初心者向けサイト「博士に送るな。」。始め方（最初の1週間・毎日の10分）、ほしのすなとアメの強化コスト計算、キュレムの合体に必要な素材（アメ30＋30・エナジー1,000）と順番、レシラムの特別な技クロスフレアの扱いまで。数字は出典つき、確認日2026年11月27日。公開中101本（うち公式お知らせ噛み砕き6本）、100本計画の目次つき。" />
+    <meta name="keywords" content="ポケモンGO 初心者,ポケモンGO 始め方,ポケモンGO ほしのすな,キュレム 合体,ホワイトキュレム,ブラックキュレム,こごえるせかい,レシラム クロスフレア,ポケモンGO 用語,ポケモンGO フレンド 経験値" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="博士に送るな。編集部" />
+    <!-- 公開ドメインが決まったら canonical と og:url をここに入れ、assets/sitemap.xml 内の仮ドメイン（futamania.github.io/hakase-ni-okuruna）も実ドメインに差し替える -->
+    <!-- ============================================================
+         アクセス解析・所有権確認の設定（差し替えはこの1か所だけ）
+         1) GA4：下の GA_MEASUREMENT_ID に測定ID（例 G-ABC1234567）を入れると計測が始まる。
+            空のまま／形式が違うIDでは、gtag.js 本体を読み込まないので計測は動作しない。
+         2) Search Console：所有権確認のメタタグは、確認コードが発行されたら
+            直下のコメントを外し、content にコードを入れる。
+         ============================================================ -->
+    <script>
+      window.GA_MEASUREMENT_ID = "G-QPCEEYC8L1"; /* GA4測定ID（博士に送るな。） */
+      (function () {
+        var id = window.GA_MEASUREMENT_ID;
+        if (!/^G-[A-Z0-9]{4,}$/.test(id || "")) return; /* ID未設定なら何もしない */
+        var s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag("js", new Date());
+        window.gtag("config", id);
+      })();
+    </script>
+    <!-- Search Console 所有権確認用（確認コードを入れてからコメントを外す）：
+    <meta name="google-site-verification" content="ここに確認コードを入れる" />
+    -->
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="assets/sitemap.xml" />
+    <link rel="alternate" type="text/plain" title="llms.txt（AI向けの要約と記事一覧）" href="assets/llms.txt" />
+    <link rel="author" href="#about" />
+    <link rel="preload" as="image" href="assets/hero-park.webp" type="image/webp" fetchpriority="high" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#191817" />
+    <meta property="og:title" content="博士に送るな。｜ポケモンGO初心者ガイド ― 始め方・キュレム合体・レシラムの技" />
+    <meta property="og:description" content="ポケモンGOで博士に送る前に、一度だけ考える。始め方、毎日の10分、合体の素材と順番、砂とアメの計算まで、出典つきで書く初心者向けサイト。" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="博士に送るな。" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:image" content="assets/hero-park.webp" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="2048" />
+    <meta property="og:image:height" content="1391" />
+    <meta property="og:image:alt" content="公園でポケモンGOを遊んでいる様子" />
+    <meta property="article:published_time" content="2026-11-27T00:00:00+09:00" />
+    <meta property="article:modified_time" content="2026-11-27T00:00:00+09:00" />
+    <meta property="article:author" content="博士に送るな。編集部" />
+    <meta property="article:section" content="ポケモンGO初心者ガイド" />
+    <meta property="article:tag" content="ポケモンGO 初心者" />
+    <meta property="article:tag" content="キュレム 合体" />
+    <meta property="article:tag" content="レシラム 技" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="博士に送るな。｜ポケモンGO初心者ガイド ― 始め方・キュレム合体・レシラムの技" />
+    <meta name="twitter:description" content="ポケモンGO初心者向け。最初の1週間、10分の日課、キュレム合体に要る素材と費用計算まで。結論を先に書くサイト。" />
+    <meta name="twitter:image" content="assets/hero-park.webp" />
+    <meta name="twitter:image:alt" content="公園でポケモンGOを遊んでいる様子" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"#publisher","name":"博士に送るな。編集部","description":"ポケモンGO初心者向けサイト「博士に送るな。」の運営者。結論を先に書き、数字には出典と確認日を付ける方針で編集している。","knowsAbout":["ポケモンGO 初心者向けの始め方","ポケモンGO ほしのすなとアメの強化コスト","キュレムの合体（ホワイトキュレム・ブラックキュレム）","レシラムの技とクロスフレア","ポケモンGO フレンドと経験値"],"foundingDate":"2026-11-27","publishingPrinciples":"#about","slogan":"消す前に、一度だけ考える。"},{"@type":"WebSite","@id":"#website","name":"博士に送るな。","alternateName":["ポケモンGO初心者メモ","ポケモンGO初心者ガイド"],"inLanguage":"ja","publisher":{"@id":"#publisher"},"description":"ポケモンGOを始めたばかりの人向けに、始め方・用語・キュレムの合体・レシラムの技と、気になって計算したコストの数字を、出典つきで書く非公式ファンサイト。公開中101本（うち公式お知らせ噛み砕き6本）、100本計画。"},{"@type":"WebPage","@id":"#top","name":"博士に送るな。｜ポケモンGO初心者ガイド ― 始め方・キュレム合体・レシラムの技と、気になって計算した数字","inLanguage":"ja","isPartOf":{"@id":"#website"},"datePublished":"2026-11-27","dateModified":"2026-11-27","breadcrumb":{"@id":"#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"assets/hero-park.webp","width":2048,"height":1391,"caption":"公園でポケモンGOを遊んでいる様子"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-box",".conclusion","#faq details p",".calc"]},"about":["ポケモンGO 初心者","ポケモンGO 始め方","キュレム 合体","レシラム 技","ほしのすな 計算"],"lastReviewed":"2026-11-27","reviewedBy":{"@id":"#publisher"},"mainEntity":[{"@id":"#faqpage"},{"@id":"#howto-fusion"},{"@id":"#glossary"},{"@id":"#articlelist"}]},{"@type":"Article","headline":"博士に送るな。｜ポケモンGO初心者ガイド ― 始め方・キュレム合体・レシラムの技と、気になって計算した数字","description":"ポケモンGO初心者向け。最初の1週間と毎日の10分、ほしのすな225,000という強化コストの計算、キュレムの合体に必要な素材（アメ30＋30・エナジー1,000）と順番、レシラムの特別な技クロスフレアの扱いを、出典と確認日つきでまとめた。","inLanguage":"ja","datePublished":"2026-11-27","dateModified":"2026-11-27","author":{"@id":"#publisher"},"publisher":{"@id":"#publisher"},"image":[{"@type":"ImageObject","url":"assets/hero-park.webp","width":2048,"height":1391,"caption":"公園でポケモンGOを遊んでいる様子"},{"@type":"ImageObject","url":"assets/kyurem.png","width":800,"height":738,"caption":"キュレム（ドラゴン・こおりタイプの伝説ポケモン）"},{"@type":"ImageObject","url":"assets/white-kyurem.jpg","width":794,"height":596,"caption":"ホワイトキュレム（キュレムがレシラムを取り込んだ姿）"},{"@type":"ImageObject","url":"assets/street-play.jpg","width":600,"height":400,"caption":"街なかでポケモンGOを遊ぶ人たち"}],"articleSection":["最初の1週間","毎日の10分","用語集","キュレムの合体","レシラムの技","外あそびの持ちもの","よくある質問","記事一覧・100本計画","公式お知らせ噛み砕き"],"keywords":"ポケモンGO 初心者, ポケモンGO 始め方, ほしのすな, キュレム 合体, こごえるせかい, レシラム クロスフレア","mainEntityOfPage":{"@id":"#top"},"about":["ポケモンGO 初心者","キュレム 合体","レシラム 技","ほしのすな 計算","フレンド 経験値"],"citation":["https://pokemongo-raku.com/post105176","https://pokemongo-raku.com/post1190","https://minpoke.net/67599/","https://pokemongo-raku.com/post109441","https://pokemongo-raku.com/post109244","https://pokemongo-raku.com/post31","https://pokemongo.gamewith.jp/article/show/34384","https://pokemongo.com/ja/news/gigantamax-inteleon-max-battle-day-2026","https://pokemongo.com/ja/news/pokemon-champions-celebration-event-2026","https://pokemongo.com/ja/news/tropical-paradise-2026","https://pokemongo.com/ja/news/go-pass-december-2026","https://pokemongo.com/ja/news/monthly-content-update-dec2026","https://pokemongo.com/ja/news/choose-your-path-daydream-destinations-2026"],"isAccessibleForFree":true,"isPartOf":{"@id":"#website"}},{"@type":"BreadcrumbList","@id":"#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"博士に送るな。 トップ","item":"#top"},{"@type":"ListItem","position":2,"name":"最初の1週間","item":"#start"},{"@type":"ListItem","position":3,"name":"キュレムの合体","item":"#kyurem"},{"@type":"ListItem","position":4,"name":"記事一覧・100本計画","item":"#articles"},{"@type":"ListItem","position":5,"name":"運営者情報","item":"#about"}]},{"@type":"HowTo","name":"キュレムを合体させる手順（ホワイトキュレム／ブラックキュレム）","description":"キュレムの合体は順番が決まっている。先にキュレムへ特別な技「こごえるせかい」を覚えさせ、素材を数えてから合体する。必要な素材はキュレムのアメ30個、相方（レシラムまたはゼクロム）のアメ30個、エナジー1,000個（出典：ポケらく、確認日2026年11月27日）。","totalTime":"PT5M","supply":[{"@type":"HowToSupply","name":"キュレムのアメ 30個"},{"@type":"HowToSupply","name":"レシラムのアメ 30個（ホワイトの場合）またはゼクロムのアメ 30個（ブラックの場合）"},{"@type":"HowToSupply","name":"ブレイズエナジー 1,000個（ホワイトの場合）またはボルトエナジー 1,000個（ブラックの場合）"}],"step":[{"@type":"HowToStep","position":1,"name":"キュレムが「こごえるせかい」を覚えているか確認する","text":"キュレムをタップして下にスクロールし、ゲージ技に「こごえるせかい」とあるか見る。なければ「すごいわざマシンスペシャル」で覚えさせられるが、貴重な道具なので個体値の良いキュレムにだけ使う。合体の強さ（個体値）はキュレム側で決まる。","url":"#kyurem"},{"@type":"HowToStep","position":2,"name":"素材を数える","text":"キュレムのアメ30個、相方のアメ30個、エナジー1,000個が揃っているか数える。エナジーはイベントのレイドでしか貯まらないことが多い。","url":"#kyurem"},{"@type":"HowToStep","position":3,"name":"合体する","text":"キュレムとレシラムでホワイトキュレム、キュレムとゼクロムでブラックキュレムになる。「こごえるせかい」はホワイトでは「コールドフレア」、ブラックでは「フリーズボルト」に変化する。分離はいつでも無料だが、再合体には素材がまた全部要る。","url":"#kyurem"}],"@id":"#howto-fusion","inLanguage":"ja"},{"@type":"ItemList","name":"博士に送るな。 公開中の記事一覧（101本）","description":"ポケモンGO初心者向け記事の公開分一覧。100本計画の目次と進み具合は記事一覧の節にある。公式お知らせ噛み砕き6本を含む。","numberOfItems":101,"itemListElement":[{"@type":"ListItem","position":1,"name":"最初の1週間 ― 最初にやるのは3つだけ","url":"#start","description":"最初にやるのは、捕まえる・ポケストップを回す・フレンドとギフトの3つ。強化はしない。"},{"@type":"ListItem","position":2,"name":"毎日の10分 ― やらない日があっても困らない","url":"#routine","description":"捕獲1匹、ポケストップ1回、ギフトとタスクで10分。フレンド経験値は90日で合計163,000 XPという計算つき。"},{"@type":"ListItem","position":3,"name":"用語 ― 攻略の話に出てくる言葉だけ","url":"#words","description":"CP、ほしのすな、個体値など12語。ページ内で検索できる用語集。"},{"@type":"ListItem","position":4,"name":"キュレムの合体 ― 順番を間違えると取り返しがつかない","url":"#kyurem","description":"合体の素材はアメ30＋30とエナジー1,000。先にキュレムへ「こごえるせかい」を覚えさせる順番を図で示す。"},{"@type":"ListItem","position":5,"name":"レシラムの技 ― クロスフレイム持ちは消すな","url":"#reshiram","description":"特別な技「クロスフレア」持ちは消さない。レシラムは最低2体要る理由を計算メモで示す。"},{"@type":"ListItem","position":6,"name":"外あそびの持ちもの ― 効く順に3つ","url":"#goods","description":"モバイルバッテリー、片耳イヤホン、タッチペン。効く順に3つ、価格の目安つき。"},{"@type":"ListItem","position":7,"name":"つまずいた所 ― よくある質問","url":"#faq","description":"残すポケモンの目安、すな不足、レイドに勝てない、合体の素材数、無料コイン、拡張の順番、色違いの確率など10問。"},{"@type":"ListItem","position":8,"name":"ボールの投げ方 ― カーブとサークル固定","url":"#a-ball","description":"カーブボールとサークル固定の投げ方。通常捕獲はカーブに統一するのが結論。"},{"@type":"ListItem","position":9,"name":"きのみの使い分け ― ズリ、パイル、きんのズリ","url":"#a-berry","description":"ズリ、パイル、きんのズリの使い分け表。効果の倍率は未確認として数字を載せていない。"},{"@type":"ListItem","position":10,"name":"タマゴを孵す順番 ― 2kmから先に割る理由","url":"#a-egg","description":"無料のふかそうち1個は2kmから回す。10km・12kmタマゴは割るタイミングを選ぶために寝かせてよい。"},{"@type":"ListItem","position":11,"name":"相棒の選び方 ― ハートとアメの距離","url":"#a-buddy","description":"相棒はアメが足りないポケモンから選ぶ。アメを拾う距離は1km／3km／5km／20kmのグループがある。"},{"@type":"ListItem","position":12,"name":"進化させるタイミング ― タマゴと合わせる","url":"#a-evolve","description":"アメが余るポケモンの進化は、しあわせタマゴ（経験値2倍・30分）の時間にまとめる。進化1回1,000 XP（出典：ポケらく）。"},{"@type":"ListItem","position":13,"name":"おこうとルアーモジュールの違い","url":"#a-incense","description":"おこうは自分に付き、ルアーモジュールはポケストップに付く。続く時間の目安つきの比較表。"},{"@type":"ListItem","position":14,"name":"フィールドリサーチの捨て方","url":"#a-research","description":"リサーチの枠は3つだけ。今日中に終わらない題は捨てていい、という線引き。"},{"@type":"ListItem","position":15,"name":"ジムに置くポケモン ― 強いより「やる気が減りにくい」","url":"#a-gym","description":"ジム防衛は攻撃力より耐久で選ぶ。伝説ポケモンはジムに置けない、などの仕様つき。"},{"@type":"ListItem","position":16,"name":"GOバトルリーグ、最初は負けていい","url":"#a-gbl","description":"GOバトルリーグは負けても報酬の対象になる仕組みがある。スーパーリーグはCP1,500以下が基本の枠。"},{"@type":"ListItem","position":17,"name":"ロケット団 ― したっぱ、リーダー、サカキの順番","url":"#a-rocket","description":"したっぱを6回倒すと部品が揃い、リーダー、最後にサカキへ進む階段の解説。"},{"@type":"ListItem","position":18,"name":"メガシンカの基本 ― エナジーと8時間","url":"#a-mega","description":"メガシンカは8時間だけ姿と強さが変わる仕組み。同時にメガシンカできるのは1体まで。"},{"@type":"ListItem","position":19,"name":"しあわせタマゴとほしのかけらの重ね方","url":"#a-eggstar","description":"しあわせタマゴは経験値2倍、ほしのかけらは ほしのすな1.5倍、どちらも30分。節目が重なる日に寄せる。"},{"@type":"ListItem","position":20,"name":"色違いの確率について、調べたことと未確認なこと","url":"#a-shiny","description":"色違いの確率は公式に発表されていないため断定しない。調べたことと未確認なことの切り分け。"},{"@type":"ListItem","position":21,"name":"交換でキラを狙う ― 古いポケモンほど、の話","url":"#a-trade","description":"交換でキラになると強化の ほしのすな が半分で済む。古いポケモンほどキラになりやすい、の計算つき。"},{"@type":"ListItem","position":22,"name":"ポケコインの無料分 ― ジム防衛で1日50","url":"#a-coin","description":"課金なしでポケコインを貰う道はジム防衛だけで、上限は1日50コイン。30日で最大1,500コイン。"},{"@type":"ListItem","position":23,"name":"バッグとボックス、拡張はどっちが先か","url":"#a-bag","description":"バッグもボックスも200コインで容量+50（ゲーム内表示）。詰まる頻度が高い方から買う。"},{"@type":"ListItem","position":24,"name":"雨の日・冬の日 ― 無理をしない遊び方","url":"#a-weather","description":"悪天候の日は室内で完結する作業だけに絞る。連続記録が切れる程度で取り返しは付く。"},{"@type":"ListItem","position":25,"name":"初心者が買わなくていいもの","url":"#a-nobuy","description":"ボールと回復薬の単品買いは後回し。序盤のコインはバッグ／ボックス拡張に寄せる。"},{"@type":"ListItem","position":26,"name":"100円までの計算 ― 最初の収益はどこから来るか","url":"#goal100","description":"最初の収益100円までの試算。料率3％は計算用の仮置きで、2026年11月27日時点の収益は0円。"},{"@type":"ListItem","position":27,"name":"キョダイマックスインテレオンのマックスバトルデイ ― 12月5日（土）14時〜17時、3時間だけ","url":"#news-inteleon","description":"公式お知らせ噛み砕き。12月5日14時〜17時にパワースポットでキョダイマックスインテレオンを倒す。色違い初登場。出典：公式記事、確認日2026年11月27日。"},{"@type":"ListItem","position":28,"name":"『Pokémon Champions』コラボイベント ― 12月8日〜14日、伝説レイドが8体ローテーション","url":"#news-champions","description":"公式お知らせ噛み砕き。伝説レイド8体の日替わりローテーションとスペシャル背景、アメ2倍のGOパスボーナス。出典：公式記事、確認日2026年11月27日。"},{"@type":"ListItem","position":29,"name":"「熱帯楽園」イベント ― 12月1日〜7日、ナマコブシ初登場","url":"#news-tropical","description":"公式お知らせ噛み砕き。ナマコブシが3つ星レイドとGOパスで初登場。メガヤドランのスーパーマックスレベル解放。出典：公式記事、確認日2026年11月27日。"},{"@type":"ListItem","position":30,"name":"「GOパス：12月」― 12月1日〜1月5日、キュレムとジゲンふかそうち","url":"#news-gopass-dec","description":"公式お知らせ噛み砕き。無料でもキュレムと出会える。有料版の目玉はジゲンふかそうち。受け取り期限は2027年1月7日10時。出典：公式記事、確認日2026年11月27日。"},{"@type":"ListItem","position":31,"name":"12月の最新情報 ― 熱帯楽園、イーブイのコミュニティ・デイ、メテノシャワー、ジム表示の改善","url":"#news-dec-update","description":"公式お知らせ噛み砕き。12月の柱は熱帯楽園、イーブイのコミュニティ・デイ、メテノシャワーの3つと、ジム表示の改善。メテノシャワーの詳細は未確認。出典：公式記事、確認日2026年11月27日。"},{"@type":"ListItem","position":32,"name":"シーズン「うたた寝の途」の「選べるタイムチャレンジ」― イベントのない週は自分でコースを選ぶ","url":"#news-choose-path","description":"公式お知らせ噛み砕き。探索・つかまえる・バトルの3コースから1つ選ぶ。開催は12月15日〜21日など全4回。コース別の詳細は未確認。出典：公式記事、確認日2026年11月27日。"},{"@type":"ListItem","position":33,"name":"ポケストップとジムの見分け方","url":"#a-stopgym","description":"ストップは道具をもらう場所、ジムは戦う場所。散歩中の優先順位つき。"},{"@type":"ListItem","position":34,"name":"スナップショットとARの切り方","url":"#a-ar","description":"捕獲のARはオフでいい。スナップショットは相棒のハート稼ぎとリサーチ用。"},{"@type":"ListItem","position":35,"name":"設定で最初に変える所 ― 振動と省電力","url":"#a-settings","description":"変えるのは振動、バッテリーセーバー、いつでも冒険モードの3つ。"},{"@type":"ListItem","position":36,"name":"画面が固まったときの切り分け","url":"#a-freeze","description":"まずアプリの再起動。データはアカウント側に保存されている。"},{"@type":"ListItem","position":37,"name":"位置情報がずれる日の対処","url":"#a-gps","description":"高精度＋Wi-Fiオン。地下やビルの谷間は諦めて移動する。"},{"@type":"ListItem","position":38,"name":"タイプ相性を1枚で覚える方法","url":"#a-type","description":"全部覚えなくていい。よく戦う相手の弱点だけ押さえる。"},{"@type":"ListItem","position":39,"name":"シャドウポケモンは浄化するか、そのままか","url":"#a-shadow","description":"使うシャドウは浄化しない。攻撃1.2倍・防御約0.83倍の個性ごと使う。"},{"@type":"ListItem","position":40,"name":"2つ目のゲージ技を解放する値段の差","url":"#a-secondmove","description":"伝説クラスは ほしのすな100,000とアメ100個。解放する価値の線引き。"},{"@type":"ListItem","position":41,"name":"カウンターを調べる癖の付け方","url":"#a-counter","description":"レイド前に30秒だけ調べる手順を固定する。"},{"@type":"ListItem","position":42,"name":"コミュニティ・デイの3時間の使い方","url":"#a-comday","description":"捕獲→アメ集め→時間内に進化、の順番。準備は前日に。"},{"@type":"ListItem","position":43,"name":"スポットライトアワーは何をする時間か","url":"#a-spotlight","description":"毎週火曜18時〜19時。週替わりボーナスに作業を寄せる。"},{"@type":"ListItem","position":44,"name":"リモートレイドパスの使いどころ","url":"#a-remote","description":"現地に行けない伝説レイド専用。1日の上限は通常10回。"},{"@type":"ListItem","position":45,"name":"ボックス整理 ― 検索文字列の作り方","url":"#a-search","description":"「色違い」「キラ」「4*」と記号で絞り込む。除外検索の作り方。"},{"@type":"ListItem","position":46,"name":"タグの付け方で迷子を減らす","url":"#a-tag","description":"タグは送らない理由ごとに、3〜5種類に絞る。"},{"@type":"ListItem","position":47,"name":"特別な交換は1日1回だけ、の使い先","url":"#a-specialtrade","description":"ほしのすな は仲良し度で25倍違う。急がない交換は大親友まで待つ。"},{"@type":"ListItem","position":48,"name":"キラフレンドになったら何を交換するか","url":"#a-luckyfriend","description":"次の交換は確定でキラ。どうせ育てる1体に使うのが正解。"},{"@type":"ListItem","position":49,"name":"課金するなら最初の1,000円の使い先","url":"#a-first1000","description":"最初の課金は拡張に寄せる。無料コインで何日分か、を先に計算する。"},{"@type":"ListItem","position":50,"name":"手が痛い人のためのタップを減らす設定","url":"#a-hand","description":"振動＋伏せ置き＋タッチペン。痛い日は休むのが正解。"},{"@type":"ListItem","position":51,"name":"アカウントの名前とチームの選び直し","url":"#a-account","description":"名前は設定から変更できる。チームの選び直しはチーム変更メダリオンが要る。チームで強さは変わらない。"},{"@type":"ListItem","position":52,"name":"子どもと一緒に遊ぶときの安全設定","url":"#a-kids","description":"子ども向けアカウントではフレンドなどに保護者が制限をかけられる。アカウントの種類は最初に決める。"},{"@type":"ListItem","position":53,"name":"古いスマホでも遊べるか","url":"#a-oldphone","description":"遊べるかどうかは対応OSの範囲で決まる。確認先は公式ヘルプの対応デバイス一覧。"},{"@type":"ListItem","position":54,"name":"引っ越し・旅行先で変わること","url":"#a-move","description":"場所が変わると地域限定ポケモンとポストカードの土地名が変わる。日課のリセットは端末のタイムゾーンに連動する。"},{"@type":"ListItem","position":55,"name":"わざマシンの無駄遣いを減らす","url":"#a-tm","description":"ふつうのわざマシンは結果がランダム。候補が少ないポケモンに使う。限定技持ちに使うと限定技が消える危険がある。"},{"@type":"ListItem","position":56,"name":"アメXLが要るのはいつからか","url":"#a-candyxl","description":"アメXLはレベル40から先の強化専用。入手はトレーナーレベル40から。変換はアメ100個＝アメXL1個。"},{"@type":"ListItem","position":57,"name":"CP上限とリーグのレギュレーション","url":"#a-cplimit","description":"スーパーはCP1,500以下、ハイパーは2,500以下、マスターは無制限。初心者はスーパーから。"},{"@type":"ListItem","position":58,"name":"レイドで貢献度より大事な「倒し切る人数」","url":"#a-raidnum","description":"レイドは倒し切ることが先。人数の断定はせず、ロビーの人数と弱点の揃い方で判断する順番を示す。"},{"@type":"ListItem","position":59,"name":"天候ブースト個体をそのまま使う節約術","url":"#a-boostuse","description":"天候ブースト個体は捕まえた時点でレベルが高い。強化なしで即戦力にでき、ほしのすなの節約になる。"},{"@type":"ListItem","position":60,"name":"ジム防衛で金ズリ防衛はできるのか","url":"#a-goldrazz","description":"遠隔できんのズリのみをあげればやる気は全回復するが無敵にはならない。コイン上限1日50との釣り合い。"},{"@type":"ListItem","position":61,"name":"フレンド対戦で練習する意味","url":"#a-practice","description":"フレンド対戦は負けても何も減らない練習場。リーグ前の編成確認に使う。"},{"@type":"ListItem","position":62,"name":"負けたレイドのパスは戻るのか","url":"#a-passback","description":"パスは戻らないが、同じレイドの開催中は同じパスで何度でも再挑戦できる。開催が終われば終わり。"},{"@type":"ListItem","position":63,"name":"レイドアワーに遅れて着いたら","url":"#a-raidhour","description":"毎週水曜18時〜19時。遅れて着いたら人の多い場所のジムだけ見る。ロビーが空なら入らない。"},{"@type":"ListItem","position":64,"name":"招待レイドで抜けるタイミング","url":"#a-invite","description":"抜けるならロビーの最初の数秒で。開始直前の退出は、残った全員の戦力を落とす。"},{"@type":"ListItem","position":65,"name":"イベント限定技は誰に付くのか","url":"#a-legacymove","description":"限定技は期間中に条件を満たした個体にだけ付く。後付けの道はすごいわざマシンスペシャルだけ。"},{"@type":"ListItem","position":66,"name":"チケットを買う前に見る所","url":"#a-ticket","description":"買う前に見るのは期間、対象のポケモン、限定技の有無、自分の空き時間。遊べる時間で旨みを見積もる。"},{"@type":"ListItem","position":67,"name":"シーズンが変わると何が入れ替わるのか","url":"#a-season","description":"シーズンが変わると野生、タマゴの中身、巣、リーグのカップが入れ替わる。終了前の受け取り確認が実務。"},{"@type":"ListItem","position":68,"name":"大発生と巣の違い","url":"#a-nest","description":"巣は場所で見る、大発生は期間で見る。どちらもアメを短時間で貯める場という役割は同じ。"},{"@type":"ListItem","position":69,"name":"イベント終了直前にやることリスト","url":"#a-eventend","description":"終了直前は限定技のための進化、報酬の受け取り、ボーナス作業の駆け込みの3つ。終了30分前から片付ける。"},{"@type":"ListItem","position":70,"name":"博士送りにしていい線引き、図鑑別","url":"#a-transfer","description":"未登録の種は1体残す、通常種は個体値で切る、伝説・色違い・限定技・コスチュームは別枠。4段の線引き。"},{"@type":"ListItem","position":71,"name":"色違いを送る前に確認する所","url":"#a-shinycheck","description":"色違いを送る前に、限定技、コスチューム、イベント個体、交換需要の4点を確認する。"},{"@type":"ListItem","position":72,"name":"図鑑の「見た」「捕まえた」の差","url":"#a-dex","description":"「見た」は遭遇でも増え、「捕まえた」はボックスに入れた数だけ増える。進み具合は捕まえたの数字で見る。"},{"@type":"ListItem","position":73,"name":"ポケモンの名前変更で管理する手もある","url":"#a-nickname","description":"名前の先頭に印を付けると役割で並ぶ。タグと役割は同じなので、どちらか1つに統一すれば足りる。"},{"@type":"ListItem","position":74,"name":"交換コストのすな一覧をどう読むか","url":"#a-tradecost","description":"交換コストは相手の登録状況と仲良し度の2軸で読む。表は自分の仲良し度の行から読む。"},{"@type":"ListItem","position":75,"name":"ポストカードとビビヨンの模様集め","url":"#a-vivillon","description":"ギフトのポストカードをピン留めすると地域ごとの模様のメダルが進む。遠くのフレンドのギフトに価値が出る。"},{"@type":"ListItem","position":76,"name":"モバイルバッテリーの容量の選び方","url":"#a-battery","description":"容量はスマホの電池の何倍かで選ぶ。実効は表示の7割前後。普段用は10,000mAh級で満充電1.5〜2回分。"},{"@type":"ListItem","position":77,"name":"スマホの熱対策、夏のレイド","url":"#a-heat","description":"直射日光を避ける、画面の明るさを下げる、充電しながら遊ばない。熱を持ったら端末も人も休ませる。"},{"@type":"ListItem","position":78,"name":"夜に歩くときの明るさと安全","url":"#a-night","description":"夜は車から見えることが大事。明るい道、片耳イヤホン、反射材1点。暗い場所で長居しない。"},{"@type":"ListItem","position":79,"name":"写真を撮るときの許可とマナー","url":"#a-photo","description":"AR写真は撮れる場所でだけ撮る。他人の敷地、人が写る構図、撮影禁止の施設を避ける。"},{"@type":"ListItem","position":80,"name":"データ通信量はどれくらいか ― 実測待ち、先に測り方を置く","url":"#a-data","description":"実測値はまだ無い。測り方と判断基準だけを先に置いた記事。"},{"@type":"ListItem","position":81,"name":"個体値0％と100％、実戦でどれだけ違うか ― 計算してみた","url":"#a-ivdiff","description":"ミュウツーで計算。レベル40でCP3,697対4,178、攻撃の差は約5％。"},{"@type":"ListItem","position":82,"name":"GOフェストとGOツアーは何が違うのか","url":"#a-festtour","description":"フェストは初登場の祭り、ツアーは地方の図鑑を埋める祭り。"},{"@type":"ListItem","position":83,"name":"ワイルドエリアのような大型イベントの持ちもの","url":"#a-wildarea","description":"長時間・屋外・周回に合わせた持ちもの。買う物はほぼ無い。"},{"@type":"ListItem","position":84,"name":"スタンプラリー系イベントの回り方","url":"#a-stamprally","description":"順路と切り上げ時間を先に決めるのが型。"},{"@type":"ListItem","position":85,"name":"限定ピカチュウは残すべきか","url":"#a-pikachu","description":"残すのは色違い・高個体値・姿ごとの代表1匹まで。"},{"@type":"ListItem","position":86,"name":"天気とイベントボーナスの重なり","url":"#a-weatherbonus","description":"軸が違うボーナスは重なり、同じ軸同士は重ならない。"},{"@type":"ListItem","position":87,"name":"レイドデイの周回と休憩の配分","url":"#a-raidday","description":"3時間で15〜22戦が計算上の上限。休憩を予定に入れる。"},{"@type":"ListItem","position":88,"name":"伝説レイドでボールが何球もらえるか ― 内訳を計算した","url":"#a-raidballs","description":"8〜24球。内訳と、球数ごとの捕獲率の試算つき。"},{"@type":"ListItem","position":89,"name":"捕獲チャレンジで焦らない投げ方","url":"#a-catchcalm","description":"残り球数できのみの配分を変える。"},{"@type":"ListItem","position":90,"name":"コスチュームポケモンの置き場","url":"#a-costume","description":"代表制で枠を計算。イベント直後の見直しが効く。"},{"@type":"ListItem","position":91,"name":"地域限定ポケモンは交換でしか埋まらないのか","url":"#a-regional","description":"普段は交換、大型イベントで世界中に出る年がある。"},{"@type":"ListItem","position":92,"name":"メダルの種類と、狙って取れるもの","url":"#a-medal","description":"実利はタイプ別メダルとプラチナメダルの2種類。"},{"@type":"ListItem","position":93,"name":"ベストバディの勲章は飾りか実用か","url":"#a-bestbuddy","description":"リボンは飾り、実用はCPブースト。主力だけでいい。"},{"@type":"ListItem","position":94,"name":"スクリーンショットで記録を残す","url":"#a-screenshot","description":"撮る場面を3つに固定する。"},{"@type":"ListItem","position":95,"name":"2つ目のアカウントは規約上どうなのか ― 規約を読んだ","url":"#a-multiacct","description":"利用規約3.1が複数アカウントをチート行為の例として明記。"},{"@type":"ListItem","position":96,"name":"遠距離交換の期間はいつ来るのか","url":"#a-tradedist","description":"決まった時期は無い。通常100m、イベントで40kmの実績あり。"},{"@type":"ListItem","position":97,"name":"コレクションチャレンジの詰まりどころ","url":"#a-collection","description":"進化・交換・タマゴ条件の見落としが詰まりどころ。"},{"@type":"ListItem","position":98,"name":"捨てられないポケモンを減らす考え方","url":"#a-keepcriteria","description":"残す理由は使う・代表・材料の3つまで。"},{"@type":"ListItem","position":99,"name":"月額で考えるチケットの損得","url":"#a-ticketcost","description":"GOパスデラックスは年95.88ドル。月ごとに目玉で判断する。"},{"@type":"ListItem","position":100,"name":"LUUPのようなシェア移動と歩数の兼ね合い","url":"#a-luup","description":"距離稼ぎとシェア移動は相性が悪い。区間を分ける。"},{"@type":"ListItem","position":101,"name":"旅行先でギフトを集める意味","url":"#a-gift","description":"模様集めと、300km交換タスクのための距離の仕込み。"}],"@id":"#articlelist"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ポケモンが多すぎて、どれを残せばいいか分からない","acceptedAnswer":{"@type":"Answer","text":"目安は「星3つ以上は残す、それ未満は基本博士送り」。ただし伝説と、特別な技を覚えたポケモンは星の数に関係なく一旦残す。あとから「あれ限定技だった」と気づいても戻せない。"}},{"@type":"Question","name":"ほしのすなが全然足りない","acceptedAnswer":{"@type":"Answer","text":"正常。全員足りていない。第1節の計算の通り、レベル20から40まで1匹で、ほしのすな225,000とアメ248個が要る（出典：ポケらく／みんポケ、確認日2026年11月27日）。対策は「強化するポケモンを絞る」以外にない。レイドで捕まえた伝説は最初から強いので、序盤はそのまま使うのがいちばんの節約になる。天候ブーストの高レベル個体も、強化なしで即戦力。"}},{"@type":"Question","name":"レイドに1人で勝てない","acceptedAnswer":{"@type":"Answer","text":"星5（伝説）は1人では無理な設計。開始直後のロビーに人が集まりやすいので、タマゴが割れる時間にジムへ行く。星1〜3なら育てた手持ちで十分勝てる。無理のない範囲からでいい。"}},{"@type":"Question","name":"「こごえるせかい」のキュレムを持っているか確認したい","acceptedAnswer":{"@type":"Answer","text":"キュレムをタップして下にスクロールすると、覚えている技が見られる。ゲージ技に「こごえるせかい」とあれば合体の準備OK。なければ「すごいわざマシンスペシャル」で覚えさせられるが、貴重な道具なので個体値の良いキュレムにだけ使うこと。"}},{"@type":"Question","name":"キュレムの合体に必要な素材はいくつですか","acceptedAnswer":{"@type":"Answer","text":"キュレムのアメ30個、相方（レシラムまたはゼクロム）のアメ30個、エナジー1,000個。合体前にキュレムが特別な技「こごえるせかい」を覚えている必要がある（出典：ポケらく、確認日2026年11月27日）。合体＋レベル40まで強化まで通すと、キュレムのアメは1体で30＋248＝278個になる。手順はキュレムの合体の節に図つきで書いた。"}},{"@type":"Question","name":"レシラムは何体いれば足りますか","acceptedAnswer":{"@type":"Answer","text":"最低2体。ほのおエースとして使う特別な技「クロスフレア」持ちが1体と、合体の相方に回す別個体が1体。相方の個体値と技は合体先に引き継がれないので、相方用は個体値を問わない。クロスフレア持ちが1体しかいないなら、それを相方に回すのは待った方がいい。理由はレシラムの節の計算メモに書いた。"}},{"@type":"Question","name":"歩きスマホが心配","acceptedAnswer":{"@type":"Answer","text":"捕獲は立ち止まって、が基本。「近くにポケモンが出たときだけ振動で知らせる」設定にしておくと、画面を見続ける時間が減る。自転車や車の運転中のプレイは禁止行為でもあるので、絶対にやめる。"}},{"@type":"Question","name":"ポケコインを課金なしで貰う方法はありますか","acceptedAnswer":{"@type":"Answer","text":"ジム防衛だけで、上限は1日50コイン。30日続いても最大1,500コインで、毎日上限まで届くとは限らない。使い先は、バッグとボックスの拡張（どちらも200コインで容量が50増える、ゲーム内表示、確認日：2026年11月27日）が先。詳しくは無料コインの記事と拡張の記事に分けて書いた。"}},{"@type":"Question","name":"バッグとボックス、拡張はどっちが先ですか","acceptedAnswer":{"@type":"Answer","text":"どちらも200コインで容量が50増える（ゲーム内表示、確認日：2026年11月27日）。詰まる頻度が高い方から買うのが答えで、初心者は道具が溢れやすいのでバッグが先になりがち。無料コインの上限（1日50）で割ると、拡張1回は最短4日分になる。"}},{"@type":"Question","name":"色違いが出る確率はどれくらいですか","acceptedAnswer":{"@type":"Answer","text":"公式に発表されていないので、このサイトでは確率の数字を断定していない。攻略サイトや海外の集計では「通常は数百分の一、イベントでは上がる」と書かれることが多いが、集計の母数も方法もバラバラで、そのまま引用すると嘘に近くなる。確実に言えるのは、色違いは遭遇画面で見分けが付くことだけ。"}}],"@id":"#faqpage","inLanguage":"ja","mainEntityOfPage":{"@id":"#top"},"datePublished":"2026-11-27","dateModified":"2026-11-27"},{"@type":"DefinedTermSet","@id":"#glossary","name":"ポケモンGO用語集 ― 攻略の話に出てくる言葉だけ","description":"ポケモンGO初心者向けの用語集。CP、ほしのすな、個体値、合体、エナジーなど12語を一文で定義した。","inLanguage":"ja","url":"#words","hasDefinedTerm":[{"@type":"DefinedTerm","name":"CP","description":"強さの目安の数字。大きいほど強い、くらいで最初は十分。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"ほしのすな","description":"強化に使う粉。全ポケモン共通で、とにかく枯れる。序盤は貯める専門でいい。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"アメ","description":"ポケモンごとに貯まる育成素材。進化と強化に使う。同種を捕まえると増える。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"個体値","description":"1匹ごとの「生まれつきの成績」。星の数でざっくり分かる。博士に「調べてもらう」で確認。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"レイドバトル","description":"ジムに現れる強いポケモンを、みんなで協力して倒す戦い。勝つと捕まえるチャンスが来る。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"通常技／ゲージ技","description":"通常技は連打で出す小さい技、ゲージ技はエネルギーが貯まってから出す大きい技。この2つの組み合わせを「技構成」と言う。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"特別な技（限定技）","description":"イベント期間などにだけ覚えられる技。あとから付けるには貴重な「すごいわざマシンスペシャル」が要る。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"わざマシン","description":"技を変える道具。ふつうの物は結果がランダム、すごい物は特別な技も選べる。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"合体（吸収合体）","description":"キュレムが相方を取り込んで別の姿になる仕組み。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"エナジー（合体用）","description":"合体に必要な専用素材。レイドの報酬などで集める。イベントでしか手に入らないことが多い。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"天候ブースト","description":"実際の天気と合ったタイプが強くなって出る仕組み。雨の日は水タイプ、など。捕まえた時点でレベルが高いので、強化なしで使えることがある。","inDefinedTermSet":"#glossary","url":"#words"},{"@type":"DefinedTerm","name":"キラポケモン","description":"交換でまれに生まれる、強化のすなが半分で済むポケモン。","inDefinedTermSet":"#glossary","url":"#words"}]}]}</script>
+    <link rel="icon" href="data:," />
+    <title>博士に送るな。｜ポケモンGO初心者ガイド ― 始め方・キュレム合体・レシラムの技と、気になって計算した数字</title>
+    <style>
+      /* ============================================================
+         このページの作り（2026-11-27に決めたルール）
+         - 色は白・墨・赤の3つだけ。グラデーション、影、大きな角丸は使わない
+         - カードを並べない。ブログの記事として上から下へ読む1カラム
+         - 見出しは罫線と文字の大きさだけで作る
+         ============================================================ */
+      :root{
+        --bg:#ffffff;
+        --ink:#22211f;
+        --soft:#5c5952;
+        --faint:#8a877f;
+        --line:#ddd9d0;
+        --line-dark:#22211f;
+        --accent:#a33327;
+        --accent-bg:#faf0ee;
+        --note-bg:#f6f5f0;
+        --th-bg:#efede6;
+        --link:#1a5fb4;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#191817;
+          --ink:#e8e4dc;
+          --soft:#b3afa4;
+          --faint:#8a877f;
+          --line:#3a3833;
+          --line-dark:#e8e4dc;
+          --accent:#e88a7d;
+          --accent-bg:#33201d;
+          --note-bg:#232220;
+          --th-bg:#2a2926;
+          --link:#7db3e8;
+        }
+      }
+      *{ box-sizing:border-box; }
+      html{ scroll-behavior:smooth; }
+      @media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } }
+      body{
+        margin:0; background:var(--bg); color:var(--ink);
+        overflow-x:hidden;
+        font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
+        font-size:16px; line-height:1.9;
+      }
+      a{ color:var(--link); text-underline-offset:3px; }
+      a:hover{ text-decoration-thickness:2px; }
+      img{ max-width:100%; display:block; }
+      button{ font:inherit; cursor:pointer; min-height:44px; }
+      ::selection{ background:var(--accent-bg); }
+
+      .col{ max-width:44rem; margin:0 auto; padding:0 20px; }
+
+      /* ---- ヘッダー：帯ではなく、ただの題字 ---- */
+      header.site{ border-bottom:3px double var(--line-dark); padding:28px 0 14px; }
+      .site-name{ font-size:1.35rem; font-weight:700; letter-spacing:.02em; margin:0; }
+      .site-name a{ color:var(--ink); text-decoration:none; }
+      .site-sub{ color:var(--soft); font-size:.86rem; margin:2px 0 0; }
+      nav.menu{ margin-top:12px; font-size:.9rem; line-height:2; }
+      nav.menu a{ color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:1px; }
+      nav.menu a:hover{ border-bottom-color:var(--accent); color:var(--accent); }
+      nav.menu .sep{ color:var(--faint); margin:0 6px; }
+
+      /* ---- 記事の頭 ---- */
+      .dated{ color:var(--faint); font-size:.85rem; margin:30px 0 4px; }
+      h1{ font-size:1.75rem; line-height:1.5; margin:0 0 16px; font-weight:700; }
+      .lead{ margin:0 0 14px; }
+      .lead .short{ font-weight:700; }
+      figure{ margin:22px 0; }
+      figure img{ border:1px solid var(--line); }
+      figcaption{ color:var(--soft); font-size:.83rem; line-height:1.7; margin-top:6px; }
+      .toc{ border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:12px 0 12px 4px; margin:26px 0 6px; }
+      .toc p{ margin:0 0 4px; font-weight:700; font-size:.92rem; }
+      .toc ol{ margin:0; padding-left:22px; line-height:2; font-size:.94rem; }
+
+      /* ---- 見出し ---- */
+      section{ margin-top:52px; }
+      h2{
+        font-size:1.32rem; line-height:1.5; margin:0 0 18px; padding:8px 0 8px;
+        border-top:2px solid var(--line-dark); border-bottom:1px solid var(--line);
+      }
+      h2 .no{ color:var(--accent); margin-right:10px; }
+      h3{ font-size:1.08rem; margin:30px 0 8px; padding-left:10px; border-left:4px solid var(--accent); line-height:1.5; }
+      h3:first-of-type{ margin-top:6px; }
+      p{ margin:0 0 14px; }
+      .small{ font-size:.88rem; color:var(--soft); }
+      .aside{ font-size:.9rem; color:var(--soft); }
+      aside.note{ background:var(--note-bg); padding:14px 16px; margin:20px 0; font-size:.93rem; }
+      aside.note p:last-child{ margin-bottom:0; }
+      .calc{ border:1px solid var(--line-dark); padding:16px 18px; margin:24px 0; }
+      .calc .calc-title{ font-weight:700; margin:0 0 8px; }
+      .calc .calc-title::before{ content:"計算メモ ― "; color:var(--accent); }
+      .calc p:last-child{ margin-bottom:0; }
+      .warn-line{ border-left:4px solid var(--accent); background:var(--accent-bg); padding:12px 16px; margin:20px 0; font-size:.95rem; }
+      .warn-line p{ margin:0; }
+      hr.sep{ border:none; border-top:1px solid var(--line); margin:34px 0; }
+
+      ul.plain, ol.plain{ margin:0 0 16px; padding-left:22px; }
+      ul.plain li, ol.plain li{ margin-bottom:8px; }
+      dl.verdict{ margin:18px 0; }
+      dl.verdict dt{ font-weight:700; margin-top:16px; }
+      dl.verdict dt::before{ content:"― "; color:var(--accent); }
+      dl.verdict dd{ margin:2px 0 0 0; color:var(--ink); }
+
+      /* ---- 日課リスト：表っぽくしない ---- */
+      .routine{ list-style:none; margin:0 0 8px; padding:0; }
+      .routine li{ padding:12px 0; border-bottom:1px dotted var(--line); }
+      .routine li:last-child{ border-bottom:none; }
+      .routine .min{ font-weight:700; color:var(--accent); margin-right:8px; white-space:nowrap; }
+      .routine .why{ display:block; color:var(--soft); font-size:.92rem; margin-top:2px; }
+
+      /* ---- 用語 ---- */
+      .gloss-tools input{
+        width:100%; min-height:48px; padding:10px 12px; margin-bottom:14px;
+        border:1px solid var(--line-dark); border-radius:2px;
+        background:var(--bg); color:var(--ink); font:inherit;
+      }
+      dl.words{ margin:0; }
+      dl.words div{ padding:10px 0; border-bottom:1px dotted var(--line); }
+      dl.words dt{ font-weight:700; display:inline; }
+      dl.words dt .en{ color:var(--faint); font-weight:400; font-size:.82rem; margin-left:6px; }
+      dl.words dd{ margin:0; display:block; color:var(--soft); font-size:.94rem; }
+      .gloss-empty{ display:none; color:var(--soft); }
+
+      /* ---- 合体図：罫線の箱を矢印でつなぐだけ ---- */
+      .toggle{ margin:16px 0 4px; font-size:.95rem; display:flex; flex-wrap:wrap; gap:8px; }
+      .toggle button{
+        background:none; border:1px solid var(--line-dark); border-radius:2px;
+        color:var(--ink); padding:8px 14px; font-weight:700; flex:1 1 9rem;
+      }
+      .toggle button[aria-pressed="true"]{ background:var(--ink); color:var(--bg); }
+      .diagram{ margin:18px 0 8px; }
+      .d-row{ display:flex; align-items:stretch; gap:8px; }
+      .d-node{ flex:1; border:1px solid var(--line-dark); padding:12px 10px; text-align:center; }
+      .d-node .d-name{ font-weight:700; display:block; }
+      .d-node .d-sub{ color:var(--soft); font-size:.8rem; display:block; line-height:1.6; }
+      .d-node.result{ border-width:2px; background:var(--note-bg); }
+      .d-op{ align-self:center; font-weight:700; color:var(--soft); flex:none; }
+      .cost-line{ text-align:center; color:var(--soft); font-size:.88rem; margin-top:10px; }
+      .cost-line b{ color:var(--ink); }
+
+      /* ---- 表：罫線だけ、角丸なし ---- */
+      .table-scroll{ overflow-x:auto; margin:12px 0 18px; -webkit-overflow-scrolling:touch; max-width:100%; }
+      /* 横スクロールになる表は先頭列を固定し、行の見出しを見失わないようにする */
+      .table-scroll.sticky-col th:first-child,
+      .table-scroll.sticky-col td:first-child{
+        position:sticky; left:0; z-index:1; background:var(--bg);
+        border-right:1px solid var(--line); max-width:9.5rem;
+      }
+      .table-scroll.sticky-col th:first-child{ background:var(--th-bg); z-index:2; }
+      /* 数字セルでも折り返してよい表（合体の請求書など、文章型の数字列用） */
+      table.tnum-wrap td.num{ white-space:normal; }
+      table{ border-collapse:collapse; width:100%; min-width:540px; font-size:.93rem; line-height:1.7; }
+      th, td{ text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+      th{ background:var(--th-bg); font-size:.85rem; border-bottom:1px solid var(--line-dark); white-space:nowrap; }
+      td .sub{ display:block; color:var(--soft); font-size:.8rem; }
+      td.num, th.num{ text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+      .mark-now{ font-weight:700; }
+      .mark-ltd{ font-weight:700; color:var(--accent); }
+      .filter-row{ margin:10px 0 2px; font-size:.92rem; }
+      .filter-row button{
+        background:none; border:1px solid var(--line); border-radius:2px; color:var(--soft);
+        padding:6px 12px; margin-right:6px; min-height:40px;
+      }
+      .filter-row button[aria-pressed="true"]{ border-color:var(--line-dark); color:var(--ink); font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+
+      /* ---- 持ちもの ---- */
+      .good{ padding:16px 0; border-bottom:1px dotted var(--line); }
+      .good:last-child{ border-bottom:none; }
+      .good h3{ margin-top:0; }
+      .good .price{ color:var(--soft); font-size:.88rem; }
+      .soon{ color:var(--faint); font-size:.85rem; }
+
+      /* ---- FAQ：質問を太字に、答えは地の文 ---- */
+      .qa{ margin-bottom:22px; }
+      .qa .q{ font-weight:700; margin:0 0 4px; }
+      .qa .q::before{ content:"Q. "; color:var(--accent); }
+      .qa .a{ margin:0; color:var(--ink); }
+      details{ border-bottom:1px dotted var(--line); padding:10px 0; }
+      summary{ font-weight:700; cursor:pointer; min-height:44px; padding-top:8px; }
+      details p{ color:var(--soft); font-size:.95rem; margin:6px 0 10px; }
+
+      /* ---- 記事一覧・ミニ記事（100本計画） ---- */
+      .progress-line{ border:1px solid var(--line-dark); padding:14px 16px; margin:18px 0; }
+      .progress-line b{ font-size:1.1rem; }
+      .bar{ height:10px; border:1px solid var(--line-dark); margin-top:10px; }
+      .bar i{ display:block; height:100%; width:25%; background:var(--accent); }
+      .cat{ font-weight:700; margin:26px 0 6px; border-bottom:1px solid var(--line); padding-bottom:4px; }
+      ol.index-list{ margin:0 0 10px; padding-left:26px; line-height:1.9; font-size:.94rem; }
+      ol.index-list li{ margin-bottom:2px; }
+      ol.index-list .st{ font-size:.8rem; color:var(--soft); margin-left:6px; white-space:nowrap; }
+      ol.index-list .st.pub{ color:var(--accent); font-weight:700; }
+      .mini{ padding:22px 0 6px; border-bottom:1px dotted var(--line); }
+      .mini h3{ margin-top:0; }
+      .mini .meta{ color:var(--faint); font-size:.83rem; margin:0 0 8px; }
+      .rev-calc{ border:1px solid var(--line-dark); padding:16px 18px; margin:22px 0; }
+      .crumbs{ font-size:.83rem; color:var(--soft); margin:22px 0 0; }
+      .crumbs a{ color:var(--soft); }
+      .answer-box{ border:2px solid var(--line-dark); padding:16px 18px; margin:20px 0; }
+      .answer-box .ab-title{ font-weight:700; margin:0 0 8px; }
+      .answer-box .ab-title::before{ content:"結論を先に ― "; color:var(--accent); }
+      .answer-box ul{ margin:0; padding-left:20px; }
+      .answer-box li{ margin-bottom:6px; }
+      p.conclusion{ background:var(--note-bg); padding:10px 14px; }
+
+      /* ---- 個別ページ表示（記事だけを表示するビュー） ---- */
+      .article-bar{ border:1px solid var(--line-dark); padding:12px 16px; margin:26px 0 0; font-size:.9rem; }
+      .article-bar .ab-crumb{ margin:0 0 4px; color:var(--soft); }
+      .article-bar .ab-crumb b{ color:var(--ink); }
+      .article-bar .ab-note{ margin:0; color:var(--soft); }
+      .article-bar button{
+        background:none; border:1px solid var(--line-dark); border-radius:2px; color:var(--ink);
+        padding:4px 10px; margin-left:8px; font-weight:700; min-height:40px;
+      }
+      body.article-view main > section{ display:none; }
+      body.article-view main > section.active-article{ display:block; margin-top:26px; }
+      body.article-view main > section.active-article-container{ display:block; margin-top:26px; }
+      body.article-view #new-articles > h2,
+      body.article-view #new-articles > p{ display:none; }
+      body.article-view #new-articles .mini{ display:none; }
+      body.article-view #new-articles .mini.active-article{ display:block; border-bottom:none; padding-top:6px; }
+      body.article-view #news-articles > h2,
+      body.article-view #news-articles > p{ display:none; }
+      body.article-view #news-articles .mini{ display:none; }
+      body.article-view #news-articles .mini.active-article{ display:block; border-bottom:none; padding-top:6px; }
+      .mini h4{ font-size:1rem; margin:20px 0 6px; line-height:1.6; }
+      body.article-view .home-only{ display:none !important; }
+      .article-foot{ margin-top:44px; border-top:2px solid var(--line-dark); padding-top:16px; }
+      .article-foot .af-row{ display:flex; gap:10px; flex-wrap:wrap; }
+      .article-foot a.af-link{
+        flex:1 1 180px; border:1px solid var(--line-dark); padding:10px 14px; color:var(--ink);
+        text-decoration:none; font-size:.9rem; line-height:1.6;
+      }
+      .article-foot a.af-link:hover{ border-color:var(--accent); }
+      .article-foot a.af-link span{ display:block; color:var(--accent); font-size:.8rem; font-weight:700; }
+      .article-foot a.af-link b{ font-weight:700; }
+      .article-foot .af-list{ display:inline-block; margin-top:12px; font-size:.92rem; }
+      .bar i{ width:95%; }
+      footer.site{ border-top:3px double var(--line-dark); margin-top:64px; padding:22px 0 40px; font-size:.85rem; color:var(--soft); }
+      footer.site h2{ font-size:.95rem; border:none; padding:0; margin:0 0 8px; color:var(--ink); }
+      footer.site ul{ margin:0 0 14px; padding-left:18px; line-height:2; }
+      footer.site p{ margin:0 0 8px; }
+
+      @media (max-width:640px){
+        h1{ font-size:1.45rem; }
+        h2{ font-size:1.2rem; }
+        .d-row{ flex-direction:column; }
+        .d-op{ margin:0 auto; transform:rotate(90deg); }
+        /* iPhone幅（375〜430px）の表：原則は最小幅を外して画面幅に収め、
+           本文セルは折り返す。数字列だけは折り返さず、見出しは折り返し可。
+           それでも収まらない表（.tw）だけ最小幅を残し、横スクロール＋
+           先頭列固定（.sticky-col）で読む */
+        table{ min-width:0; font-size:.84rem; line-height:1.65; }
+        table.tw{ min-width:29rem; }
+        th, td{ padding:7px 8px; }
+        th{ white-space:normal; }
+        td.num, th.num{ font-size:.82rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="col">
+      <header class="site">
+        <p class="site-name"><a href="#top">博士に送るな。</a></p>
+        <p class="site-sub">ポケモンGO初心者メモ。消す前に、一度だけ考える。始めたばかりの人向けに、調べたことと計算した数字を書く場所。攻略サイトの焼き直しはしない。</p>
+        <nav class="menu" aria-label="ページ内メニュー">
+          <a href="#start">最初の1週間</a><span class="sep">/</span><a href="#routine">10分の日課</a><span class="sep">/</span><a href="#words">用語</a><span class="sep">/</span><a href="#kyurem">キュレムの合体</a><span class="sep">/</span><a href="#reshiram">レシラム</a><span class="sep">/</span><a href="#goods">持ちもの</a><span class="sep">/</span><a href="#faq">つまずいた所</a><span class="sep">/</span><a href="#news-articles">公式お知らせ噛み砕き</a><span class="sep">/</span><a href="#articles">記事一覧・100本計画</a><span class="sep">/</span><a href="#goal100">100円までの計算</a><span class="sep">/</span><a href="#sitemap">サイトマップ</a><span class="sep">/</span><a href="#about">運営者情報</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <div class="article-bar" id="articleBar" hidden>
+          <p class="ab-crumb"><a href="#articles">記事一覧</a> ＞ <span id="abCat"></span> ＞ <b id="abTitle"></b></p>
+          <p class="ab-note">この記事の個別ページを表示しています。<button type="button" id="abShowAll">1ページで全部読む表示に戻す</button></p>
+        </div>
+        <nav class="crumbs" aria-label="パンくずリスト"><a href="#top">博士に送るな。 トップ</a> ＞ <a href="#start">初心者メモ</a> ＞ <a href="#articles">記事一覧・100本計画</a> ＞ <a href="#about">運営者情報</a></nav>
+        <p class="dated"><time datetime="2026-11-27">2026年11月27日</time> 公開 ／ 数字の確認も同日 ／ 運営：<a href="#about">博士に送るな。編集部</a></p>
+        <h1>ポケモンGO初心者ガイド ― 捕まえて、歩いて、たまに戦う。それだけのゲームだった</h1>
+        <p class="lead">正直、画面の情報量は多い。CPだの個体値だの、言葉が多すぎる。<span class="short">でも調べて並べてみると、毎日やることは驚くほど少ない</span>。このページはその「少ない方」を先に書く。詳しい話は後ろの方。急いでいる人は太字だけ拾ってほしい。</p>
+        <p>あと、このページには計算メモが何か所かある。技の強さとか、合体にいくら（何個）かかるのかとか。気になって、出典の表を拾って足し算してみた結果だ。レポートみたいな整い方はしていない。数字の出どころは各メモと末尾に書いた。</p>
+
+        <div class="answer-box" aria-label="このページの結論">
+          <p class="ab-title">このページで言っていること</p>
+          <p style="margin:0 0 8px"><strong>定義：</strong>「博士に送るな。」とは、ポケモンを博士に送って消す前に、限定技・個体値・合体の材料かどうかを一度だけ確認する考え方を指す、このサイトの名前である。</p>
+          <ul>
+            <li><strong>最初の1週間は強化しない。</strong>理由は数字で、レベル20→40の強化には ほしのすな225,000 とアメ248個が要る（出典：ポケらく／みんポケ、確認日：2026年11月27日）。</li>
+            <li><strong>毎日の作業は10分で終わる。</strong>捕獲1匹、ポケストップ1回、ギフトとタスクで足りる。</li>
+            <li><strong>キュレムの合体は、素材がアメ30＋30とエナジー1,000。</strong>先にキュレムへ「こごえるせかい」を覚えさせる順番が必須（出典：ポケらく、確認日：2026年11月27日）。</li>
+            <li><strong>レシラムは最低2体要る。</strong>特別な技「クロスフレア」持ちのエース1体と、合体の相方1体は兼ねられない。</li>
+            <li><strong>無料で貰えるポケコインは1日50まで。</strong>出どころはジム防衛だけ。使い先はバッグとボックスの拡張（どちらも200コインで容量+50、ゲーム内表示、確認日：2026年11月27日）が先。</li>
+            <li><strong>色違いの確率は公式に発表されていない。</strong>だからこのサイトでは、確率の数字を断定していない。</li>
+            <li><strong>公式お知らせは、発表のたびに噛み砕いて載せる。</strong>専門ワードの意味と「なにすればいいの」だけ先に書く形で、まず12月分6本を<a href="#news-articles">公式お知らせ噛み砕き</a>に置いた。</li>
+          </ul>
+        </div>
+
+        <figure>
+          <img src="assets/hero-park.webp" alt="公園でポケモンGOを遊び、画面の中のイーブイにボールを投げようとしている様子" width="2048" height="1391" fetchpriority="high" decoding="async" />
+          <figcaption>結局これ。外に出て、歩いて、タップする。家の近所を1周するだけで、思ったより捕まる。</figcaption>
+        </figure>
+
+        <div class="toc">
+          <p>このページの中身</p>
+          <ol>
+            <li><a href="#start">最初の1週間 ― 最初にやるのは3つだけ</a></li>
+            <li><a href="#routine">毎日の10分 ― やらない日があっても困らない</a></li>
+            <li><a href="#words">用語 ― 攻略の話に出てくる言葉だけ</a></li>
+            <li><a href="#kyurem">キュレムの合体 ― 順番を間違えると取り返しがつかない</a></li>
+            <li><a href="#reshiram">レシラムの技 ― クロスフレイム持ちは消すな</a></li>
+            <li><a href="#goods">外あそびの持ちもの ― 効く順に3つ</a></li>
+            <li><a href="#faq">つまずいた所 ― よくある質問を先に書いておく</a></li>
+            <li><a href="#articles">記事一覧 ― 100本計画と進み具合</a></li>
+            <li><a href="#new-articles">新着記事87本 ― 投げ方、きのみ、タマゴ、交換、検索文字列ほか</a></li>
+            <li><a href="#news-articles">公式お知らせ噛み砕き6本 ― 12月5日インテレオン、熱帯楽園、GOパス12月ほか</a></li>
+            <li><a href="#goal100">100円までの計算 ― 最初の収益はどこから来るか</a></li>
+            <li><a href="#sitemap">サイトマップ ― 全記事へのリンク</a></li>
+            <li><a href="#about">運営者情報 ― 書き方の方針と出典の付け方</a></li>
+          </ol>
+        </div>
+
+        <!-- ============ 1週間 ============ -->
+        <section id="start">
+          <h2><span class="no">1</span>最初の1週間</h2>
+          <p>全部やろうとすると初日で疲れる。個人的には、下の3つ以外は1週間触らなくていいと思う。</p>
+
+          <h3>1〜2日目：見かけたものは全部捕まえる</h3>
+          <p>強い弱いは今は関係ない。捕まえるたびに経験値（XP）と「ほしのすな」が少しずつ貯まるし、同じポケモンを何匹も捕まえると「アメ」が貯まる。アメは進化と強化に使う、いわばそのポケモン専用のお金。序盤はとにかく数を捕まえる時期。</p>
+
+          <h3>3〜4日目：ポケストップを回す癖をつける</h3>
+          <p>マップ上の青い四角。近くで円盤を回すとボールやきのみが出る。ボール不足は、初心者がいちばん最初につまずく所としてよく挙がる。尽きてしまえば、歩いても何も捕まえられない。散歩のついでに回す癖をつける。ただそれだけ。</p>
+
+          <h3>5日目〜：フレンドとギフトを送り合う</h3>
+          <p>ギフトの送り合いだけで道具がもらえて、仲良し度が上がる日にまとまった経験値が入る。知らない人同士でも成立する仕組みなので、無理に交流しなくていい。数字が気になって計算した話は、次の節の終わりに書いた。</p>
+
+          <aside class="note">
+            <p>1週間目の結論はひとつだけ。<strong>強化はしない。</strong>ほしのすなは序盤いちばん足りなくなる素材で、誰を育てるべきか分からないうちに使うと、ほぼ確実に後悔する。貯めるだけ貯める。理由は下の計算を見てもらえれば早い。</p>
+          </aside>
+
+          <div class="calc">
+            <p class="calc-title">砂はどこで消えるのか</p>
+            <p>「すなが足りない」とみんな言うので、強化にいくつ要るのか調べて足し算してみた。レイドで捕まえたポケモンはレベル20から始まることが多いので、そこを起点にした数字（出典：ポケらく／みんポケ、末尾にリンク）。</p>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>強化の区間</th><th class="num">ほしのすな</th><th class="num">アメ</th></tr></thead>
+                <tbody>
+                  <tr><td>レベル20 → 30</td><td class="num">75,000</td><td class="num">66個</td></tr>
+                  <tr><td>レベル30 → 40</td><td class="num">150,000</td><td class="num">182個</td></tr>
+                  <tr><td>レベル20 → 40（合計）</td><td class="num"><b>225,000</b></td><td class="num"><b>248個</b></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>見ての通り、後半が重い。30→40は、20→30の<strong>すな2倍、アメ約2.8倍</strong>。しかも1匹分でこれだ。捕獲1匹で貰えるすなを100として単純に割ると、225,000は捕獲2,250匹分になる（ボーナス抜きの乱暴な換算だけど、桁の感覚はつかめるはず）。2,250匹。こんなの無理だろ、でもやっちゃうんだな、オタクは。だから個人的な線引きは「まずレベル30まで。それ以上は、本当に使う1匹だけ」。キラポケモンなら、すなは半分の112,500で済むというのも一緒に覚えておくと気が楽になる。</p>
+            <p>ついでに、1レベルあたりに直してみた。レベル20→30は1レベルにつき、すな7,500・アメ6.6個。30→40は、すな15,000・アメ18.2個。すなはちょうど2倍、アメは約2.8倍に跳ねる。つまり後半が重いのは「レベルが10個多いから」ではなく、1レベルそのものの値段が上がるからだ。「レベル30で一旦止める」という線引きに、数字の裏付けが付いた気がする。</p>
+          </div>
+        </section>
+
+        <!-- ============ 日課 ============ -->
+        <section id="routine">
+          <h2><span class="no">2</span>毎日の10分</h2>
+          <p>「デイリー」と呼ばれる日課は、全部やっても10分くらい。やらない日があっても罰はない。雨の日は最初の2つだけ、みたいに日によって削れる作りでもある。頭はほぼ使わない。脳死で回せます、くらいの軽さがちょうどいい。</p>
+          <ol class="routine">
+            <li><span class="min">1分</span><b>ポケモンを1匹捕まえる</b><span class="why">毎日続けると連続記録（ストリーク）が育つ。7日目のボーナスがいちばん大きい。</span></li>
+            <li><span class="min">1分</span><b>ポケストップを1回回す</b><span class="why">こちらにも連続記録がある。無料のレイドパスも、ジムの円盤から1日1枚。</span></li>
+            <li><span class="min">5分</span><b>相棒と歩く／ギフトを開ける</b><span class="why">相棒は歩くとアメを拾ってくる。ギフトは1日20個まで開けられて、道具と経験値の補給になる。</span></li>
+            <li><span class="min">3分</span><b>タスクを1つ終わらせる</b><span class="why">「ポケモンを5匹捕まえる」程度の軽いお題で十分。報酬にポケモンや道具が出る。</span></li>
+          </ol>
+
+          <div class="calc">
+            <p class="calc-title">フレンドの経験値、90日でいくらになるのか</p>
+            <p>ギフト交換を勧める理由は、数字にすると分かりやすい。仲良し度が上がる節目ごとに経験値が入る（出典：ポケらく「経験値を効率良く稼ぐ方法まとめ」）。</p>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>仲良し度</th><th>かかる日数</th><th class="num">貰えるXP</th><th class="num">しあわせタマゴ使用時</th></tr></thead>
+                <tbody>
+                  <tr><td>友達</td><td>1日</td><td class="num">3,000</td><td class="num">6,000</td></tr>
+                  <tr><td>仲良し</td><td>7日</td><td class="num">10,000</td><td class="num">20,000</td></tr>
+                  <tr><td>親友</td><td>30日</td><td class="num">50,000</td><td class="num">100,000</td></tr>
+                  <tr><td>大親友</td><td>90日</td><td class="num">100,000</td><td class="num">200,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>1人と大親友になるまでの合計は <b>163,000 XP</b>。参考までに、ポケモンを1匹捕まえる基本は100 XPだから、捕獲1,630匹分。それが「ギフトを送って開ける」だけで入る。しかも大親友まで90日、毎日ギフトを送り続ける前提である。こんなの無理だろ、でもやっちゃうんだな、オタクは。しあわせタマゴ（30分だけ経験値2倍）は、大親友になる日に合わせて使うのが定番とされる。タマゴを合わせた場合の入り方の実測は未確認。ただ、節目の日に合わせ損ねると100,000 XP分もったいない、という計算だけは合っている。</p>
+          </div>
+        </section>
+
+        <!-- ============ 用語 ============ -->
+        <section id="words">
+          <h2><span class="no">3</span>用語 ― 攻略の話に出てくる言葉だけ</h2>
+          <p>全部覚える必要はない。会話や記事で引っかかった言葉を引くための場所。検索できるようにしておいた。</p>
+          <div class="gloss-tools">
+            <input type="search" id="glossSearch" placeholder="言葉を検索（例：すな、CP、レイド）" aria-label="用語集を検索" />
+          </div>
+          <dl class="words" id="glossGrid">
+            <div><dt>CP<span class="en">Combat Power</span></dt><dd>強さの目安の数字。大きいほど強い、くらいで最初は十分。</dd></div>
+            <div><dt>ほしのすな</dt><dd>強化に使う粉。全ポケモン共通で、とにかく枯れる。序盤は貯める専門でいい。</dd></div>
+            <div><dt>アメ</dt><dd>ポケモンごとに貯まる育成素材。進化と強化に使う。同種を捕まえると増える。</dd></div>
+            <div><dt>個体値</dt><dd>1匹ごとの「生まれつきの成績」。星の数でざっくり分かる。博士に「調べてもらう」で確認。</dd></div>
+            <div><dt>レイドバトル</dt><dd>ジムに現れる強いポケモンを、みんなで協力して倒す戦い。勝つと捕まえるチャンスが来る。</dd></div>
+            <div><dt>通常技／ゲージ技</dt><dd>通常技は連打で出す小さい技、ゲージ技はエネルギーが貯まってから出す大きい技。この2つの組み合わせを「技構成」と言う。</dd></div>
+            <div><dt>特別な技（限定技）</dt><dd>イベント期間などにだけ覚えられる技。あとから付けるには貴重な「すごいわざマシンスペシャル」が要る。</dd></div>
+            <div><dt>わざマシン</dt><dd>技を変える道具。ふつうの物は結果がランダム、すごい物は特別な技も選べる。</dd></div>
+            <div><dt>合体（吸収合体）</dt><dd>キュレムが相方を取り込んで別の姿になる仕組み。次の節で図にした。</dd></div>
+            <div><dt>エナジー（合体用）</dt><dd>合体に必要な専用素材。レイドの報酬などで集める。イベントでしか手に入らないことが多い。</dd></div>
+            <div><dt>天候ブースト</dt><dd>実際の天気と合ったタイプが強くなって出る仕組み。雨の日は水タイプ、など。捕まえた時点でレベルが高いので、強化なしで使えることがある。</dd></div>
+            <div><dt>キラポケモン</dt><dd>交換でまれに生まれる、強化のすなが半分で済むポケモン。上の計算の通り、育成コストが文字通り半分になる。</dd></div>
+          </dl>
+          <p class="gloss-empty" id="glossEmpty">見つからなかった。別の言葉で試してほしい。</p>
+        </section>
+
+        <!-- ============ キュレム ============ -->
+        <section id="kyurem">
+          <h2><span class="no">4</span>キュレムの合体 ― 順番を間違えると取り返しがつかない</h2>
+          <p>合体はこのゲームでいちばんややこしい仕組みだと思う。でも覚えることは3つだけだった。</p>
+          <ul class="plain">
+            <li>合体できるのは、キュレム＋レシラム、キュレム＋ゼクロムの2通り。</li>
+            <li><b>強さ（個体値）と色違いは、相方ではなくキュレム側を引き継ぐ。</b>だから育てるのはキュレム。</li>
+            <li>先にキュレムへ「こごえるせかい」を覚えさせてから合体する。これが順番の全て。</li>
+          </ul>
+
+          <figure>
+            <img src="assets/kyurem.png" alt="キュレム（ドラゴン・こおりタイプの伝説ポケモン）" width="800" height="738" loading="lazy" style="max-width:220px" />
+            <figcaption>キュレム本体。合体の主役はこちらで、相方は言ってしまえば材料。</figcaption>
+          </figure>
+
+          <div class="toggle" role="group" aria-label="合体の種類を切り替え">
+            <button type="button" id="btnWhite" aria-pressed="true">ホワイト（レシラムと合体）</button><button type="button" id="btnBlack" aria-pressed="false">ブラック（ゼクロムと合体）</button>
+          </div>
+
+          <div class="diagram" aria-live="polite">
+            <div class="d-row">
+              <div class="d-node"><span class="d-name">キュレム</span><span class="d-sub">本体。個体値はここで決まる<br />※「こごえるせかい」必須</span></div>
+              <span class="d-op">＋</span>
+              <div class="d-node"><span class="d-name" id="partnerName">レシラム</span><span class="d-sub">取り込まれる相方</span></div>
+              <span class="d-op">＋</span>
+              <div class="d-node"><span class="d-name">素材</span><span class="d-sub">右の明細を参照</span></div>
+              <span class="d-op">→</span>
+              <div class="d-node result"><span class="d-name" id="resultName">ホワイトキュレム</span><span class="d-sub" id="resultMove">技が「コールドフレア」に変化<br />ドラゴン／こおり</span></div>
+            </div>
+            <p class="cost-line">素材の明細：キュレムのアメ <b>×30</b> ／ <span id="partnerCandy">レシラム</span>のアメ <b>×30</b> ／ <span id="energyName">ブレイズエナジー</span> <b>×1,000</b></p>
+          </div>
+
+          <div class="warn-line">
+            <p><b>合体の前に、ここだけは確認してほしい。</b>「こごえるせかい」を覚えていないキュレムを合体させても、専用技は付いてこない。あとから専用技だけ付け直す方法もない。分離（元に戻す）はいつでも無料だが、もう一度合体するときは素材がまた全部要る。――つまり、やり直しは「無料」なのに「タダ」ではない。</p>
+          </div>
+
+          <div class="calc">
+            <p class="calc-title">合体の「請求書」を全部並べてみた</p>
+            <p>エナジー1,000という数字だけ見てもピンと来なかったので、両方の合体を別々に作る場合まで広げて、要るものを全部書き出した。合体そのものの素材はポケらくの合体解説、強化分は第1節と同じ表から。</p>
+            <div class="table-scroll">
+              <table class="tnum-wrap">
+                <thead><tr><th>項目</th><th class="num">ホワイト1体</th><th class="num">ホワイト＋ブラック（別個体）</th></tr></thead>
+                <tbody>
+                  <tr><td>エナジー</td><td class="num">ブレイズ 1,000</td><td class="num">ブレイズ 1,000 ＋ ボルト 1,000</td></tr>
+                  <tr><td>キュレムのアメ（合体分）</td><td class="num">30</td><td class="num">60</td></tr>
+                  <tr><td>相方のアメ</td><td class="num">レシラム 30</td><td class="num">レシラム 30 ＋ ゼクロム 30</td></tr>
+                  <tr><td>必要なキュレム本体</td><td class="num">1体（こごえるせかい持ち）</td><td class="num">2体（どちらも、こごえるせかい持ち）</td></tr>
+                  <tr><td>その後レベル40まで強化すると（1体分）</td><td class="num">すな 225,000 ＋ キュレムのアメ 248</td><td class="num">2体なら単純に2倍</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>合体＋強化まで通すと、キュレムのアメは1体で <b>30＋248＝278個</b>。レイド1回で貰えるアメの数を考えると、これは「イベント期間中に何回レイドを回るか」の計画なしには届かない数字だ。エナジーがレイド1回でいくつ貰えるかは開催回によって違うようなので、ここは未確認と書いておく。アメ278個とか、要求量が大概おかしい。こんなの無理だろ、でもやっちゃうんだな、オタクは。分かったのは、<strong>合体は捕まえた後の話ではなく、イベント前から素材を数えておく話</strong>だということ。</p>
+          </div>
+
+          <h3>技の数字も見てみた ― コールドフレアは本当に強いのか</h3>
+          <p>「こおり最強」とよく書かれるけれど、数字はどうなのか。ポケらくの技データ（確認日：2026年11月27日）を並べた。DPSは1秒あたりのダメージの目安。</p>
+          <div class="table-scroll sticky-col">
+            <table class="tw">
+              <thead><tr><th>技（ホワイトキュレム）</th><th>ゲージ</th><th class="num">威力 ※タイプ一致込み</th><th class="num">DPS</th><th>ひとこと</th></tr></thead>
+              <tbody>
+                <tr><td>コールドフレア</td><td>2ゲージ</td><td class="num">108</td><td class="num">54.0</td><td>専用技。小分けに撃てるので、貯めたまま倒される損が少ない</td></tr>
+                <tr><td>ふぶき</td><td>1ゲージ</td><td class="num">156</td><td class="num">52.0</td><td>一撃は大きい。でも貯めている間に倒されると全部パー</td></tr>
+                <tr><td>クロスフレイム</td><td>1ゲージ</td><td class="num">140</td><td class="num">70.0</td><td>ほのお技。数字だけなら最大だが、こおり役としては本筋じゃない</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>面白かったのはここ。ふぶきの方が威力は上なのに、DPSではコールドフレアが少し勝つ。そして「こおりのキバ＋コールドフレア」の組み合わせの総合火力（コンボDPS）は <b>50.3</b> で、メガシンカを除くこおりアタッカーで1位とされている。つまり「最強」の根拠は一撃の大きさじゃなくて、<strong>細かく撃てるのに火力が落ちない</strong>こと。なるほど、と思った。</p>
+          <p class="aside">ついでに。コールドフレアには戦闘の外の効果もあって、使うと10分間だけ捕獲率が1.5倍になる（使用料：すな5,000＋キュレムのアメ5個）。10分で5,000は安くない。レイドの後の捕獲みたいな「絶対に逃がしたくない10分」に切る札、と考えるのが個人的にはしっくり来る。</p>
+
+          <h3>キュレムの技一覧</h3>
+          <p class="small">「今ふつうに手に入るか」で分けた。限定のものは、いつ・どう出たかも一緒に書く。</p>
+          <div class="filter-row" role="group" aria-label="技の絞り込み">
+            <button type="button" class="move-filter" data-filter="all" aria-pressed="true">全部</button><button type="button" class="move-filter" data-filter="now" aria-pressed="false">今ふつうに手に入る</button><button type="button" class="move-filter" data-filter="ltd" aria-pressed="false">限定・特別な技だけ</button>
+          </div>
+          <div class="table-scroll sticky-col">
+            <table id="kyuremMoves" class="tw">
+              <thead><tr><th>技</th><th>種類</th><th>今手に入る？</th><th>ひとこと</th></tr></thead>
+              <tbody>
+                <tr data-kind="now"><td>りゅうのいぶき</td><td>通常技（ドラゴン）</td><td><span class="mark-now">いつでもOK</span></td><td>連打が速くて安定。基本はこれ。</td></tr>
+                <tr data-kind="now"><td>はがねのつばさ</td><td>通常技（はがね）</td><td><span class="mark-now">いつでもOK</span></td><td>出番は少なめ。使うなら、りゅうのいぶきへ。</td></tr>
+                <tr data-kind="now"><td>ドラゴンクロー</td><td>ゲージ技（ドラゴン）</td><td><span class="mark-now">いつでもOK</span></td><td>すぐ撃てる小回り技。対戦向け。</td></tr>
+                <tr data-kind="now"><td>りゅうせいぐん</td><td>ゲージ技（ドラゴン）</td><td><span class="mark-now">いつでもOK</span></td><td>一撃は大きいが、撃ったあと自分の攻撃が下がる。</td></tr>
+                <tr data-kind="now"><td>ふぶき</td><td>ゲージ技（こおり）</td><td><span class="mark-now">いつでもOK</span></td><td>無難なこおり技。主役は下の限定技の方。</td></tr>
+                <tr data-kind="ltd"><td>こごえるせかい<span class="sub">キュレムの特別な技</span></td><td>ゲージ技（こおり）</td><td><span class="mark-ltd">限定</span><span class="sub">初出は2022年12月のキュレムのレイド。以後も登場はイベント時のみ</span></td><td><b>合体のカギ。</b>これを覚えたキュレムだけが合体で専用技を得られる。今は「すごいわざマシンスペシャル」で覚えさせることもできる。</td></tr>
+                <tr data-kind="ltd"><td>コールドフレア<span class="sub">ホワイトキュレムの専用技</span></td><td>ゲージ技（こおり）</td><td><span class="mark-ltd">合体でのみ変化</span></td><td>「こごえるせかい」が合体で変化した姿。わざマシンでは覚えられない。</td></tr>
+                <tr data-kind="ltd"><td>フリーズボルト<span class="sub">ブラックキュレムの専用技</span></td><td>ゲージ技（こおり）</td><td><span class="mark-ltd">合体でのみ変化</span></td><td>ゼクロムと合体したときの変化先。こちらも付け直し不可。</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <dl class="verdict">
+            <dt>残す</dt>
+            <dd>「こごえるせかい」を覚えたキュレム。個体値が高いキュレム（合体の強さはキュレムで決まるため）。この2条件に当てはまるものは、ボックスの奥にでも置いておく。</dd>
+            <dt>消していい</dt>
+            <dd>余った低個体値のキュレムは博士送りでアメに。通常技が「はがねのつばさ」の個体は、消す前に「りゅうのいぶき」への変更を検討する価値はある。</dd>
+            <dt>やること</dt>
+            <dd>①キュレムに「こごえるせかい」があるか確認 → ②エナジー1,000とアメ各30を数える → ③合体。エナジーはイベントのレイドでしか貯まらないので、開催時はそこ優先。</dd>
+          </dl>
+
+          <figure>
+            <img src="assets/white-kyurem.jpg" alt="ホワイトキュレム（キュレムがレシラムを取り込んだ姿）のイラスト" width="794" height="596" loading="lazy" style="max-height:320px; object-fit:contain; border:1px solid var(--line)" />
+            <figcaption>ホワイトキュレム。白い翼がレシラムの名残。ブラックの方は逆に黒くて、電気の意匠が入る。</figcaption>
+          </figure>
+        </section>
+
+        <!-- ============ レシラム ============ -->
+        <section id="reshiram">
+          <h2><span class="no">5</span>レシラムの技 ― クロスフレイム持ちは消すな</h2>
+          <p>合体の相方として名前が出るレシラムだけど、単体でもほのおタイプのエース格として名前が挙がる。ここが話をややこしくする。合体の相方と、ほのおエースは、同じ1体では兼ねられないからだ（理由は下の計算メモ）。</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>技</th><th>種類</th><th>今手に入る？</th></tr></thead>
+              <tbody>
+                <tr><td>ほのおのキバ</td><td>通常技（ほのお）</td><td><span class="mark-now">いつでもOK</span></td></tr>
+                <tr><td>りゅうのいぶき</td><td>通常技（ドラゴン）</td><td><span class="mark-now">いつでもOK</span></td></tr>
+                <tr><td>クロスフレア<span class="sub">レシラムの特別な技</span></td><td>ゲージ技（ほのお）</td><td><span class="mark-ltd">限定</span><span class="sub">レイド登場時に覚えていることがある特別な技。あとからは「すごいわざマシンスペシャル」で習得可</span></td></tr>
+                <tr><td>オーバーヒート</td><td>ゲージ技（ほのお）</td><td><span class="mark-now">いつでもOK</span></td></tr>
+                <tr><td>りゅうせいぐん</td><td>ゲージ技（ドラゴン）</td><td><span class="mark-now">いつでもOK</span></td></tr>
+                <tr><td>ストーンエッジ</td><td>ゲージ技（いわ）</td><td><span class="mark-now">いつでもOK</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <dl class="verdict">
+            <dt>結論だけ</dt>
+            <dd><b>「クロスフレア」持ちのレシラムは貴重品。消さない、技も変えない。</b>おすすめは「ほのおのキバ＋クロスフレア」でほのおエースとして使うこと。合体の相方にする分には、レシラム側の個体値も技も合体先に引き継がれないので、別の個体を充てて問題ない。ここ、地味に大事。いいレシラムを材料にしないこと。</dd>
+          </dl>
+          <div class="calc">
+            <p class="calc-title">レシラムは結局、何体いれば足りるのか</p>
+            <p>気になって数えてみた。前提は第4節の通りで、合体先に引き継がれるのはキュレム側の個体値と技だけ。相方のレシラムの強さは合体先に影響しない。もうひとつ大事な前提として、合体している間、そのレシラムは単体のポケモンとしてバトルに出せない。</p>
+            <p>すると最低ラインは <b>2体</b>になる。ほのおエースとして使う「クロスフレア持ち」が1体、合体の相方に回す別個体が1体。相方用は個体値も技も問わないので、レイドで2体目が手に入れば、それがそのまま相方候補になる。逆に、クロスフレア持ちが1体しかいないなら、それを相方に回すのは待った方がいい。合体している間、エースが不在になる。</p>
+            <p>分離すれば相方は戻ってくる（第4節）ので、1体で交代制にすることもできなくはない。ただ、もう一度合体するたびにエナジー1,000とアメ各30が要る。分離は無料でも、交代制には再合体コストが付く。その分も計算に入れておきたい。</p>
+          </div>
+
+          <figure>
+            <img src="assets/street-play.jpg" alt="街なかでポケモンGOを遊ぶ人たち。スマホを手に集まっている様子" width="600" height="400" loading="lazy" />
+            <figcaption>レイドの日は、タマゴが割れる時間にジムの周りへ。伝説レイドは1人で勝てる設計ではないので、「現地で誰かと一緒」が結局いちばんの近道になる。</figcaption>
+          </figure>
+        </section>
+
+        <!-- ============ 持ちもの ============ -->
+        <section id="goods">
+          <h2><span class="no">6</span>外あそびの持ちもの</h2>
+          <p>歩くゲームなので、道具の差がそのまま快適さに出る。定番として名前の挙がる3つを、効く順に並べた。いきなり全部そろえると財布が死ぬやつです。効く順に、1つずつでいい。価格は2026年11月時点でよく見かける目安で、店によってだいぶ違う。</p>
+
+          <div class="good">
+            <h3>モバイルバッテリー（10,000mAh以上）</h3>
+            <p>画面とGPSを付けっぱなしにするので、電池の減りはふつうの外出の倍ではきかない。容量10,000mAh＋短いケーブルが鉄板で、イベントの日はこれがないと最後まで持たない。<span class="price">目安：3,000円前後から。</span></p>
+            <p class="soon">※ おすすめ商品のリンクは、アフィリエイト登録が済んでからここに入れる。</p>
+          </div>
+          <div class="good">
+            <h3>片耳イヤホン／骨伝導イヤホン</h3>
+            <p>周りの音を聞きながら遊ぶための安全装備、というのが本音。出現音やレイドの合図を聞き逃さないし、画面を見続ける時間も減る。歩きスマホ対策としてがいちばん大きい。</p>
+            <p class="soon">※ おすすめ商品のリンクは準備中。</p>
+          </div>
+          <div class="good">
+            <h3>タッチペン（と、冬はスマホ対応手袋）</h3>
+            <p>冬のレイドは指が冷えて投げにくい。投げる時だけタッチペンにする手もあって、手の負担はだいぶ減る。手が痛い人には特に勧められる品。個人的には、この3つの中でいちばん費用対効果が高いと思う。<span class="price">目安：100円ショップのものでも十分使える。</span></p>
+            <p class="soon">※ おすすめ商品のリンクは準備中。</p>
+          </div>
+        </section>
+
+        <!-- ============ FAQ ============ -->
+        <section id="faq">
+          <h2><span class="no">7</span>つまずいた所</h2>
+          <p>初心者の質問として繰り返し目にする所を、頻度の高そうな順に書く。</p>
+          <details>
+            <summary>ポケモンが多すぎて、どれを残せばいいか分からない</summary>
+            <p>目安は「星3つ以上は残す、それ未満は基本博士送り」。ただし伝説と、特別な技を覚えたポケモンは星の数に関係なく一旦残す。あとから「あれ限定技だった」と気づいても戻せない。</p>
+          </details>
+          <details>
+            <summary>ほしのすなが全然足りない</summary>
+            <p>正常。全員足りていない。第1節の計算の通り、レベル20から40まで1匹で、ほしのすな225,000とアメ248個が要る（出典：ポケらく／みんポケ、確認日2026年11月27日）。対策は「強化するポケモンを絞る」以外にない。レイドで捕まえた伝説は最初から強いので、序盤はそのまま使うのがいちばんの節約になる。天候ブーストの高レベル個体も、強化なしで即戦力。</p>
+          </details>
+          <details>
+            <summary>レイドに1人で勝てない</summary>
+            <p>星5（伝説）は1人では無理な設計。開始直後のロビーに人が集まりやすいので、タマゴが割れる時間にジムへ行く。星1〜3なら育てた手持ちで十分勝てる。無理のない範囲からでいい。</p>
+          </details>
+          <details>
+            <summary>「こごえるせかい」のキュレムを持っているか確認したい</summary>
+            <p>キュレムをタップして下にスクロールすると、覚えている技が見られる。ゲージ技に「こごえるせかい」とあれば合体の準備OK。なければ「すごいわざマシンスペシャル」で覚えさせられるが、貴重な道具なので個体値の良いキュレムにだけ使うこと。</p>
+          </details>
+          <details>
+            <summary>キュレムの合体に必要な素材はいくつですか</summary>
+            <p>キュレムのアメ30個、相方（レシラムまたはゼクロム）のアメ30個、エナジー1,000個。合体前にキュレムが特別な技「こごえるせかい」を覚えている必要がある（出典：ポケらく、確認日2026年11月27日）。合体＋レベル40まで強化まで通すと、キュレムのアメは1体で30＋248＝278個になる。手順は<a href="#kyurem">キュレムの合体の節</a>に図つきで書いた。</p>
+          </details>
+          <details>
+            <summary>レシラムは何体いれば足りますか</summary>
+            <p>最低2体。ほのおエースとして使う特別な技「クロスフレア」持ちが1体と、合体の相方に回す別個体が1体。相方の個体値と技は合体先に引き継がれないので、相方用は個体値を問わない。クロスフレア持ちが1体しかいないなら、それを相方に回すのは待った方がいい。理由は<a href="#reshiram">レシラムの節の計算メモ</a>に書いた。</p>
+          </details>
+          <details>
+            <summary>歩きスマホが心配</summary>
+            <p>捕獲は立ち止まって、が基本。「近くにポケモンが出たときだけ振動で知らせる」設定にしておくと、画面を見続ける時間が減る。自転車や車の運転中のプレイは禁止行為でもあるので、絶対にやめる。</p>
+          </details>
+          <details>
+            <summary>ポケコインを課金なしで貰う方法はありますか</summary>
+            <p>ジム防衛だけで、上限は1日50コイン。30日続いても最大1,500コインで、毎日上限まで届くとは限らない。使い先は、バッグとボックスの拡張（どちらも200コインで容量が50増える、ゲーム内表示、確認日：2026年11月27日）が先。詳しくは<a href="#a-coin">無料コインの記事</a>と<a href="#a-bag">拡張の記事</a>に分けて書いた。</p>
+          </details>
+          <details>
+            <summary>バッグとボックス、拡張はどっちが先ですか</summary>
+            <p>どちらも200コインで容量が50増える（ゲーム内表示、確認日：2026年11月27日）。詰まる頻度が高い方から買うのが答えで、初心者は道具が溢れやすいのでバッグが先になりがち。無料コインの上限（1日50）で割ると、拡張1回は最短4日分になる。</p>
+          </details>
+          <details>
+            <summary>色違いが出る確率はどれくらいですか</summary>
+            <p>公式に発表されていないので、このサイトでは確率の数字を断定していない。攻略サイトや海外の集計では「通常は数百分の一、イベントでは上がる」と書かれることが多いが、集計の母数も方法もバラバラで、そのまま引用すると嘘に近くなる。確実に言えるのは、色違いは遭遇画面で見分けが付くことだけ。</p>
+          </details>
+        </section>
+        <!-- ============ 100本計画 ============ -->
+        <section id="articles">
+          <h2><span class="no">8</span>記事一覧 ― 100本まで書く、という決め方をした</h2>
+          <p>「とりあえず100記事くらい書くまで頑張ってみて。とりあえず百円かせご」という話になったので、行き当たりばったりで増やすのをやめて、先に100本分の題を決めた。題だけ決めておくと、次に何を調べればいいか迷わない。書き手が手を動かさなくていい形――調査と下書きはこちらで回して、出す前に確認だけしてもらう形――を前提にしている。</p>
+          <p>公開済みの記事は、タイトルを押すと<strong>記事ごとの個別ページ</strong>で開く形にした（URLの末尾に付く #〜 が、その記事だけの住所になる）。トップには100本の目次と進み具合を置く。全文が増えたら目次の「公開中」が増えていく。</p>
+          <div class="progress-line">
+            <b>現在 101 本 公開中</b>　（100本計画のうち 95本 ／ 題だけ決めた 5本）<br />
+            <span class="small">内訳：基本の7本（最初の1週間〜つまずいた所）＋ 新着87本 ＋ 公式お知らせ噛み砕き6本 ＋ 100円までの計算1本。どれもタイトルから個別ページで開ける。公式お知らせは速報枠として、この先も発表のたびに足していく。今回、計算で出せる記事（個体値の差、伝説レイドのボール数、月額チケットの損得）と、公式情報・規約の確認で書ける記事（2つ目のアカウント、GOフェストとGOツアーの違い、地域限定、メダル、ベストバディ、遠距離交換ほか）は、実際に出典を確認・計算して全文にした。データ通信量は実測が要るので、実測値を捏造せず「測り方と判断基準」の記事として先に公開している。残り5本（復刻イベントの振り返り、カフェ、サイト運営の2本と、「記事を100本書いたら何が変わるのか」）は材料が揃うまで題のまま置く。水増しで100本に届かせることはしない。</span>
+            <div class="bar" aria-hidden="true"><i></i></div>
+          </div>
+          <p>探し方は単純で、ブラウザのページ内検索（Ctrl+F／スマホは「ページ内を検索」）で言葉を入れれば目次にも本文にも当たる。用語集の検索と合わせて使ってほしい。</p>
+
+          <p class="cat">入門編 1〜20 ― 始めた週に読むもの</p>
+          <ol class="index-list" start="1">
+            <li><a href="#start">最初の1週間 ― 最初にやるのは3つだけ</a> <span class="st pub">公開中・個別ページ</span></li>
+            <li><a href="#routine">毎日の10分 ― やらない日があっても困らない</a> <span class="st pub">公開中・個別ページ</span></li>
+            <li><a href="#words">用語 ― 攻略の話に出てくる言葉だけ</a> <span class="st pub">公開中・個別ページ</span></li>
+            <li><a href="#a-ball">ボールの投げ方 ― カーブとサークル固定</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-berry">きのみの使い分け ― ズリ、パイル、きんのズリ</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-egg">タマゴを孵す順番 ― 2kmから先に割る理由</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-buddy">相棒の選び方 ― ハートとアメの距離</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-evolve">進化させるタイミング ― タマゴと合わせる</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-incense">おこうとルアーモジュールの違い</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-research">フィールドリサーチの捨て方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-stopgym">ポケストップとジムの見分け方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-ar">スナップショットとARの切り方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-settings">設定で最初に変える所 ― 振動と省電力</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-account">アカウントの名前とチームの選び直し</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-kids">子どもと一緒に遊ぶときの安全設定</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-data">データ通信量はどれくらいか ― 実測待ち、先に測り方を置く</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-oldphone">古いスマホでも遊べるか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-freeze">画面が固まったときの切り分け</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-gps">位置情報がずれる日の対処</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-move">引っ越し・旅行先で変わること</a> <span class="st pub">公開中・下記</span></li>
+          </ol>
+
+          <p class="cat">育成・バトル編 21〜40</p>
+          <ol class="index-list" start="21">
+            <li><a href="#kyurem">キュレムの合体 ― 順番を間違えると取り返しがつかない</a> <span class="st pub">公開中・個別ページ</span></li>
+            <li><a href="#reshiram">レシラムの技 ― クロスフレイム持ちは消すな</a> <span class="st pub">公開中・個別ページ</span></li>
+            <li><a href="#a-gym">ジムに置くポケモン ― 強いより「やる気が減りにくい」</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-gbl">GOバトルリーグ、最初は負けていい</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-rocket">ロケット団 ― したっぱ、リーダー、サカキの順番</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-mega">メガシンカの基本 ― エナジーと8時間</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-eggstar">しあわせタマゴとほしのかけらの重ね方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-type">タイプ相性を1枚で覚える方法</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-shadow">シャドウポケモンは浄化するか、そのままか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-tm">わざマシンの無駄遣いを減らす</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-candyxl">アメXLが要るのはいつからか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-cplimit">CP上限とリーグのレギュレーション</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-raidnum">レイドで貢献度より大事な「倒し切る人数」</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-boostuse">天候ブースト個体をそのまま使う節約術</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-secondmove">2つ目のゲージ技を解放する値段の差</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-ivdiff">個体値0％と100％、実戦でどれだけ違うか ― 計算してみた</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-counter">カウンターを調べる癖の付け方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-goldrazz">ジム防衛で金ズリ防衛はできるのか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-practice">フレンド対戦で練習する意味</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-passback">負けたレイドのパスは戻るのか</a> <span class="st pub">公開中・下記</span></li>
+          </ol>
+
+          <p class="cat">イベント・レイド編 41〜60</p>
+          <ol class="index-list" start="41">
+            <li><a href="#a-comday">コミュニティ・デイの3時間の使い方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-spotlight">スポットライトアワーは何をする時間か</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-raidhour">レイドアワーに遅れて着いたら</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-remote">リモートレイドパスの使いどころ</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-invite">招待レイドで抜けるタイミング</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-shiny">色違いの確率について、調べたことと未確認なこと</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-legacymove">イベント限定技は誰に付くのか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-festtour">GOフェストとGOツアーは何が違うのか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-ticket">チケットを買う前に見る所</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-wildarea">ワイルドエリアのような大型イベントの持ちもの</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-stamprally">スタンプラリー系イベントの回り方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-season">シーズンが変わると何が入れ替わるのか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-pikachu">限定ピカチュウは残すべきか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-nest">大発生と巣の違い</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-weatherbonus">天気とイベントボーナスの重なり</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-raidday">レイドデイの周回と休憩の配分</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-raidballs">伝説レイドでボールが何球もらえるか ― 内訳を計算した</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-catchcalm">捕獲チャレンジで焦らない投げ方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-eventend">イベント終了直前にやることリスト</a> <span class="st pub">公開中・下記</span></li>
+            <li>復刻イベントで前回の反省を使う <span class="st">題決定</span></li>
+          </ol>
+
+          <p class="cat">コレクション・交換編 61〜80</p>
+          <ol class="index-list" start="61">
+            <li><a href="#a-trade">交換でキラを狙う ― 古いポケモンほど、の話</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-search">ボックス整理 ― 検索文字列の作り方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-tag">タグの付け方で迷子を減らす</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-transfer">博士送りにしていい線引き、図鑑別</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-shinycheck">色違いを送る前に確認する所</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-costume">コスチュームポケモンの置き場</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-regional">地域限定ポケモンは交換でしか埋まらないのか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-dex">図鑑の「見た」「捕まえた」の差</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-medal">メダルの種類と、狙って取れるもの</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-bestbuddy">ベストバディの勲章は飾りか実用か</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-nickname">ポケモンの名前変更で管理する手もある</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-screenshot">スクリーンショットで記録を残す</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-multiacct">2つ目のアカウントは規約上どうなのか ― 規約を読んだ</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-tradecost">交換コストのすな一覧をどう読むか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-specialtrade">特別な交換は1日1回だけ、の使い先</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-tradedist">遠距離交換の期間はいつ来るのか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-luckyfriend">キラフレンドになったら何を交換するか</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-collection">コレクションチャレンジの詰まりどころ</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-vivillon">ポストカードとビビヨンの模様集め</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-keepcriteria">捨てられないポケモンを減らす考え方</a> <span class="st pub">公開中・下記</span></li>
+          </ol>
+
+          <p class="cat">節約・道具・外遊び編 81〜100</p>
+          <ol class="index-list" start="81">
+            <li><a href="#goods">外あそびの持ちもの ― 効く順に3つ</a> <span class="st pub">公開中・個別ページ</span></li>
+            <li><a href="#faq">つまずいた所 ― 先に書いておく</a> <span class="st pub">公開中・個別ページ</span></li>
+            <li><a href="#a-coin">ポケコインの無料分 ― ジム防衛で1日50</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-bag">バッグとボックス、拡張はどっちが先か</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-weather">雨の日・冬の日 ― 無理をしない遊び方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-nobuy">初心者が買わなくていいもの</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-first1000">課金するなら最初の1,000円の使い先</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-ticketcost">月額で考えるチケットの損得</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-battery">モバイルバッテリーの容量の選び方</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-heat">スマホの熱対策、夏のレイド</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-hand">手が痛い人のためのタップを減らす設定</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-luup">LUUPのようなシェア移動と歩数の兼ね合い</a> <span class="st pub">公開中・下記</span></li>
+            <li>カフェでできること、できないこと <span class="st">題決定</span></li>
+            <li><a href="#a-night">夜に歩くときの明るさと安全</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-gift">旅行先でギフトを集める意味</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#a-photo">写真を撮るときの許可とマナー</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#goal100">このサイトで100円を目指す計算</a> <span class="st pub">公開中・次節</span></li>
+            <li>アフィリエイトリンクを置く場所の決め方 <span class="st">題決定</span></li>
+            <li>記事を100本書いたら何が変わるのか <span class="st">題決定・100本到達時に書く</span></li>
+            <li>読者からの質問で作る記事の募集の仕方 <span class="st">題決定</span></li>
+          </ol>
+          <p class="cat">公式お知らせ噛み砕き ― 発表のたびに足す速報枠</p>
+          <ol class="index-list">
+            <li><a href="#news-inteleon">キョダイマックスインテレオンのマックスバトルデイ ― 12月5日（土）14時〜17時、3時間だけ</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#news-champions">『Pokémon Champions』コラボイベント ― 12月8日〜14日、伝説レイドが8体ローテーション</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#news-tropical">「熱帯楽園」イベント ― 12月1日〜7日、ナマコブシ初登場</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#news-gopass-dec">「GOパス：12月」― 12月1日〜1月5日、キュレムとジゲンふかそうち</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#news-dec-update">12月の最新情報 ― 熱帯楽園、イーブイのコミュニティ・デイ、メテノシャワー、ジム表示の改善</a> <span class="st pub">公開中・下記</span></li>
+            <li><a href="#news-choose-path">シーズン「うたた寝の途」の「選べるタイムチャレンジ」― イベントのない週は自分でコースを選ぶ</a> <span class="st pub">公開中・下記</span></li>
+          </ol>
+          <p class="small">目次の題は2026年11月27日に決めたもの。ゲームの仕様変更で題が合わなくなったら、無理に書かずに差し替える。公式お知らせ噛み砕きは題リストとは別枠で、公式発表のたびに追加する。</p>
+        </section>
+
+        <!-- ============ 新着87本 ============ -->
+        <section id="new-articles">
+          <h2><span class="no">9</span>新着記事87本 ― 1本ごとに結論を先に書く</h2>
+          <p>短い記事をまとめて置く場所。どの記事も、最初の一文が結論で、数字には出どころと確認日を付けた。タイトルを押すと、その記事だけの個別ページで開く。長い解説が要る題は、ここを下書きにして別途ふくらませる。</p>
+
+          <article class="mini" id="a-ball">
+            <h3>ボールの投げ方 ― カーブとサークル固定</h3>
+            <p class="meta">入門編 No.4 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>カーブボールは、まっすぐ投げるより捕獲率が上がる仕組みとして攻略サイトで一貫して紹介されている。最初は「回して、斜めに放す」だけでいい。</p>
+            <p>定義を一文で言うと、カーブボールとは、ボールを回転させてから投げ、捕獲判定にボーナスが付く投げ方である。サークルの色は残り捕獲率の目安で、緑→黄→赤の順に逃げられやすい。サークルが小さいときに当てると Nice／Great／Excellent の判定が出て、経験値ボーナスが付く（ゲーム内表示、確認日：2026年11月27日）。</p>
+            <dl class="verdict"><dt>やること</dt><dd>通常捕獲はカーブに統一する。伝説の捕獲チャレンジでは、相手の攻撃動作の直後に投げる「サークル固定」を使う。</dd><dt>消していい（やめていい）</dt><dd>毎回Excellentを狙う投げ方。時間がかかる割に、通常捕獲では割に合わない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-berry">
+            <h3>きのみの使い分け ― ズリ、パイル、きんのズリ</h3>
+            <p class="meta">入門編 No.5 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>きのみは3種類だけ使い分ければ足りる。ふつうの捕獲はズリ、逃がしたくない相手は きんのズリ、アメを増やしたい相手はパイルである。</p>
+            <div class="table-scroll"><table><thead><tr><th>きのみ</th><th>効果（定義）</th><th>使う場面</th></tr></thead><tbody>
+            <tr><td>ズリのみ</td><td>捕まえやすくなる実</td><td>サークルが赤い通常捕獲</td></tr>
+            <tr><td>きんのズリのみ</td><td>ズリより強く捕まえやすくなる実</td><td>伝説レイドの捕獲、色違いの伝説</td></tr>
+            <tr><td>パイルのみ</td><td>捕まえたときのアメが2倍になる実</td><td>アメが欲しいポケモンの捕獲</td></tr>
+            <tr><td>ぎんのパイルのみ</td><td>捕まえやすさとアメ2倍が両方付く実</td><td>レアなポケモンを確実に、かつアメ付きで</td></tr>
+            </tbody></table></div>
+            <p class="small">効果の細かい倍率は攻略サイト間で表記が揺れるため、この記事では倍率の数字は未確認として載せていない。使い分けの順番だけ覚えれば実用上は足りる。</p>
+          </article>
+
+          <article class="mini" id="a-egg">
+            <h3>タマゴを孵す順番 ― 2kmから先に割る理由</h3>
+            <p class="meta">入門編 No.6 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>無料のふかそうちは1個しかないので、短いタマゴから回して枠を空ける方が、止まっている時間が短い。</p>
+            <p>タマゴの距離は 2km／5km／7km／10km／12km の5種類がゲーム内に表示される（確認日：2026年11月27日）。7kmはギフトから、12kmはロケット団のリーダー撃破で手に入る枠。有料のふかそうちを買う前に、まず2kmと5kmを無料枠で回し切る。10kmと12kmは中身の候補が絞られる枠なので、イベントのボーナス期間にまとめて割る手もある。</p>
+            <dl class="verdict"><dt>残す</dt><dd>10km・12kmタマゴは、割るタイミングを選ぶために少し寝かせてよい。</dd><dt>やること</dt><dd>タマゴの枠が満杯のままポケストップを回さない。枠が埋まっていると新しいタマゴが入らない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-buddy">
+            <h3>相棒の選び方 ― ハートとアメの距離</h3>
+            <p class="meta">入門編 No.7 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>相棒は「アメが足りないポケモン」から選ぶ。歩く距離ごとにアメを1個拾う仕組みだからである。</p>
+            <p>アメを拾う距離はポケモンごとに違い、1km／3km／5km／20km のグループがある（ゲーム内表示、確認日：2026年11月27日）。伝説は20kmグループで効率が悪い。育てたい順に並べると、距離が短くてアメが要るポケモンほど相棒向きになる。ハートは「一緒に歩く・おやつ・写真」などで増え、一定数で相棒レベルが上がる。</p>
+          </article>
+
+          <article class="mini" id="a-evolve">
+            <h3>進化させるタイミング ― タマゴと合わせる</h3>
+            <p class="meta">入門編 No.8 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>アメが余る雑魚ポケモンの進化は、しあわせタマゴ（経験値2倍・30分）の時間にまとめてやるのが定番の稼ぎ方である。</p>
+            <p>進化1回で貰える経験値は1,000 XP（タマゴ使用時は2,000 XP）と攻略サイトの表にある（出典：ポケらく、確認日：2026年11月27日）。30分間、進化ボタンを押し続ける作業である。やることは単純、溶けるのは時間。だからこそ、事前にアメと個体を揃えてからタマゴを使う。逆に、図鑑登録が目的の進化は1回で終わるので、タマゴを待つ必要はない。</p>
+          </article>
+
+          <article class="mini" id="a-incense">
+            <h3>おこうとルアーモジュールの違い</h3>
+            <p class="meta">入門編 No.9 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>おこうは「自分に付く」、ルアーは「ポケストップに付く」。歩く日はおこう、止まって座る日はルアー、が使い分けの全部である。</p>
+            <div class="table-scroll"><table><thead><tr><th>道具</th><th>付く場所</th><th>続く時間の目安</th><th>他の人への効果</th></tr></thead><tbody>
+            <tr><td>おこう</td><td>自分の周り</td><td>60分（ゲーム内表示）</td><td>なし</td></tr>
+            <tr><td>ルアーモジュール</td><td>ポケストップ</td><td>30分（ゲーム内表示）</td><td>近くにいる全員に出る</td></tr>
+            <tr><td>さんぽおこう</td><td>自分の周り・歩行中のみ</td><td>15分（ゲーム内表示）</td><td>なし</td></tr>
+            </tbody></table></div>
+            <p class="small">時間は2026年11月27日時点のゲーム内表示。イベントで延長されることがある。</p>
+          </article>
+
+          <article class="mini" id="a-research">
+            <h3>フィールドリサーチの捨て方</h3>
+            <p class="meta">入門編 No.10 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>リサーチの枠は3つしかないので、今日中に終わらない題は捨てていい。捨てても罰はない。</p>
+            <p>定義を一文で言うと、フィールドリサーチとは、ポケストップを回したときに受け取る小さなお題で、報酬と引き換えに解くものである。「レイドで3回勝つ」のような、その日の行動と合わない題が枠を塞ぐのが一番の無駄。ゴミ箱の操作で消して、別のストップで拾い直す方が早い。大発見（7日分のスタンプ）だけは日をまたいで貯まるので、スタンプが付く題を1日1つは終わらせる。</p>
+          </article>
+
+          <article class="mini" id="a-gym">
+            <h3>ジムに置くポケモン ― 強いより「やる気が減りにくい」</h3>
+            <p class="meta">育成・バトル編 No.23 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>ジム防衛は攻撃力より耐久で選ぶ。置く目的は勝つことではなく、コインの条件である「長く居座ること」だからである。</p>
+            <p>ジムに置けるのは同じチームのジムに1人1体までで、伝説ポケモンは置けない（ゲーム内仕様、確認日：2026年11月27日）。HPが高いポケモン、ノーマルタイプの弱点を突かれにくい並びが定番として挙がる。コインの計算は <a href="#a-coin">ポケコインの記事</a> に分けた。</p>
+          </article>
+
+          <article class="mini" id="a-gbl">
+            <h3>GOバトルリーグ、最初は負けていい</h3>
+            <p class="meta">育成・バトル編 No.24 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>バトルリーグは負けても報酬の対象になる仕組みがあるので、勝てる手持ちが揃う前から触っていい。</p>
+            <p>リーグはCP上限で分かれていて、スーパーリーグはCP1,500以下が基本の枠（ゲーム内表示、確認日：2026年11月27日）。序盤は「タイプ相性で不利を引かない」だけで十分戦える。逆に、対戦そのものが苦手なら話は別で、やらなくていい人はマジでやらなくていい。報酬はあるが、義務ではない。育成コストを抑える意味でも、上限が低いリーグから始める方が ほしのすな に優しい。<a href="#start">第1節の計算</a>の通り、強化は後半ほど高い。</p>
+          </article>
+
+          <article class="mini" id="a-rocket">
+            <h3>ロケット団 ― したっぱ、リーダー、サカキの順番</h3>
+            <p class="meta">育成・バトル編 No.25 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>ロケット団は階段になっていて、したっぱを6回倒すと部品が揃い、リーダー、最後にサカキへ進む。</p>
+            <p>したっぱのセリフで使うタイプのヒントが出るのが公式の手がかり。勝つとシャドウポケモンの捕獲チャレンジになる。リーダーを倒すと12kmタマゴの入手に繋がる（<a href="#a-egg">タマゴの記事</a>参照）。サカキ戦はスペシャルリサーチの進行で現れる特別枠で、伝説のシャドウポケモンが報酬になる回がある。開催中の対象ポケモンは時期で変わるため、ここでは未確認として名前を挙げない。</p>
+          </article>
+
+          <article class="mini" id="a-mega">
+            <h3>メガシンカの基本 ― エナジーと8時間</h3>
+            <p class="meta">育成・バトル編 No.26 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>メガシンカは「8時間だけ姿と強さが変わる」仕組みで、初回だけメガエナジーが要り、2回目以降は休ませた後に安くなる。</p>
+            <p>定義を一文で言うと、メガシンカとは、専用素材メガエナジーを使ってポケモンを一時的に強化する仕組みである。同時にメガシンカできるのは1体まで（ゲーム内表示、確認日：2026年11月27日）。レイドで使うと、同じタイプの技を出す味方全体にも火力の後押しが付く。エナジーの必要数はポケモンごとに違うので、数字は個別の画面で確認するのが確実。</p>
+          </article>
+
+          <article class="mini" id="a-eggstar">
+            <h3>しあわせタマゴとほしのかけらの重ね方</h3>
+            <p class="meta">育成・バトル編 No.27 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>しあわせタマゴは経験値2倍、ほしのかけらは ほしのすな1.5倍、どちらも30分だけ続く。使う日は「節目が重なる日」に寄せる。</p>
+            <div class="table-scroll"><table><thead><tr><th>道具</th><th>効果</th><th>続く時間</th><th>合わせる節目</th></tr></thead><tbody>
+            <tr><td>しあわせタマゴ</td><td>経験値（XP）が2倍</td><td>30分</td><td>大親友になる日（100,000 XP→200,000 XP）／大量進化</td></tr>
+            <tr><td>ほしのかけら</td><td>ほしのすなが1.5倍</td><td>30分</td><td>バトルリーグの報酬受取／捕獲数が多いイベント時間</td></tr>
+            </tbody></table></div>
+            <p class="small">倍率と時間はゲーム内表示（確認日：2026年11月27日）。大親友の経験値は<a href="#routine">第2節の表</a>が出典。</p>
+          </article>
+
+          <article class="mini" id="a-shiny">
+            <h3>色違いの確率について、調べたことと未確認なこと</h3>
+            <p class="meta">イベント・レイド編 No.46 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>色違いの確率は公式に発表されていない。だからこのサイトでは、確率の数字を断定しない。</p>
+            <p>攻略サイトや海外の集計では「通常は数百分の一、イベントでは上がる」と書かれることが多いが、集計母数も方法もバラバラで、そのまま引用すると嘘に近くなる。確実に言えるのは2つだけ。色違いは捕まえるまで（遭遇画面で）見分けが付くこと、そして伝説の色違いは捕獲チャレンジで逃げない仕様と紹介されることが多いこと――後者も断定は避けて、未確認と書いておく。数字を書くなら集計の出どころまで書く、がこのサイトの決め事。なお、確率が分からないまま色違いを追い続ける行為そのものについては、沼です。以上。</p>
+          </article>
+
+          <article class="mini" id="a-trade">
+            <h3>交換でキラを狙う ― 古いポケモンほど、の話</h3>
+            <p class="meta">コレクション・交換編 No.61 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>交換したポケモンはまれにキラポケモンになり、強化の ほしのすな が半分で済む。古くからボックスにいるポケモンほどキラになりやすい、と攻略サイトでは説明される。</p>
+            <p>計算に直すと分かりやすい。第1節のレベル20→40で225,000の ほしのすな が、キラなら112,500で済む。差は112,500、捕獲に換算すると1,125匹分（捕獲1匹＝すな100の単純換算）。だから「古いポケモンを博士に送るな」は、ここでも効いてくる。交換には相手との距離と ほしのすな のコストが要り、伝説や色違いの交換は「特別な交換」として1日1回までの枠に入る（ゲーム内表示、確認日：2026年11月27日）。キラが出るまでフレンドと交換を繰り返す作業は、時間が溶けるお知らせです！　やるなら休みの日にまとめて、が現実的な線になる。</p>
+            <dl class="verdict"><dt>残す</dt><dd>捕まえた日付が古いポケモンは、交換材料として残す価値がある。</dd><dt>消していい</dt><dd>最近捕まえた低個体値の余りは、通常通り博士送りでよい。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-coin">
+            <h3>ポケコインの無料分 ― ジム防衛で1日50</h3>
+            <p class="meta">節約・道具編 No.83 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>課金なしでポケコインを貰う道はジム防衛だけで、上限は1日50コインである。</p>
+            <p>数字を並べると計画が立つ。1日50コインが上限なら、30日で最大1,500コイン。実際は毎日上限まで届くとは限らないので、半分の750コインを現実の線として置く方が計画が崩れない。コインの使い先は<a href="#a-bag">次の記事の拡張</a>が先で、ボックスとバッグは値段が同じ200コインである。</p>
+          </article>
+
+          <article class="mini" id="a-bag">
+            <h3>バッグとボックス、拡張はどっちが先か</h3>
+            <p class="meta">節約・道具編 No.84 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>拡張はどちらも200コインで容量が50増える（ゲーム内表示、確認日：2026年11月27日）。詰まる頻度が高い方から買う、が答えで、初心者は道具が溢れやすいのでバッグが先になりがちである。</p>
+            <div class="table-scroll"><table><thead><tr><th>拡張</th><th class="num">値段</th><th class="num">増える量</th><th>1枠あたり</th></tr></thead><tbody>
+            <tr><td>道具バッグ</td><td class="num">200コイン</td><td class="num">+50</td><td>4コイン</td></tr>
+            <tr><td>ポケモンボックス</td><td class="num">200コイン</td><td class="num">+50</td><td>4コイン</td></tr>
+            </tbody></table></div>
+            <p>無料コインの上限（1日50）で割ると、拡張1回は最短4日分。だからこそ、拡張の前に「捨てる・送る」で空けられる分を先に空ける。タイトル通りである。</p>
+          </article>
+
+          <article class="mini" id="a-weather">
+            <h3>雨の日・冬の日 ― 無理をしない遊び方</h3>
+            <p class="meta">節約・道具編 No.85 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>悪天候の日は、外でしかできないことを諦めても損は小さい。ギフト開封、リサーチ整理、ボックス整理は室内で完結する。</p>
+            <p>第2節の日課10分のうち、家の中で終わるのはギフトとタスク整理の部分。捕獲とポケストップは翌日に回しても、連続記録が切れる程度で取り返しは付く。冬は手袋とタッチペンの話が<a href="#goods">持ちものの記事</a>にある。無理をして体調を崩す方が、ゲーム的にも一番の損になる。</p>
+          </article>
+
+          <article class="mini" id="a-nobuy">
+            <h3>初心者が買わなくていいもの</h3>
+            <p class="meta">節約・道具編 No.86 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>序盤のコインは拡張（<a href="#a-bag">前々記事</a>）に寄せて、ボールと回復薬の単品買いは後回しでいい。どちらもポケストップとギフトで日常的に補充されるからである。</p>
+            <ul class="plain">
+              <li><strong>買わなくていい：</strong>モンスターボールの小口パック。散歩で回る方が単価が安い。</li>
+              <li><strong>買わなくていい：</strong>序盤の有料ふかそうち。無料枠の回転を覚えてからで遅くない。</li>
+              <li><strong>買ってよい：</strong>バッグ／ボックス拡張。容量はプレイ時間そのものに効く。</li>
+              <li><strong>場合による：</strong>レイドパス。現地で人が集まる日に使う分だけなら無駄になりにくい。</li>
+            </ul>
+          </article>
+
+          <article class="mini" id="a-stopgym">
+            <h3>ポケストップとジムの見分け方</h3>
+            <p class="meta">入門編 No.11 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>青い円盤がポケストップ、塔のように立っているのがジム。ストップは「道具をもらう場所」、ジムは「戦う場所」と覚えれば足りる。</p>
+            <p>ストップは近づくと円盤が開いて、回すとボールやきのみが出る。フィールドリサーチの題をもらうのもここ。ジムはチームの色（青・赤・黄）に染まっていて、レイドバトルと防衛（＝無料コインの出どころ）の舞台になる。同じ場所が両方になることはないので、地図で見分けるのは簡単な方。</p>
+            <dl class="verdict"><dt>やること</dt><dd>散歩中はストップを回すのを優先する。ジムは、レイドのタマゴがあるときと、自分のチーム色で空きがあるときだけ寄る。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-ar">
+            <h3>スナップショットとARの切り方</h3>
+            <p class="meta">入門編 No.12 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>捕獲のARは切っていい。背景が固定されて、ボールが格段に投げやすくなる。</p>
+            <p>捕獲画面の右上にあるARの切り替えをオフにすると、ポケモンが固定の背景に表示される。歩きながらでも画面が揺れないので、カーブボール（<a href="#a-ball">投げ方の記事</a>）との相性がいい。スナップショット（GOスナップショット）はポケモンの写真を撮る機能で、相棒のハート稼ぎと「写真を撮る」系のリサーチに使う。撮ること自体にコストはかからない。</p>
+            <dl class="verdict"><dt>やること</dt><dd>捕獲はARオフを標準にする。スナップショットは、相棒と遊ぶついでに1日1枚で十分。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-settings">
+            <h3>設定で最初に変える所 ― 振動と省電力</h3>
+            <p class="meta">入門編 No.13 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>最初に変える設定は3つだけ。①ポケモンが出たときだけ振動で知らせる、②バッテリーセーバー、③いつでも冒険モード。この3つで、画面を見続ける時間と電池の減りが両方減る。</p>
+            <p>振動があれば歩きスマホになりにくい（<a href="#faq">つまずいた所</a>の歩きスマホの話とセット）。バッテリーセーバーは、スマホを逆さにしてポケットに入れると画面が暗くなる省電力機能。いつでも冒険モードは、アプリを閉じていても歩いた距離をタマゴと相棒の距離に数えてくれる仕組みで、これだけは絶対にオン。逆に音は、出現音をイヤホンで聞く派（<a href="#goods">持ちものの記事</a>）でなければ消して困らない。</p>
+            <dl class="verdict"><dt>やること</dt><dd>この3つを設定したら、あとは触らなくていい。設定画面で迷う時間がいちばんもったいない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-freeze">
+            <h3>画面が固まったときの切り分け</h3>
+            <p class="meta">入門編 No.18 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>固まったら、まずアプリの再起動。それで直らなければ通信の確認、最後に端末の再起動、の順で見る。</p>
+            <p>ポケモンのデータは端末ではなくアカウント側に保存されているので、アプリを落として開き直しても、捕まえたポケモンは消えない。怖がらずに再起動するのが第一手になる。レイドの最中に固まった場合は、再起動して同じジムを開き直すと戦闘に戻れることがある（戻れないこともある。ここは未確認として断言しない）。再インストールは最終手段で、その前に「どのアカウントでログインしているか」だけは必ず確認する。連携方法を忘れたまま消すのが、この手の事故でいちばん多いパターンだ。</p>
+            <dl class="verdict"><dt>やること</dt><dd>再起動→通信確認→端末再起動。ログイン方法のメモだけは、元気なうちに取っておく。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-gps">
+            <h3>位置情報がずれる日の対処</h3>
+            <p class="meta">入門編 No.19 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>位置が飛ぶ日は、端末の位置情報設定を「高精度」にして、Wi-Fiをオンにする。それでもずれる場所（地下、高層ビルの谷間）はゲーム側の問題ではないので、諦めて移動する。</p>
+            <p>GPSのずれは、捕まえられないだけでなく「歩いたのに距離が数えられない」という損に直結する。建物の中では衛星よりWi-Fiの電波で位置を出す方が安定するので、Wi-Fiを切っている人はオンにするだけで改善することが多い。逆に、電車や車での速い移動中は、捕獲やポケストップが制限される仕様がある。「ずれている」のか「速すぎる」のかで、対処は真逆になる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>高精度＋Wi-Fiオン。移動中は「タマゴの距離だけ進めばいい日」と割り切る。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-type">
+            <h3>タイプ相性を1枚で覚える方法</h3>
+            <p class="meta">育成・バトル編 No.28 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>18タイプの相性を全部覚える必要はない。覚えるのは「よく戦う相手の弱点」だけで、あとはバトル画面の表示が答え合わせをしてくれる。</p>
+            <p>バトル中、技を出すと「効果はばつぐんだ！」「効果はいまひとつのようだ…」と画面に出る。この表示がそのまま相性の答えになる。初心者が先に押さえる価値があるのは、レイドでよく出る伝説の弱点で、たとえばドラゴンタイプには こおり・ドラゴン・フェアリーが刺さる。逆に、自分のエースが何に弱いかも同じくらい大事で、弱点を突かれると想像以上に速く溶ける。相性表を全部暗記し始めたら、それはもう時間が溶けるお知らせです！　<a href="#a-counter">カウンターの記事</a>の「レイド前に30秒調べる」癖の方が、結局は速くて正確。</p>
+            <dl class="verdict"><dt>残す</dt><dd>弱点を突けるタイプ違いのエースを、タイプごとに1体ずつ。</dd><dt>やること</dt><dd>レイド前に、相手のタイプと弱点だけ確認する。自分のエースの弱点も一度は見ておく。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-shadow">
+            <h3>シャドウポケモンは浄化するか、そのままか</h3>
+            <p class="meta">育成・バトル編 No.29 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>使う予定のあるシャドウは、浄化しない。シャドウのままだと攻撃が上がる代わりに打たれ弱くなる仕様で、その個性ごと使うのが基本になる。</p>
+            <p>攻略サイトの整理では、シャドウは攻撃が1.2倍、防御が約0.83倍とされる（確認日：2026年11月27日）。つまり「速く倒す代わりに、速く倒される」。レイドのアタッカーとしては、この個性がそのまま強みになる。一方、浄化するとレベル25まで引き上げられ、個体値が各+2され、覚える技は「おんがえし」に変わる。個体値があと少しで満点になる個体は、浄化で100％に届く計算になるので、そちらは浄化の価値がある。注意点は通常技の「やつあたり」で、ふつうのわざマシンでは消せず、ロケット団のイベント期間だけ変更できる。消せる期間を逃すと、次の機会まで「やつあたり」持ちで固定される。</p>
+            <dl class="verdict"><dt>残す</dt><dd>高個体値のシャドウと、伝説のシャドウ。使うアタッカーはシャドウのまま育てる。</dd><dt>浄化していい</dt><dd>図鑑登録用と、浄化で個体値100％に届く個体。</dd><dt>やること</dt><dd>「やつあたり」を消せる期間が来たら、使うシャドウから先に消す。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-secondmove">
+            <h3>2つ目のゲージ技を解放する値段の差</h3>
+            <p class="meta">育成・バトル編 No.35 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>2つ目のゲージ技は、ポケモンごとに値段がまったく違う。伝説クラスでは ほしのすな100,000とアメ100個（解放前の確認画面に表示される）。気軽に押すボタンではない。</p>
+            <p><a href="#start">第1節</a>の乱暴な換算（捕獲1匹＝すな100）で言うと、100,000のすなは捕獲1,000匹分。アメ100個も、そのポケモンを捕まえ続けないと貯まらない。解放する価値があるのは、対戦（<a href="#a-gbl">GOバトルリーグ</a>）で技の打ち分けが勝敗を分けるポケモンと、レイドで相手に合わせて技を替えたいエースだけ。ジム置き用や図鑑用に2つ目は要らない。値段は解放ボタンの画面に必ず表示されるので、押す前にスクリーンショットを撮るくらいの慎重さでちょうどいい。</p>
+            <dl class="verdict"><dt>やること</dt><dd>解放は「使う技の組み合わせを先に決めてから」。順番が逆だと、すなだけが消える。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-counter">
+            <h3>カウンターを調べる癖の付け方</h3>
+            <p class="meta">育成・バトル編 No.37 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>レイドの前に30秒だけ、相手の弱点と「対策ポケモン」を調べる。この30秒があるかどうかで、勝率も使う回復薬の数も変わる。</p>
+            <p>手順は固定していい。①レイド画面で相手の名前とタイプを見る、②攻略サイトの対策表で弱点を確認する、③自分の手持ちから、弱点を突ける技を持つポケモンをCPの高い順に並べる。手持ちが薄いうちは、<a href="#a-type">タイプ相性の基本</a>だけで十分戦える。調べる場所は1サイトに決めておくのがコツで、あちこち見比べ始めると30秒が5分になる。時間が溶けるのは、だいたいこのパターン。</p>
+            <dl class="verdict"><dt>やること</dt><dd>行きの電車や信号待ちで調べ終える。ロビーに入ってから調べ始めない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-comday">
+            <h3>コミュニティ・デイの3時間の使い方</h3>
+            <p class="meta">イベント・レイド編 No.41 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>コミュニティ・デイは、対象ポケモンが大量に出る月1回の3時間。やることは「捕まえる→アメを貯める→時間内に進化させる」の3つだけ。</p>
+            <p>進化の順番が大事なのは、イベント時間内に最終進化させると特別な技を覚える回があるから（対象と技は回ごとの公式発表で確認する）。だから配分は、最初の2時間で捕獲とアメ集め、最後の1時間で個体値を見て進化、が崩れにくい。ボールとバッグの空きは前日までに用意する。当日にバッグ整理を始めるのが、いちばんあるあるの時間ロス。色違いも出やすい日とされるので、捕獲数はそのまま抽選回数になる。時間が溶けるお知らせです！　3時間ぶっ通しで歩く日なので、水分とバッテリー（<a href="#goods">持ちものの記事</a>）は先に固めておく。</p>
+            <dl class="verdict"><dt>残す</dt><dd>個体値の高い個体と色違い。進化させるのはイベント時間内。</dd><dt>やること</dt><dd>前日にバッグを空ける。当日は捕獲→進化の順を守る。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-spotlight">
+            <h3>スポットライトアワーは何をする時間か</h3>
+            <p class="meta">イベント・レイド編 No.42 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>毎週火曜18時〜19時の1時間、決まったポケモンが大量に出て、週替わりのボーナスが付く。やることはボーナスに合わせて決める。</p>
+            <p>ボーナスは週で変わり、捕獲時の経験値2倍、ほしのすな2倍、アメ2倍、博士に送ったときのアメ2倍、進化の経験値2倍、などが入れ替わりで来る（対象とボーナスはゲーム内ニュースで週ごとに発表される）。使い道は単純で、「送るアメ2倍」の週はボックス整理と博士送りの日、「進化の経験値2倍」の週は<a href="#a-evolve">大量進化</a>の日、というようにその週の作業を寄せる。対象ポケモンを本気で狙う週だけ本気を出す、くらいの力加減で続く仕組み。</p>
+            <dl class="verdict"><dt>やること</dt><dd>火曜の夕方、予定がなければボーナスだけ確認して、その週の作業を寄せる。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-remote">
+            <h3>リモートレイドパスの使いどころ</h3>
+            <p class="meta">イベント・レイド編 No.44 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>リモートレイドパスは「現地に行けない伝説レイド」のためにある。近所で人が集まるレイドに使うのはもったいない。</p>
+            <p>リモート参加には1日あたりの回数上限があり、通常は10回まで（イベントで上限が増える例は<a href="#news-inteleon">インテレオンの記事</a>に書いた）。フレンドからの招待で遠くのレイドに入れるのが本体の価値で、近所で人が集まらない問題への、ほぼ唯一の答えになる。使う前の確認はロビーの人数で、開始直前に人が抜ける回では無駄撃ちになる。パスはコインで買う道具なので、無料コインの計算（<a href="#a-coin">1日50</a>）で見ると拡張と取り合いになることも忘れずに。</p>
+            <dl class="verdict"><dt>やること</dt><dd>招待が来たらロビーの人数を見てから入る。使うのは伝説レイドだけ、と先に決めておく。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-search">
+            <h3>ボックス整理 ― 検索文字列の作り方</h3>
+            <p class="meta">コレクション・交換編 No.62 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>ボックス上部の検索は、言葉を3つ覚えるだけで整理の道具になる。最初の3つは「色違い」「キラ」「4*」。</p>
+            <p>「4*」は個体値が満点のポケモンだけを出す検索で、逆の「0*」は最低評価だけを出す。「色違い」「キラ」「シャドウ」も、そのまま言葉で絞れる。記号も使えて、「&amp;」は“かつ”、“!”は“それ以外”、“,”は“または”。たとえば「!色違い&amp;!キラ&amp;!4*」と入れると、大事なものを全部除いた「送ってよい候補」だけが残る。……この絞り込みが完成した瞬間、ボックス整理は沼の入り口になる。眺めて満足して終わる、までがワンセット。実際に送る作業は分けた方がいい。</p>
+            <dl class="verdict"><dt>やること</dt><dd>まず「4*」と「色違い」で大事なものを目視確認してから、除外検索で候補を出す。送る前に、限定技の確認だけはする（このサイトのタイトル通り）。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-tag">
+            <h3>タグの付け方で迷子を減らす</h3>
+            <p class="meta">コレクション・交換編 No.63 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>タグは「送らない理由」ごとに付ける。名前の書き換えより後から変えやすく、<a href="#a-search">検索</a>とも組み合わせられる。</p>
+            <p>付けるタグは少なくていい。たとえば「合体素材」（<a href="#kyurem">キュレム</a>の相方候補など）、「交換用」（古いポケモンやキラ狙いの材料）、「育成予定」（すなが貯まったら強化する個体）の3種類で、初心者のボックスはほぼ回る。タグを付けたポケモンは、ボックスの検索でタグ名を入れればまとめて出せる。逆にタグを増やしすぎると、付ける作業そのものが日課になる。本末転倒なので、3〜5種類に絞るのが線引き。</p>
+            <dl class="verdict"><dt>やること</dt><dd>「送らない理由」がはっきりしている個体にだけ付ける。全匹に付ける必要はない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-specialtrade">
+            <h3>特別な交換は1日1回だけ、の使い先</h3>
+            <p class="meta">コレクション・交換編 No.75 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>伝説・色違い・図鑑にいないポケモンの交換は「特別な交換」で、1日1回だけ。払う ほしのすな は仲良し度で大きく変わるので、急がない交換は大親友になるまで待つ。</p>
+            <div class="table-scroll"><table><thead><tr><th>仲良し度（かかる日数）</th><th class="num">未登録の伝説・色違い</th><th class="num">登録済みの伝説・色違い</th></tr></thead><tbody>
+            <tr><td>友達（1日）</td><td class="num">1,000,000</td><td class="num">20,000</td></tr>
+            <tr><td>仲良し（7日）</td><td class="num">800,000</td><td class="num">16,000</td></tr>
+            <tr><td>親友（30日）</td><td class="num">80,000</td><td class="num">1,600</td></tr>
+            <tr><td>大親友（90日）</td><td class="num">40,000</td><td class="num">800</td></tr>
+            </tbody></table></div>
+            <p>計算すると、未登録の伝説は友達と交換すると100万、大親友なら4万で、25倍違う。差額96万を<a href="#start">第1節</a>の換算（捕獲1匹＝すな100）に直すと捕獲9,600匹分。こんなの無理だろ、でもやっちゃうんだな、オタクは。……いや、これは待てば済む話なので、待つ方が正解。日数の階段は<a href="#routine">第2節のフレンド表</a>と同じ。実際の支払額は交換の確認画面に表示されるので、押す前にそこで最終確認すること。</p>
+            <dl class="verdict"><dt>やること</dt><dd>特別な交換は「大親友の相手」と「本当に欲しい1体」にだけ使う。キラフレンドの発生と重なれば、その1回が最優先（<a href="#a-luckyfriend">次の記事</a>）。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-luckyfriend">
+            <h3>キラフレンドになったら何を交換するか</h3>
+            <p class="meta">コレクション・交換編 No.77 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>キラフレンドになると、次にその相手と交換する1体が確定でキラポケモンになる。使う先は「未登録の伝説」か「色違い」が定番。</p>
+            <p>キラになると強化の ほしのすな が半分で済む（<a href="#a-trade">交換の記事</a>の計算では、レベル20→40で112,500の差）。だから交換する1体は「どうせ育てるつもりのポケモン」が正解で、図鑑埋めだけの1体に使うと恩恵が薄い。キラフレンドは、大親友の相手とのその日最初の交流（ギフト開封や、一緒にレイドを戦うなど）で、まれに発生する。発生したら相手と連絡を取って、交換する日を決める。<a href="#a-specialtrade">特別な交換</a>の1日1回の枠を使うので、その日の枠は空けておく。</p>
+            <dl class="verdict"><dt>残す</dt><dd>育てる予定の伝説は、キラフレンドの相手に渡せる分も含めて取っておく。</dd><dt>やること</dt><dd>発生したら、その日の特別な交換は他のことに使わない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-first1000">
+            <h3>課金するなら最初の1,000円の使い先</h3>
+            <p class="meta">節約・道具編 No.87 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>最初の課金は、見栄えのする道具ではなく「拡張」に寄せる。バッグとボックスの容量は、遊ぶ時間そのものを増やすから。</p>
+            <p>優先順位は、拡張（200コインで+50、<a href="#a-bag">拡張の記事</a>）→現地で人が集まる日に使うレイドパス→それ以外、の順。ふかそうちの買い足しは、タマゴを同時に何個も回したい人向けで、序盤の優先度は低い。コインのパック価格は時期やプラットフォームで変わるため、この記事では金額を断定しない（未確認）。無料コイン（<a href="#a-coin">1日50</a>）の貯まり方と比べて「待てば貯まる額か」を先に計算すると、課金の判断がだいぶ楽になる。なお、このサイト自体の最初の100円（<a href="#goal100">100円までの計算</a>）とは別のお財布の話なので、混ぜないこと。</p>
+            <dl class="verdict"><dt>やること</dt><dd>買う前に「無料コインで何日分か」を1回だけ計算する。それでも欲しければ買う。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-hand">
+            <h3>手が痛い人のためのタップを減らす設定</h3>
+            <p class="meta">節約・道具編 No.91 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>手が痛い日は、タップの回数そのものを減らす。振動通知、バッテリーセーバー、タッチペンの3点で、画面を握って連打する時間はかなり削れる。</p>
+            <p>①出現を振動で知らせる設定にすると、画面を見続ける時間が減る（<a href="#a-settings">設定の記事</a>）。②バッテリーセーバーで、スマホを伏せている間は画面が暗くなる。③投げる操作をタッチペンに替えると、指先への負担が分散する（<a href="#goods">持ちものの記事</a>）。もう一段進むと、公式の自動捕獲デバイス（『Pokémon GO Plus +』など、捕獲とポケストップを自動でやってくれる周辺機器）もある。価格は時期で変わるので未確認としておくが、「手で遊ぶ量を減らす」という目的では最終手段として実在する選択肢。それでも痛い日は、やらないのが正解（<a href="#a-weather">悪天候の記事</a>と同じ結論）。連続記録は切れても戻るが、手は戻らないことがある。</p>
+            <dl class="verdict"><dt>やること</dt><dd>振動＋伏せ置き＋タッチペン。痛みが強い日は休む。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-account">
+            <h3>アカウントの名前とチームの選び直し</h3>
+            <p class="meta">入門編 No.14 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>トレーナーの名前は設定から変更できる。チーム（赤・青・黄の3色）の選び直しは専用の道具「チーム変更メダリオン」が要るので、最初の選択だけは少し考える価値がある。</p>
+            <p>チームで変わるのは、ジムに置ける相手と、レイドで一緒になる味方の色くらいである。強さに差はない。近所のジムがいつも何色かを見ておくと、コインの貰いやすさが少し変わる。メダリオンの価格と販売形態は時期で変わるため未確認としておくが、「タダでは変えられない」ことだけは先に知っておく方がいい。名前は他の人と重複できないので、適当に付けると後で取り合いになる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>チームは近所のジムの色で選ぶ。名前は後から変えられるので、詰まったら仮で進めてよい。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-kids">
+            <h3>子どもと一緒に遊ぶときの安全設定</h3>
+            <p class="meta">入門編 No.15 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>子ども用のアカウントは、最初に作る種類で安全性がだいぶ変わる。子ども向けアカウント（Niantic Kidsなど）では、フレンドやスポンサー付きポケストップなどの機能に保護者が制限をかけられる。</p>
+            <p>通常のアカウントで始めてしまうと、後から子ども向けの制限に切り替えるのは手間がかかる。だから順番は「アカウントの種類を先に決める」が正解になる。具体的にどの機能がどこまで制限できるかは、公式ヘルプの保護者向けページで確認するのが確実で、この記事では項目の細部は未確認として断定しない。外で遊ぶ側の約束――捕獲は立ち止まって、知らない人に付いて行かない――は<a href="#faq">FAQの歩きスマホの答え</a>と同じである。</p>
+            <dl class="verdict"><dt>やること</dt><dd>子どもの分は子ども向けアカウントで作る。制限の範囲は公式ヘルプで先に読む。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-oldphone">
+            <h3>古いスマホでも遊べるか</h3>
+            <p class="meta">入門編 No.17 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>遊べるかどうかは「対応OSの範囲に入っているか」で決まる。対応から外れた端末は、ある日いきなり起動しなくなるのではなく、アップデートのタイミングで遊べなくなる形が多い。</p>
+            <p>対応OSのバージョンは運営が定期的に引き上げるため、この記事に数字を書いてもすぐ古くなる。だから確認先だけ書く。公式ヘルプの「対応デバイス」のページが正本で、確認日時点の数字はそこを見ること。実務的には、OSが対応範囲でもメモリが少ない端末はレイド中に固まりやすい（<a href="#a-freeze">固まったときの記事</a>）。サブ端末として使う場合も、ログイン方法の引き継ぎだけは先に確認しておく。</p>
+            <dl class="verdict"><dt>やること</dt><dd>買い替えや譲渡の前に、公式ヘルプの対応デバイス一覧で自分のOSが範囲内か見る。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-move">
+            <h3>引っ越し・旅行先で変わること</h3>
+            <p class="meta">入門編 No.20 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>場所が変わると、出るポケモンと、ギフトでもらえるポストカードの土地名が変わる。やること自体は変わらない。</p>
+            <p>地域でしか出ない「地域限定ポケモン」がいるため、旅行先は図鑑を埋める数少ない機会になる（<a href="#a-vivillon">ポストカード集めの記事</a>にも関係する）。もう1つ変わるのが時間の扱いで、日課のリセットやレイドの開催時刻は端末のタイムゾーンに連動する。日付変更線を越える移動では「今日」が二重になったり消えたりするので、連続記録を過度に気にしない方がいい。引っ越しの場合は、近所のジムの色が変わる点が<a href="#a-account">チームの記事</a>と地続きになる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>旅行前に、その土地の地域限定が何かを1回だけ調べる。捕るのは現地で、慌てない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-tm">
+            <h3>わざマシンの無駄遣いを減らす</h3>
+            <p class="meta">育成・バトル編 No.30 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>ふつうのわざマシンは「結果がランダム」なのが無駄の正体。覚えられる技の候補が少ないポケモンに使うほど、外れを引く回数が減る。</p>
+            <p>定義を一文で言うと、わざマシンとは、通常技かゲージ技を別の技に変える道具で、ふつうの物は変わり先を選べない。候補が3つあるゲージ技なら、狙いを引く確率は単純計算で3分の1ずつになる。もう1つの地雷が特別な技（限定技）で、限定技を覚えたポケモンにふつうのマシンを使うと、限定技が消えて戻せなくなることがある。<a href="#reshiram">レシラムの記事</a>で「消すな」と書いたのはこの話である。限定技を付け直せるのは「すごいわざマシンスペシャル」だけで、これは貴重品として別枠で数える。</p>
+            <dl class="verdict"><dt>やること</dt><dd>使う前に候補の数を数える。限定技持ちにはふつうのマシンを絶対に使わない。</dd><dt>消していい</dt><dd>「とりあえず回す」マシン遊び。レイドで使う予定のないポケモンへの投入は後回しでいい。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-candyxl">
+            <h3>アメXLが要るのはいつからか</h3>
+            <p class="meta">育成・バトル編 No.31 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>アメXLはレベル40から先（41〜50）の強化にだけ要る素材。レベル40までの育成には無関係なので、初心者のうちは「見かけたら貯まるもの」くらいの扱いでいい。</p>
+            <p>アメXLが手に入るようになるのはトレーナーレベル40からで、捕獲や交換、ふつうのアメ100個からの変換などで集める（ゲーム内表示、確認日：2026年11月27日）。変換のレートは「アメ100個＝アメXL1個」で、数字を並べるとかなり重い。レベル50まで上げる作業は、やることは単純、溶けるのは時間とアメ、の典型である。逆に言えば、レベル40で止める育成なら今まで通りの計算（<a href="#start">第1節の表</a>）で全部まかなえる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>当面は何もしない。アメXLの心配は、エースがレベル40に届いてからで遅くない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-cplimit">
+            <h3>CP上限とリーグのレギュレーション</h3>
+            <p class="meta">育成・バトル編 No.32 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>GOバトルリーグはCPの上限で3つに分かれる。スーパーは1,500以下、ハイパーは2,500以下、マスターは無制限（ゲーム内表示、確認日：2026年11月27日）。</p>
+            <div class="table-scroll"><table><thead><tr><th>リーグ</th><th>CP上限</th><th>育成コストの感触</th></tr></thead><tbody>
+            <tr><td>スーパーリーグ</td><td class="num">1,500以下</td><td>安い。上限が低いので ほしのすな が少なく済む</td></tr>
+            <tr><td>ハイパーリーグ</td><td class="num">2,500以下</td><td>中くらい</td></tr>
+            <tr><td>マスターリーグ</td><td class="num">無制限</td><td>高い。伝説のフル強化が前提になりがち</td></tr>
+            </tbody></table></div>
+            <p>期間限定の特殊カップ（タイプ制限など）も入れ替わりで開催される。細かいレギュレーションはシーズンごとに変わるため、参加前にゲーム内の表示で確認するのが確実で、ここでは3リーグの骨格だけに絞った。初心者はスーパーから、という結論は<a href="#a-gbl">バトルリーグの記事</a>と同じである。</p>
+          </article>
+
+          <article class="mini" id="a-raidnum">
+            <h3>レイドで貢献度より大事な「倒し切る人数」</h3>
+            <p class="meta">育成・バトル編 No.33 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>レイドは「制限時間内に倒し切る」ことが先で、個人の貢献度はその後である。倒せなければ全員がパスを無駄にする。</p>
+            <p>何人いれば倒せるかはボスの強さと参加者の手持ちで変わるため、この記事では人数の断定をしない。代わりに判断の順番を書く。①ロビーに集まった人数を見る、②自分の手持ちが弱点タイプで揃っているか見る、③足りなそうなら開始前に抜ける。星5の伝説を少人数で回すのは上級者の遊びで、こんなの無理だろ、でもやっちゃうんだな、オタクは、という世界である。初心者は「タマゴが割れる直後に人が集まるジム」を選ぶ方が、結果として倒し切る確率が上がる（<a href="#faq">FAQのレイドの答え</a>）。</p>
+            <dl class="verdict"><dt>やること</dt><dd>ロビーの人数と残り時間を見てから入る。倒し切れない戦いにパスを払わない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-boostuse">
+            <h3>天候ブースト個体をそのまま使う節約術</h3>
+            <p class="meta">育成・バトル編 No.34 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>天気とタイプが合った「天候ブースト」の個体は、捕まえた時点でレベルが高い。強化せずにそのままレイドへ連れて行けるので、ほしのすな の節約になる。</p>
+            <p>ブースト時は捕獲時のレベルが通常より高く出る、と攻略サイトでは説明される（出典：ポケらく等の解説、確認日：2026年11月27日）。第1節の計算の通り、強化は後半ほど高い。最初から高いレベルで捕まえれば、その高い区間の強化費をまるごと飛ばせる計算になる。レイドボスも天気でブーストされることがあり、捕獲時のレベルが高い分だけお得、という話はレイドでも同じである。個体値が多少低くても、序盤は「レベルが高い方」が実戦では強い場面が多い。</p>
+            <dl class="verdict"><dt>残す</dt><dd>ブーストで捕まえた高レベルの個体は、個体値が平凡でも当面の戦力として残す。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-goldrazz">
+            <h3>ジム防衛で金ズリ防衛はできるのか</h3>
+            <p class="meta">育成・バトル編 No.38 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>できる。自分のチームのジムに置いたポケモンには、遠くからでも きのみ をあげられて、きんのズリのみ は「やる気」を全回復させる。ただし無敵にはならない。</p>
+            <p>きのみをあげる行為には回数や時間の制限があり、連続で攻撃されている最中に回復を回し続けるのは現実的ではない、というのが実務上の答えになる。制限の細かい数字は仕様変更で動くため未確認としておく。そもそもコインは1日50が上限（<a href="#a-coin">無料コインの記事</a>）なので、何時間も防衛に張り付く見返りは小さい。金ズリは「あと少しで日付が変わる」という場面で1回使うくらいが、費用対効果の釣り合う線である。</p>
+            <dl class="verdict"><dt>やること</dt><dd>防衛は置いたら放置が基本。金ズリは日付またぎの場面だけに温存する。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-practice">
+            <h3>フレンド対戦で練習する意味</h3>
+            <p class="meta">育成・バトル編 No.39 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>フレンド対戦は、負けても何も減らない練習場である。意味は「タイプ相性と技の回転を、実戦の前に手で覚える」ことに尽きる。</p>
+            <p>GOバトルリーグ（<a href="#a-gbl">リーグの記事</a>）と違い、フレンド対戦は勝敗が記録として残らず、リサーチの「対戦する」系のタスク消化にも使える場面がある。報酬目当てで回すものではないので、やらなくていい人はマジでやらなくていい、の側の記事でもある。使うなら、リーグに出す前の3体を決める最終確認として、同じ相手と数回だけ回すのが効率のいい使い方になる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>リーグ参戦の直前に、手持ち3体の相性だけ確認する。長時間の練習は不要。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-passback">
+            <h3>負けたレイドのパスは戻るのか</h3>
+            <p class="meta">育成・バトル編 No.40 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>パスは「戻る」のではない。同じレイドが開催中のあいだは、負けても同じパスで何度でも再挑戦できる。レイドの開催時間が終わると、そこで終わりである。</p>
+            <p>だから負けたときに考えることは2つだけ。①残り時間のうちに、人数や手持ちを立て直して再挑戦できるか。②無理なら、その1枚は諦める。①の判断材料は<a href="#a-raidnum">倒し切る人数の記事</a>に書いた。リモートレイドパスでも同じ考え方で、開催が終わった後の返却はない（ゲーム内仕様、確認日：2026年11月27日）。「勝てる見込みのない戦いに入らない」ことが、実質いちばんのパス節約になる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>負けたらまず開催の残り時間を見る。再挑戦か撤退かを、その場で決める。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-raidhour">
+            <h3>レイドアワーに遅れて着いたら</h3>
+            <p class="meta">イベント・レイド編 No.43 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>レイドアワーは毎週水曜の18時〜19時に対象の伝説が一斉に出る時間で、遅れて着いても終わりではない。人が残っているジムを探すのが先である。</p>
+            <p>集まりは開始直後がいちばん厚く、後半になるほど薄くなる。だから遅刻した日の動きは「駅前など人の多い場所のジムから見る」「ロビーに人数がいる所だけ入る」の2つに絞る。誰もいないジムで1人待ちをするのが一番の時間の無駄になる。どうしても人がいなければ、その日はリモート招待を待つか、潔く諦めて日課だけ終わらせる。週1回の開催なので、1回休んでも取り返しは付く。</p>
+            <dl class="verdict"><dt>やること</dt><dd>遅れた日は人の多い場所のジムだけ見る。ロビーが空なら入らない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-invite">
+            <h3>招待レイドで抜けるタイミング</h3>
+            <p class="meta">イベント・レイド編 No.45 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>抜けるなら早めに抜ける。ロビーの開始カウントが残りわずかになってからの退出は、残った全員の戦力を落とすので避けるのがマナーである。</p>
+            <p>判断の材料は人数とボスの強さで、目安は<a href="#a-raidnum">倒し切る人数の記事</a>と同じ。招待レイドは現地の人数が見えにくい分、「ロビーに入った時点で人数が足りているか」を最初の数秒で見る癖が大事になる。自分が抜けると倒せなくなる人数なら、抜けるのではなく「この編成でいけるか」を先に考える。逆に、自分がいても焼け石に水な人数なら、開始前に抜けるのが全員のためになる。パスは開始前なら消費されない（<a href="#a-passback">パスの記事</a>）。</p>
+            <dl class="verdict"><dt>やること</dt><dd>抜ける判断はロビーの最初の数秒で済ませる。直前の退出はしない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-legacymove">
+            <h3>イベント限定技は誰に付くのか</h3>
+            <p class="meta">イベント・レイド編 No.47 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>限定技が付くのは「期間中に、その条件を満たした個体」だけである。コミュニティ・デイなら期間中に最終進化させた個体、レイドなら期間中に捕まえたボス、というのが基本形。</p>
+            <p>期間の前に捕まえておいた個体を期間中に進化させる、までは対象になることが多い。一方で、期間が終わった後に進化させても付かない。手持ちの在庫個体に後付けする道は「すごいわざマシンスペシャル」だけ（<a href="#a-tm">わざマシンの記事</a>）。だから限定技のイベントは「期間中に進化まで終わらせる」が実務の結論になる。対象の範囲はイベントごとに公式お知らせで指定されるため、細部はその都度お知らせで確認すること。この記事では骨格だけを書いた。</p>
+            <dl class="verdict"><dt>やること</dt><dd>限定技が欲しい個体は、イベント期間中に進化まで済ませる。後付けは基本できない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-ticket">
+            <h3>チケットを買う前に見る所</h3>
+            <p class="meta">イベント・レイド編 No.49 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>チケットは「買わないと参加できないのか」「買わなくても大半は遊べるのか」の切り分けが先。見る所は、期間、対象のポケモン、限定技の有無、自分の空き時間の4つである。</p>
+            <p>有料チケットの多くは「ボーナスと報酬が増える」形で、イベント自体は無料で開かれていることが多い。だから判断は金額ではなく「開催時間に自分が何時間遊べるか」でする。3時間の開催に30分しか出られないなら、チケットの旨みはほぼ回収できない。逆に丸1日出られる大型イベントなら話は変わる。価格と内容はイベントごとに違うため、この記事では金額を断定しない（未確認）。財布が死ぬやつです、と感じる金額なら、それは大体買い時ではない。</p>
+            <dl class="verdict"><dt>やること</dt><dd>買う前に「遊べる時間×ボーナス」を先に見積もる。無料範囲で足りるなら買わない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-season">
+            <h3>シーズンが変わると何が入れ替わるのか</h3>
+            <p class="meta">イベント・レイド編 No.52 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>シーズン（約3か月の区切り）が変わると、野生で出るポケモン、タマゴの中身、巣の顔ぶれ、バトルリーグの開催カップがまとめて入れ替わる。</p>
+            <p>実務で困るのは2つだけ。①「先月まで湧いていたポケモンが消える」ので、アメ集めの計画はシーズンをまたがない方がいい。②GOバトルリーグのランクと報酬がリセットされるので、駆け込みで受け取るものはシーズン終了前に受け取る。切り替わりの具体的な中身は、その都度公式お知らせが出る（このサイトでも<a href="#news-articles">噛み砕きの節</a>で追う）。細かい出現リストは未確認として、ここでは「何が入れ替わるか」の枠だけを押さえる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>シーズン終了前に、リーグ報酬の受け取りと、アメ集めの区切りだけ確認する。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-nest">
+            <h3>大発生と巣の違い</h3>
+            <p class="meta">イベント・レイド編 No.54 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>「巣」は公園など決まった場所に同じポケモンが繰り返し出る状態で、シーズンや定期の入れ替わりで顔ぶれが変わる。「大発生」は期間限定イベントで特定のポケモンが広く大量に出る状態。場所で見るか、期間で見るかの違いである。</p>
+            <p>巣は公式の機能名ではなく、プレイヤー側の呼び方に近い。だから「近所の公園が何の巣か」は、実際に行って出方を見るか、地域の情報で確かめるしかない。狙いのポケモンの巣が分かったら、アメ集めはそこでまとめてやるのが効率がいい。大発生の方は公式お知らせで期間が明示されるので、予定に組み込みやすい。どちらも「そのポケモンのアメを短時間で貯める場」という点では同じ役割になる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>アメが要るポケモンは、巣か大発生のどちらかでまとめて集める。普段の散歩で地道に集めない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-eventend">
+            <h3>イベント終了直前にやることリスト</h3>
+            <p class="meta">イベント・レイド編 No.59 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>終了直前にやることは3つだけ。限定技のための進化、受け取り期限のある報酬の受け取り、期間ボーナスが乗る作業の駆け込みである。</p>
+            <p>①進化：限定技は期間中に進化させた個体にだけ付く（<a href="#a-legacymove">限定技の記事</a>）。在庫の進化前個体を、終了時刻の前にまとめて進化させる。②受け取り：リサーチやパスの報酬は、イベント終了と受け取り期限が別に設定されることがある。期限はゲーム内表示で確認する。③駆け込み：アメ2倍の期間なら博士送りと交換を寄せる、経験値ボーナスなら進化を寄せる。逆に、終了間際のレイド周回は人が散って倒し切れない事故が起きやすいので、無理に増やさない方がいい。</p>
+            <dl class="verdict"><dt>やること</dt><dd>進化→受け取り→ボーナス作業の順に、終了30分前から片付ける。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-transfer">
+            <h3>博士送りにしていい線引き、図鑑別</h3>
+            <p class="meta">コレクション・交換編 No.64 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>線引きは図鑑の埋まり方で変える。未登録の種は1体残す、登録済みの通常種は個体値で切る、伝説・色違い・限定技持ち・コスチュームは別枠で残す。この4段でほぼ回る。</p>
+            <p>このサイトの名前の由来はここで、「博士に送るな」は全部残せという意味ではなく、送る前に種類だけ確認しろという話である。とくに限定技は、送った後では絶対に戻らない（<a href="#a-tm">わざマシンの記事</a>）。逆に、登録済みで進化も済んだ通常種の低個体値は、残しても出番が来ない。判断に迷う個体は<a href="#a-tag">タグ</a>で保留にして、ボックス整理の日にまとめて決める方が、1匹ごとに悩むより速い。沼です。以上、と言いたくなる作業だが、線引きさえ決めれば脳死で回せます。</p>
+            <dl class="verdict"><dt>残す</dt><dd>未登録の種、伝説、色違い、限定技持ち、コスチューム、交換材料になる古い個体。</dd><dt>消していい</dt><dd>登録済み通常種の低個体値で、進化も交換も予定がないもの。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-shinycheck">
+            <h3>色違いを送る前に確認する所</h3>
+            <p class="meta">コレクション・交換編 No.65 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>色違いは「もう1体いるか」だけで判断しない。確認する所は、限定技の有無、コスチューム付きか、イベント個体か、交換で欲しがる人がいる種か、の4つである。</p>
+            <p>色違いそのものの確率の話は<a href="#a-shiny">色違いの確率の記事</a>に分けた。ここは処分の話に絞る。色違いは交換の「特別な交換」枠（1日1回）を使う価値がある個体が多く、余った色違いは自分で送るより、フレンドの図鑑埋めに回す方が喜ばれる場面がある。逆に、コミュニティ・デイで大量に出た色違いは、進化系統ごとに1体ずつ残せば置き場は足りる。送る操作の前に「限定技が付いていないか」だけは必ず見る。色違い＋限定技は、このゲームで一番取り返しのつかない組み合わせである。</p>
+            <dl class="verdict"><dt>やること</dt><dd>送る前に、限定技・コスチューム・交換需要の3点を見る。迷ったらタグで保留。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-dex">
+            <h3>図鑑の「見た」「捕まえた」の差</h3>
+            <p class="meta">コレクション・交換編 No.68 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>図鑑の数字は2段ある。「見た」はジムに置かれている姿や野生で遭遇しただけでも増え、「捕まえた」は自分のボックスに入れた数だけ増える。</p>
+            <p>だから「見た」が多くても図鑑が埋まったことにはならない。逆に言えば、ジムで見かけた未登録のポケモンは「この辺で出る（または誰かが置く）」という情報にはなる。図鑑には色違いや性別などの記録欄もあり、捕まえた個体のバリエーションで埋まっていく。細かい記録欄の仕様は更新で変わることがあるため、ここでは「見た／捕まえた」の2段だけを押さえる。交換で受け取ったポケモンも「捕まえた」に数えられるので、地域限定の埋め方は<a href="#a-trade">交換の記事</a>と地続きになる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>図鑑埋めの進み具合は「捕まえた」の数字で見る。「見た」は出現情報としてだけ使う。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-nickname">
+            <h3>ポケモンの名前変更で管理する手もある</h3>
+            <p class="meta">コレクション・交換編 No.71 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>名前の先頭に記号や用途を付けておくと、ボックスを名前順にしたときに役割で並ぶ。タグ（<a href="#a-tag">タグの記事</a>）と役割は同じで、どちらか1つに統一すれば足りる。</p>
+            <p>たとえば「◎合体素材」「×交換用」のように頭へ印を付ける付け方がある。利点は検索文字列（<a href="#a-search">検索の記事</a>）と組み合わせやすいこと、欠点は名前を変える手間が1体ずつかかることである。育成済みのエース数体だけ名前で管理し、残りはタグで流す、という混ぜ方が現実的な落とし所になる。なお、名前は交換で相手にもそのまま見える。ふざけた名前のまま渡すと相手に残るので、交換前の個体は名前に気を付ける。</p>
+            <dl class="verdict"><dt>やること</dt><dd>エース級だけ名前で管理、残りはタグ。両方に同じ情報を二重で持たせない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-tradecost">
+            <h3>交換コストのすな一覧をどう読むか</h3>
+            <p class="meta">コレクション・交換編 No.74 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>交換コストの表は「相手が未登録かどうか」と「仲良し度」の2軸で読む。値段を決めるのはポケモンの強さではなく、この2つである。</p>
+            <p>数字の例は<a href="#a-specialtrade">特別な交換の記事</a>に置いた。未登録の伝説を「友達」段階で交換すると ほしのすな 1,000,000、大親友では40,000。25倍の差は、表の読み方を知っているかどうかで、そのまま損得に変わる。攻略サイトのコスト表を見るときは、まず自分の行（仲良し度）を見て、次に相手の登録状況の列を見る。この順番を逆にすると「安いじゃん」と読み違える。登録済み同士の通常交換は安いので、日々のキラ狙い（<a href="#a-trade">キラの記事</a>）はそちらで回す。</p>
+            <dl class="verdict"><dt>やること</dt><dd>高い交換は大親友になるまで待つ。表は「自分の仲良し度の行」から読む。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-vivillon">
+            <h3>ポストカードとビビヨンの模様集め</h3>
+            <p class="meta">コレクション・交換編 No.79 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>ギフトのポストカードをピン留めすると、送り主の地域に応じた模様のメダルが進み、進み具合でコフキムシがビビヨンへ進化する。模様は地域ごとに違うため、遠くのフレンドのギフトに価値が出る仕組みである。</p>
+            <p>やることは単純で、ギフトを開ける前にポストカードをピン留めするだけ。ただし同じ地域のポストカードを何枚も留めても、模様は増えない。模様の総数や、進化に要るピン留めの枚数の細部は仕様の確認が要るため、この記事では未確認として数字を断定しない。旅行先のギフト（<a href="#a-move">旅行の記事</a>）がそのまま模様集めの素材になるので、旅先ではギフトを多めに拾って帰るのが一番の近道になる。集め始めると分かるが、これは沼です。以上。</p>
+            <dl class="verdict"><dt>やること</dt><dd>遠くのフレンドのギフトは、開封前に必ずピン留めする。近場の分は無理に集めない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-battery">
+            <h3>モバイルバッテリーの容量の選び方</h3>
+            <p class="meta">節約・道具編 No.89 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>容量は「スマホの電池の何倍分か」で選ぶ。表示のmAhはそのまま使える量ではなく、変換のロスで実効は7割前後が目安になる。</p>
+            <p>計算してみると話が早い。スマホの電池が約3,000〜4,500mAh級だとすると、10,000mAh表示のバッテリーは実効7,000mAh前後で、満充電およそ1.5〜2回分になる。コミュニティ・デイの3時間＋行き帰りなら、この級が1個あれば足りる計算である。20,000mAh級は重さとの交換になるので、丸1日の大型イベント用と割り切る。なお、このサイトの最初の100円は、この手の道具の紹介報酬を想定している（<a href="#goal100">100円までの計算</a>）。だからこそ、容量の読み方だけは盛らずに書く。</p>
+            <dl class="verdict"><dt>やること</dt><dd>普段用は10,000mAh級を1個。実効7割で逆算してから買う。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-heat">
+            <h3>スマホの熱対策、夏のレイド</h3>
+            <p class="meta">節約・道具編 No.90 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>熱で落ちる前にやることは、直射日光を避ける、画面の明るさを下げる、充電しながら遊ばない、の3つである。熱いスマホは処理が落ちて、レイド中に固まる原因にもなる。</p>
+            <p>ポケモンGOはGPSと画面と通信を同時に使うので、夏の屋外では端末が熱を持ちやすい。ケースを外すと放熱は良くなるが、落下の危険と交換になるので、日陰で休ませる方が先である。モバイルバッテリー（<a href="#a-battery">容量の記事</a>）をつないだまま歩くのが一番熱くなる組み合わせで、充電はカフェなど止まっている時間に寄せる。端末が熱で止まる前に、人の方も止まること。夏のレイドデイは、周回数より先に休憩を予定へ入れる（水分と日陰は、ゲーム内アイテムより先に尽きる）。</p>
+            <dl class="verdict"><dt>やること</dt><dd>日陰・輝度ダウン・充電しながら遊ばない。熱を持ったら休ませる。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-night">
+            <h3>夜に歩くときの明るさと安全</h3>
+            <p class="meta">節約・道具編 No.94 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>夜のプレイは「自分が見える」より「車から見える」方が大事である。明るい道を選び、反射材か白っぽい服を1点足すだけで、危険はかなり下がる。</p>
+            <p>画面の明るさは周りが見えなくなる原因にもなるので、夜は少し落とす方が目が利く。イヤホンは片耳だけ（<a href="#goods">持ちものの記事</a>）で、近づく自転車や車の音を残す。スポットライトアワー（火曜18時〜19時、<a href="#a-spotlight">スポットライトの記事</a>）は季節によっては真っ暗な時間帯になる。住宅街の暗いジムに1人で長居するより、駅前など人の目がある場所で同じことをする方が、安全面でもレイドの人数面でも得である。</p>
+            <dl class="verdict"><dt>やること</dt><dd>明るい道＋片耳イヤホン＋反射材1点。暗い場所で長居しない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-photo">
+            <h3>写真を撮るときの許可とマナー</h3>
+            <p class="meta">節約・道具編 No.96 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>AR写真は「撮れる場所」でだけ撮る。他人の敷地に入らない、人が写り込む構図を避ける、撮影禁止の施設では撮らない。この3つでトラブルの大半は避けられる。</p>
+            <p>スナップショットの機能自体は<a href="#a-ar">ARの記事</a>に分けた。ここは外での振る舞いの話である。神社仏閣や商業施設の中、住宅の玄関先などは、ポケモンが出ても撮影の許可とは別問題になる。イベント会場の撮影ルールは主催者の案内が正本で、その都度確認すること。あと、画面の中のポケモンに夢中になって私有地の前に立ち止まり続けるのも、住人から見れば不審者と区別がつかない。撮ったらすぐ移動する、が一番簡単なマナーになる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>撮影は公共の場所で短く。人と敷地が絡む場所では撮らない。</dd></dl>
+          </article>
+<article class="mini" id="a-data">
+            <h3>データ通信量はどれくらいか ― 実測待ち、先に測り方を置く</h3>
+            <p class="meta">入門編 No.16 ／ 確認日：2026年11月27日（実測値は未確認）</p>
+            <p class="conclusion"><strong>結論：</strong>正直に書くと、この記事に実測値はまだ無い。外で遊ぶと通信量がどれくらい増えるかは端末と遊び方で変わるので、先に「測り方」と「判断基準」だけ置く。数字が貯まったら、ここに実測を足して更新する。</p>
+            <p>測り方は端末の標準機能で足りる。iPhoneなら「設定 → モバイル通信」でポケモンGOが使った通信量が見える。月初にその数字をメモして、月末にもう一度見る。差が、その月のポケモンGO分の通信量になる。記録するときは、プレイ時間も一緒に書く。通信量だけだと「1時間あたり」が分からず、判断に使えないからである。</p>
+            <p>判断基準の置き方はこうなる。1時間あたりの使用量がX MBなら、月にH時間遊ぶ人の消費は X × H ÷ 1,000 GB。この式に自分の実測を入れれば、今の料金プランで足りるかどうかが決まる。逆に言うと、実測が1件も無い段階で「月◯GBあれば十分」とは書けない。それっぽい数字を置くのは簡単だが、このサイトではやらない。</p>
+            <p>通信量が増えやすい場面として知られているのは、初回起動時のデータ読み込みと、大きなアップデートである。どちらも自宅のWi-Fiで済ませておくと、外での消費は「遊ぶ分だけ」に寄る。この2つは実測しなくても先に潰せる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>月初にモバイル通信の使用量をスクショで残し、月末に差を取る。アップデートはWi-Fiで。</dd><dt>未確認</dt><dd>1時間あたりの実測値そのもの。貯まったらこの記事に追記する。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-ivdiff">
+            <h3>個体値0％と100％、実戦でどれだけ違うか ― 計算してみた</h3>
+            <p class="meta">育成・バトル編 No.36 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>ふと気になって計算してみたら、差は「CPで約13％、攻撃で約5％」だった。ミュウツーをレベル40で比べると、個体値0％はCP3,697、100％はCP4,178。ただしレベル50の0％（CP4,180）が、レベル40の100％（CP4,178）とほぼ同じになる。個体値より先にレベルを上げる方が効く場面は、普通にある。</p>
+            <p>計算の前提を書いておく。CPは公開されている計算式（種族値＋個体値に、そのレベルの係数を掛ける）で出した。ミュウツーの種族値は攻撃300・防御182・HP214。個体値は攻撃・防御・HPに0〜15が足されるだけなので、種族値が大きいポケモンほど、個体値の差は割合で小さくなる。</p>
+            <div class="table-scroll"><table><thead><tr><th>ミュウツー</th><th class="num">CP</th><th class="num">攻撃</th><th class="num">防御</th><th class="num">HP</th></tr></thead><tbody>
+            <tr><td>レベル40・個体値0％</td><td class="num">3,697</td><td class="num">237.1</td><td class="num">143.8</td><td class="num">169</td></tr>
+            <tr><td>レベル40・個体値100％</td><td class="num">4,178</td><td class="num">248.9</td><td class="num">155.7</td><td class="num">180</td></tr>
+            <tr><td>レベル50・個体値0％</td><td class="num">4,180</td><td class="num">252.1</td><td class="num">152.9</td><td class="num">179</td></tr>
+            <tr><td>レベル50・個体値100％</td><td class="num">4,724</td><td class="num">264.7</td><td class="num">165.5</td><td class="num">192</td></tr>
+            </tbody></table></div>
+            <p>数字を並べると見えるのは2つ。1つ目、攻撃の差は約5％で、レイドの討伐時間が劇的に変わるほどの差ではない。相手のタイプ相性（効果ばつぐんで1.6倍）の方が、はるかに大きく効く。2つ目、HPの差はレベル40で11。これで倒れるかどうかが変わる戦いは確かにあるが、毎回ではない。なお、CPに上限があるリーグ（スーパー／ハイパー）では、攻撃の個体値が低い方がレベルを上げられて有利になる場合があり、話が逆になる。ここでの計算は上限のない場面の話である。</p>
+            <dl class="verdict"><dt>残す</dt><dd>レイドやジムで使う主力は、高個体値を優先してよい。</dd><dt>消していい</dt><dd>「100％じゃないから弱い」という理由だけで送る判断。レベルを上げる方が安く済むことが多い。</dd><dt>やること</dt><dd>強化は、使う場面（どのレイド、どのリーグ）が決まってから。順番は<a href="#a-cplimit">CP上限の記事</a>も参照。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-festtour">
+            <h3>GOフェストとGOツアーは何が違うのか</h3>
+            <p class="meta">イベント・レイド編 No.48 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>GOフェストは年1回の最大イベントで「新しいものが出る祭り」、GOツアーは地方を1つ選んでその図鑑を総ざらいする「埋める祭り」。フェストは例年夏ごろ、ツアーは例年2月ごろに開かれる（公式発表ベース。年によって時期と内容は変わる）。</p>
+            <p>フェストは、世界の数都市でのリアル開催と、全世界で参加できるグローバル開催の二段構えが基本形。新しいポケモンや新しい色違いの初登場がここに集中する。ツアーは、カントー、ジョウト、ホウエン、シンオウ、イッシュ……と、原作の地方が年替わりでテーマになる。その地方のポケモンが一斉に出るので、図鑑の穴が特定の地方に固まっている人にはツアーの方が効く。過去には、その地方の地域限定ポケモンが世界中で手に入る形になった年もある（<a href="#a-regional">地域限定の記事</a>）。</p>
+            <p>チケットの要否や値段は年ごとに違うので、この記事では断定しない。買う前に見る所は<a href="#a-ticket">チケットの記事</a>に分けた。どちらのイベントも、無料で参加できる範囲と有料の範囲が分かれているのが近年の形である。</p>
+            <dl class="verdict"><dt>やること</dt><dd>図鑑の穴が1つの地方に集中していたらツアー優先。初登場の色違いを追うならフェスト。日程は公式発表で確認する。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-wildarea">
+            <h3>ワイルドエリアのような大型イベントの持ちもの</h3>
+            <p class="meta">イベント・レイド編 No.50 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>大型イベントは「長時間・屋外・周回」の3点セットなので、持ちものは通常の外遊び3点（<a href="#goods">持ちものの記事</a>）に「時間対策」を足したものになる。新しく買う物は、ほぼ無い。時間が溶けるお知らせです！と先に言っておく。</p>
+            <p>ワイルドエリアは、2024年に福岡でのリアル開催とグローバル開催で始まった大型イベントの枠である。強い野生ポケモンの出現、レイド、マックスバトルなどが数日に詰まる形式で、ふだんのイベントより「歩く距離」と「画面を見ている時間」が両方伸びる。だから持ちものの優先順位は、ゲームの道具より先に体力側へ寄る。</p>
+            <ul class="plain">
+              <li>モバイルバッテリーは、1日歩く前提の容量を（選び方は<a href="#a-battery">バッテリーの記事</a>）。ケーブルの予備も1本。</li>
+              <li>水分と、昼食をどこで取るか先に決める。現地で並ぶ時間は、そのまま周回回数を削る。</li>
+              <li>歩ける靴。イベントの歩数は、ふだんの散歩の比ではない。</li>
+              <li>季節側の対策。夏は熱（<a href="#a-heat">熱対策の記事</a>）、冬は防寒とバッテリーの冷え。</li>
+              <li>雨具。屋外イベントは天気が崩れても続く。</li>
+            </ul>
+            <dl class="verdict"><dt>やること</dt><dd>前日に充電と荷物チェックを済ませ、当日は現地で買い物をしない前提で組む。</dd><dt>消していい</dt><dd>「現地で何とかなる」前提の装備。何とかなっても、時間で払うことになる。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-stamprally">
+            <h3>スタンプラリー系イベントの回り方</h3>
+            <p class="meta">イベント・レイド編 No.51 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>スタンプラリーは「順番を先に決めた人が勝つ」タイプのイベントである。現地で考えると時間を溶かすので、スポットの並びを地図で先に並べ替え、制限時間から逆算して「捨てるスポット」まで先に決めておくのが型になる。</p>
+            <p>型は4手順。まず公式案内でスポット一覧と達成条件を確認する。スタンプの押し方や対象スポットはイベントごとに違うので、公式の案内が正本で、去年の回り方は参考にしかならない。次に、スポットを「近い順」ではなく、施設の開閉時間と混み具合で並べ替える。3つ目に、1スポットあたりの所要時間を見積もる。移動時間＋現地で数分、が普通で、これにスポット数を掛けると全体の時間が読める。最後に、切り上げ時間を決める。用事や団体行動と重なる日は「全部埋め」を狙わず、通り道の分だけ取る判断も正解である。</p>
+            <p>現地での注意は、ゲームの外側にある。歩きながらの画面注視をしない、施設内ではその施設のルールに従う、撮影は<a href="#a-photo">写真のマナーの記事</a>の範囲で。スタンプのために立ち入り禁止の場所へ入る、は当然なしである。</p>
+            <dl class="verdict"><dt>やること</dt><dd>前日に順路と切り上げ時間を決める。当日は「決めた順に回るだけ」の状態にしておく。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-pikachu">
+            <h3>限定ピカチュウは残すべきか</h3>
+            <p class="meta">イベント・レイド編 No.53 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>全部は残さなくていい。残す線引きは「色違い」「個体値が高い」「その姿の代表1匹」で十分で、同じ姿の通常個体を何匹も残すと、ボックスを静かに圧迫していく。</p>
+            <p>圧迫の度合いを計算すると、こうなる。ポケモンボックスの拡張は200ポケコインで50枠（ゲーム内ショップ、確認日：2026年11月27日）なので、1枠は4コイン換算である。限定ピカチュウを50匹残せば、拡張1回分・200コイン相当の枠を使っている計算になる。無料でもらえるコインは1日50枚が上限（<a href="#a-coin">無料コインの記事</a>）だから、50匹分は「ジム防衛4日分」の枠、と言い換えることもできる。</p>
+            <p>もう1つの事情として、コスチューム姿のポケモンは進化できないものが多く、育成用に回す道が閉じている。残す意味はコレクションだけになるので、代表制にする理屈が立つ。姿違いは図鑑の登録が別扱いになることがある点も、交換に出すときに関係する（<a href="#a-costume">コスチュームの置き場の記事</a>）。</p>
+            <dl class="verdict"><dt>残す</dt><dd>色違い、高個体値、姿ごとの代表1匹、お気に入り。</dd><dt>消していい</dt><dd>同じ姿・通常個体の2匹目以降。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-weatherbonus">
+            <h3>天気とイベントボーナスの重なり</h3>
+            <p class="meta">イベント・レイド編 No.55 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>天気とイベントは「軸が違う」ので、両方かかる。天候ブーストは出現するポケモンの強さと技の威力に効き、イベントボーナスはもらえるXPやアメに効く。軸が違うものは重なり、同じ軸のものは重ならない、と覚えると混乱しない。</p>
+            <div class="table-scroll"><table><thead><tr><th>軸</th><th>何に効くか</th><th>重なり方</th></tr></thead><tbody>
+            <tr><td>天候ブースト</td><td>対象タイプの野生ポケモンがレベル最大＋5（35まで）で出現し、個体値の下限が4になる。レイドボスはレベル25。対象タイプの技の威力が＋20％</td><td>イベント・アイテムとは別軸なので両方かかる</td></tr>
+            <tr><td>イベントボーナス</td><td>捕獲XP2倍、アメ2倍、すな2倍など、期間中の報酬倍率</td><td>同じ種類のイベント倍率同士は重ならない</td></tr>
+            <tr><td>アイテム</td><td>しあわせタマゴ（XP2倍）、ほしのかけら（すな1.5倍）など個人の倍率</td><td>イベント倍率の上に掛かる。XP2倍イベント＋タマゴで4倍になる</td></tr>
+            </tbody></table></div>
+            <p>実用上の話は単純で、倍率イベントの日はタマゴやかけらの使いどころであり（<a href="#a-eggstar">重ね方の記事</a>）、天気は「今日はどのタイプが強いか・どのポケモンが育った状態で出るか」の確認に使う。天候ブーストで出たポケモンは、そのまま戦力になる場合がある（<a href="#a-boostuse">ブースト個体の記事</a>）。</p>
+            <dl class="verdict"><dt>やること</dt><dd>倍率イベントにはアイテムを合わせる。天気は朝に1回見るだけでいい。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-raidday">
+            <h3>レイドデイの周回と休憩の配分</h3>
+            <p class="meta">イベント・レイド編 No.56 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>3時間のレイドデイは、計算すると15〜20戦が現実的な上限になる。ロビーの待ち時間120秒に戦闘と捕獲を足すと1戦8〜12分かかるからで、休憩ゼロで組むと後半の捕獲が雑になる。やることは単純、溶けるのは時間、の典型である。</p>
+            <div class="table-scroll"><table><thead><tr><th>1戦あたり</th><th class="num">3時間（180分）での戦数</th></tr></thead><tbody>
+            <tr><td>8分（近場で連戦できる場合）</td><td class="num">22戦</td></tr>
+            <tr><td>10分（標準的な見積もり）</td><td class="num">18戦</td></tr>
+            <tr><td>12分（移動が長い場合）</td><td class="num">15戦</td></tr>
+            </tbody></table></div>
+            <p>この表は移動と休憩を入れていない理論値で、実際はここからさらに減る。配分の型は3つ。本命のジムは体力と集中力がある前半に寄せる。1時間ごとに5〜10分の休憩を「予定として」入れる（入れないと、休憩が捕獲の雑さとして現れる）。そして、使うパスと金額の上限を先に決める。何戦できるかは、ボール数の計算（<a href="#a-raidballs">ボール数の記事</a>）と合わせて見ると、捕獲まで含めた現実的な絵になる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>戦数の上限、休憩、金額の上限を先に決める。</dd><dt>消していい</dt><dd>「3時間ずっと回し続ける」計画。後半の自分が払うことになる。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-raidballs">
+            <h3>伝説レイドでボールが何球もらえるか ― 内訳を計算した</h3>
+            <p class="meta">イベント・レイド編 No.57 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>伝説レイドのプレミアボールは8〜24球。内訳は参加賞6＋ダメージ0〜4＋ジム所属0〜2＋フレンド0〜4＋スピード2〜8で、自分で動かせる分が大きいのは「フレンドと一緒に入る」と「早く倒す」の2つである（出典：ゲームウィズのレイド解説、確認日：2026年11月27日）。</p>
+            <div class="table-scroll"><table><thead><tr><th>内訳</th><th class="num">もらえる数</th><th>動かせるか</th></tr></thead><tbody>
+            <tr><td>参加賞（倒せば確定）</td><td class="num">6</td><td>固定</td></tr>
+            <tr><td>ダメージ量</td><td class="num">0〜4</td><td>対策ポケモンを用意すると増える</td></tr>
+            <tr><td>ジムの所属（自チームのジムか）</td><td class="num">0〜2</td><td>ジムを選べば狙える</td></tr>
+            <tr><td>フレンドボーナス（一緒に参加したフレンドの仲良し度）</td><td class="num">0〜4</td><td>大親友と入ると最大</td></tr>
+            <tr><td>スピードボーナス（倒すまでの速さ）</td><td class="num">2〜8</td><td>人数と火力で変わる</td></tr>
+            <tr><td>合計</td><td class="num"><b>8〜24</b></td><td></td></tr>
+            </tbody></table></div>
+            <p>スピードボーナスの刻みは、星5レイドで「30秒以内：8球／1分15秒まで：6球／2分30秒まで：4球／3分45秒まで：3球／5分まで：2球」。人数が多い都会のジムほど速く倒れて球が増え、少人数だとその逆になる、という構造である。</p>
+            <p>球数がなぜ大事かも計算しておく。金ズリ＋カーブ＋Great級の投げを毎回決めたとして、1投の捕獲率を約16％と置く（基礎捕獲率が低めの伝説に、きのみ・カーブ・投げ判定・タイプメダルのボーナスを全部乗せた概算）。すると、捕まる確率は8球で約75％、14球で約91％、24球で約98％になる。球数が2倍になると「逃げられる確率」が約25％から約9％へ減る。レイドの準備は、捕獲の準備でもある。</p>
+            <dl class="verdict"><dt>やること</dt><dd>フレンドとロビーを合わせる。自チームのジムを狙う。対策は<a href="#a-counter">カウンターの記事</a>で用意する。</dd><dt>消していい</dt><dd>球数が少ないまま入って、逃げられたのを運のせいにすること。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-catchcalm">
+            <h3>捕獲チャレンジで焦らない投げ方</h3>
+            <p class="meta">イベント・レイド編 No.58 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>焦る原因は球数なので、対策は「残り球数で投げ方ときのみを変える」こと。序盤はアメ狙いの実を使い、残りが減ってから きんのズリに切り替える、という配分を投げる前に決めておくと、投げミスが減る。</p>
+            <p>球数と捕獲率の関係は<a href="#a-raidballs">ボール数の記事</a>で計算した通りで、残り球が多い序盤は、1投の失敗が致命傷にならない。だから序盤はパイルのみ等でアメを狙い、残りが半分を切ったら捕獲率優先に切り替える、という配分が成り立つ。投げ方そのものは<a href="#a-ball">投げ方の記事</a>のサークル固定が基本で、相手の攻撃動作の終わりに合わせて放す。</p>
+            <p>例外が1つある。色違いの伝説ポケモンは、ボールが1回でも当たれば捕獲が確定する仕様として攻略情報で一貫して紹介されている。この場合は きんのズリが無駄になるので、パイルのみでアメを増やす方が得である。焦っていないときほど、この切り替えを思い出せる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>最初の1投の前に、きのみの配分を決める。色違い伝説はパイル。</dd><dt>消していい</dt><dd>残り球数を数えずに投げ続けること。焦りは数えないことから来る。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-costume">
+            <h3>コスチュームポケモンの置き場</h3>
+            <p class="meta">コレクション・交換編 No.66 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>置き場の絞り方は「姿ごとに代表1匹＋色違い＋高個体値」。これでイベント数十回分でも数十枠に収まる。絞らない場合、ピカチュウ系だけでも100枠を超える計算になる。</p>
+            <p>計算の根拠は単純で、イベントのたびに平均3匹ずつ残すと、年20回のイベントで60匹になる。ボックス拡張は200コインで50枠（確認日：2026年11月27日）だから、「絞らない」は毎年拡張1回分以上の枠をコスチュームだけで食い続ける、ということである。残す基準の詳細は<a href="#a-pikachu">限定ピカチュウの記事</a>に寄せた。</p>
+            <p>整理が面倒な理由も仕様にある。コスチュームポケモンは、まとめて博士に送る操作では選べない扱いになっていて、送るなら1匹ずつ確認することになる。だから溜めてから一気に、が効かない。タグで「コス」と分けておき（<a href="#a-tag">タグの記事</a>）、イベントが終わった週に代表以外を落とす、という小さな習慣の方が効く。</p>
+            <dl class="verdict"><dt>残す</dt><dd>姿ごとの代表、色違い、高個体値。</dd><dt>やること</dt><dd>タグで分けて、イベント直後に見直す。後回しにすると1匹ずつ送る手間が積み上がる。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-regional">
+            <h3>地域限定ポケモンは交換でしか埋まらないのか</h3>
+            <p class="meta">コレクション・交換編 No.67 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>普段は交換が現実解。ただし「交換でしか」は言い過ぎで、大型イベントで世界中に出る年がある。急がないなら、イベント待ちが一番安く済む。</p>
+            <p>地域限定とは、特定の地域でしか野生出現しないポケモンのことである。代表例は、カモネギ（アジア）、ケンタロス（北米）、バリヤード（ヨーロッパ）、ガルーラ（オーストラリア）で、他にもヘラクロスやサニーゴなど地域ごとに種類がいる。普段の入手経路は、その地域へ行くか、持っている人と交換するかの2つしかない。</p>
+            <p>例外がイベントである。たとえば2021年の「GOツアー：カントー」では、カントー地方の地域限定が世界中のレイドに登場し、現地に行かずに埋められた。こういう年があるので、高い交換条件を即決する前に「過去にイベントで出たことがあるか」を調べる価値がある。交換コストの読み方は<a href="#a-tradecost">交換コストの記事</a>、特別な交換の枠は<a href="#a-specialtrade">特別な交換の記事</a>に分けた。</p>
+            <dl class="verdict"><dt>やること</dt><dd>欲しい地域限定は、まずイベント登場歴を調べる。旅行の予定があるなら現地で捕るのが一番安い（<a href="#a-move">旅行の記事</a>）。</dd><dt>消していい</dt><dd>「今しかない」と思っての高額な交換の即決。復刻の前例がある。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-medal">
+            <h3>メダルの種類と、狙って取れるもの</h3>
+            <p class="meta">コレクション・交換編 No.69 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>メダルで実利があるのは2種類だけである。タイプ別メダルは捕獲ボーナスになり、プラチナメダルはレベル43以降のレベルアップ条件に直結する。飾りのメダルと分けて考えると、狙う順番が見える。</p>
+            <p>タイプ別メダルは、そのタイプのポケモンを捕まえた数で上がる。銅が10匹、銀が50匹、金が200匹、プラチナが2,500匹で、段階が上がるほど、そのタイプを捕まえるときの捕獲ボーナスが大きくなる（ゲーム内の仕様）。金になっていないタイプがあると、そのタイプの捕獲で静かに損をしている、という見方ができる。</p>
+            <p>プラチナメダルの方は、レベルアップのタスクに必要数が明記されている。レベル43で5枚、45で10枚、47で20枚、49で35枚（レベルアップタスクの攻略情報、確認日：2026年11月27日）。遠い先の話に見えるが、プラチナは「毎日の積み上げ系」（捕獲数、タマゴ、リサーチなど、普段の遊びで増えるもの）から先に届く。逆に、移動距離が条件のものは年単位の話になるので、狙うのではなく「いつの間にか届くもの」として置くのが正しい。</p>
+            <dl class="verdict"><dt>やること</dt><dd>タイプメダルは、金になっていないタイプから意識して捕る。プラチナは、届きそうなものから数を数えておく。</dd><dt>消していい</dt><dd>全メダルを均等に狙う計画。実利のある2種類に寄せていい。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-bestbuddy">
+            <h3>ベストバディの勲章は飾りか実用か</h3>
+            <p class="meta">コレクション・交換編 No.70 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>リボン自体は飾り。実用はセットで付くCPブーストの方で、相棒にしている間だけ、そのポケモンが「強化2回分（1レベル分）」強くなる。だから実用になるのは、対戦やレイドで実際に使う1匹だけ、が結論になる（出典：ポケモン公式の相棒紹介ページ、確認日：2026年11月27日）。</p>
+            <p>ベストバディは、相棒とのハートを合計300個集めると到達する段階である（グッド1個、グレート70個、ウルトラ150個、ベスト300個）。ハートは通常1日に最大10個程度しか貯まらないので、計算すると最短でも30日かかる。リボンは一度付けば残るが、CPブーストは相棒を外すと消える。この非対称が「飾りか実用か」の答えそのもので、見た目は永久、強さは付け替え式である。</p>
+            <p>ブーストが効く場面は、CPを最大まで上げたポケモン同士が当たる場所、つまりマスターリーグや高難度レイドの主力である。逆に、普段の捕獲やジム置きには関係がない。全員をベストバディにする作業は、やらなくていい人はマジでやらなくていい部類で、時間を溶かす割に効く場面が限られる。</p>
+            <dl class="verdict"><dt>残す（付ける）</dt><dd>対戦・レイドの主力1〜数匹だけベストバディ化する。</dd><dt>やること</dt><dd>ハート稼ぎは<a href="#a-buddy">相棒の記事</a>の日課に組み込む。30日かかる前提で始める。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-screenshot">
+            <h3>スクリーンショットで記録を残す</h3>
+            <p class="meta">コレクション・交換編 No.72 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>スクショは「後で比べるため」にだけ使うと役に立つ。撮る場面を3つに決める。捕まえた直後の個体値画面、イベント開始前のボックス、図鑑の数が増えた日。この3つ以外は、ほぼ見返さない。</p>
+            <p>理由は場面ごとに違う。個体値そのものは後からでも確認できるが、「いつ・どこで捕まえたか」の文脈は画面を閉じると薄れる。ボックスのスクショは、整理の前後を比べるためのもので、送ってよかったかを後で検証できる（<a href="#a-transfer">博士送りの線引き</a>）。図鑑の数は、増えた日が分かると次の目標を置きやすい。逆に、野生の出現画面や通常の捕獲画面は、撮っても情報が増えない。</p>
+            <p>撮りすぎの害もある。写真アプリがゲームのスクショで埋まると、本来の写真が探しにくくなる。月に1回、残すものだけアルバムに分けて、残りは消す、くらいの運用で十分である。</p>
+            <dl class="verdict"><dt>やること</dt><dd>撮る場面を3つに固定する。月1回だけ仕分ける。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-multiacct">
+            <h3>2つ目のアカウントは規約上どうなのか ― 規約を読んだ</h3>
+            <p class="meta">コレクション・交換編 No.73 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>規約上はアウト、が答えになる。Nianticの利用規約は、「チート行為」の例として「同じサービスで複数のアカウントを使ってプレイすること（Playing with multiple accounts for the same Service）」を明記している。調べたら白黒はっきり書いてあった、という話である。</p>
+            <p>条文の場所は、Niantic利用規約の「3.1 Cheating（チート行為）」の節である。複数アカウントは、アカウントの共有、位置情報の偽装、アカウントの売買などと並んで列挙されている。処分については、公式の懲戒ポリシーが段階制を定めていて、警告から始まって、一時停止、最終的にはアカウントの永久停止まで進む形が公開されている。「見つからなければいい」のではなく「規約に書いてある」が正確な状態である。</p>
+            <p>区別も書いておく。この条文が禁じているのは「1人が複数のアカウントを使う」形である。家族がそれぞれ自分の端末で自分のアカウントを持って一緒に遊ぶ形は、1人1アカウントの範囲内で、条文の想定とは別になる。逆に、家族名義でも実質1人が回しているなら、形ではなく実態で見られる、と読むのが安全である。このサイトの記事は、規約の範囲で遊ぶ前提で書く。グレーな運用のテクニックは載せない。</p>
+            <dl class="verdict"><dt>やること</dt><dd>1人1アカウントで困る場面（交換相手、レイドの人数）は、フレンド機能の範囲で解く。遠距離の交換は<a href="#a-tradedist">遠距離交換の記事</a>へ。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-tradedist">
+            <h3>遠距離交換の期間はいつ来るのか</h3>
+            <p class="meta">コレクション・交換編 No.76 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>「決まった時期は無い」が正確な答えになる。交換できる距離は通常100mで、過去にイベントボーナスとして40kmまで広がった期間がある。次に来るかどうかは、そのイベントの公式発表でしか分からない。</p>
+            <p>過去の拡張は、フレンドシップデイのような「交換やフレンドが主役のイベント」に付くことが多かった。逆に、交換と関係のないイベントでは付かない。だから予想の立て方は「時期」ではなく「イベントのテーマ」で見ることになる。確認先はゲーム内ニュースと公式ブログで、拡張がある場合は期間と距離（12kmのとき、40kmのときがある）が明記される。</p>
+            <p>来たときに慌てない準備はできる。交換したいポケモンにタグを付けておく（<a href="#a-tag">タグの記事</a>）。キラフレンドになった相手とは、交換候補を先に決めておく（<a href="#a-luckyfriend">キラフレンドの記事</a>）。準備だけなら通常の100mルールの中でも進められる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>候補にタグを付けて待つ。発表があったら、その週のうちに約束を取り付ける。</dd><dt>消していい</dt><dd>「そろそろ来るはず」で予定を組むこと。根拠のない予想は外れる。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-collection">
+            <h3>コレクションチャレンジの詰まりどころ</h3>
+            <p class="meta">コレクション・交換編 No.78 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>詰まる場所はほぼ決まっていて、「進化させる」「交換でもらう」「タマゴからかえす」という条件の見落としである。開始直後に全条件を読み、時間のかかる条件から先に手を付けると、詰まりはほぼ防げる。</p>
+            <p>詰まりどころを分解すると3つある。進化条件は、その場で捕まえるだけでは終わらず、アメの数が要る。対象を多めに捕ってアメを確保しておかないと、最終日に足りなくなる。交換条件は、相手と100m以内にいる必要があり（<a href="#a-tradedist">遠距離交換の記事</a>）、相手の都合が絡むので後回しにすると詰む。タマゴ条件は、枠が空いていないとそもそも進まない（<a href="#a-egg">タマゴの記事</a>）。</p>
+            <p>もう1つ、出現が天気や時間帯で変わるポケモンが条件に入っていることがある。これは努力ではなく情報の問題なので、初日に条件一覧と照らして「いつ・どこで出るか」まで確認するのが正解になる。期限管理は<a href="#a-eventend">終了直前リストの記事</a>と合わせてどうぞ。</p>
+            <dl class="verdict"><dt>やること</dt><dd>初日に全条件を読む。交換→タマゴ→進化の順に、他人と時間が絡むものから潰す。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-keepcriteria">
+            <h3>捨てられないポケモンを減らす考え方</h3>
+            <p class="meta">コレクション・交換編 No.80 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>減らすコツは「残す理由を3つまでに絞る」ことである。使う、コレクションの代表である、材料（合体・交換・進化待ち）である。この3つに入らない個体は、残している理由が「なんとなく」になっている。</p>
+            <p>判断は3つの質問で足りる。今後使うか。その姿・その種類の代表が、他にもういるか。何かの材料になる予定があるか。3つとも「いいえ」なら、送っても困らない側に倒れている。図鑑別の細かい線引きは<a href="#a-transfer">博士送りの記事</a>に分けてあるので、ここは考え方だけに絞る。</p>
+            <p>物差しとして、ボックス拡張の計算が使える。拡張は200コインで50枠（確認日：2026年11月27日）。「拡張を買う前に、この3問を全員に聞く」と決めると、買う回数自体が減る。なお、お気に入り枠は別に確保していい。理由の3つに入らなくても「好きだから残す」1〜数匹は、ゲームの楽しみの一部で、整理の対象外に置くのが正しい。</p>
+            <dl class="verdict"><dt>残す</dt><dd>使う個体、代表、材料。それと、お気に入り枠の数匹。</dd><dt>消していい</dt><dd>同種・同姿の3匹目以降で、理由が言えないもの。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-ticketcost">
+            <h3>月額で考えるチケットの損得</h3>
+            <p class="meta">節約・道具編 No.88 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>毎月出る有料トラックを全部買うと、GOパスデラックスだけで年間95.88ドルになる（7.99ドル×12か月。このサイトで確認済みの2026年12月分の価格で計算）。損得は月ごとに「その月の目玉が欲しいか」で決めるもので、買い続ける前提で考えると財布が死ぬやつです。</p>
+            <p>数字を並べる。月7.99ドルは、30日で割ると1日あたり約0.27ドル。小さく見えるが、12か月で95.88ドル、他のイベントチケットを足すと、年間のゲーム代は普通に1万円を超える側に入る（円換算は為替とストア価格で動くため、この記事では未確認として断定しない）。</p>
+            <p>買う月と買わない月の線引きは、実例がある。2026年12月のGOパスは、無料トラックでも目玉のキュレムと出会える作りだった（<a href="#news-gopass-dec">GOパス12月の記事</a>）。つまり「目玉が無料で手に入る月」は、有料版の価値が道具と追加報酬だけに絞られる。逆に、目玉が有料側にしかいない月、ふかそうち等の不足している道具が付く月は、買う理由が立つ。判断材料は「今月、自分が遊ぶ時間があるか」も同じ重さで効く。遊ばない月に買ったトラックは、進まないまま終わる。</p>
+            <dl class="verdict"><dt>やること</dt><dd>月初に「今月の目玉」を1行メモしてから買うかどうか決める。買う前に見る所は<a href="#a-ticket">チケットの記事</a>も参照。</dd><dt>消していい</dt><dd>「毎月買っているから」という理由の継続。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-luup">
+            <h3>LUUPのようなシェア移動と歩数の兼ね合い</h3>
+            <p class="meta">節約・道具編 No.92 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>移動手段としては優秀だが、タマゴの距離稼ぎとは相性が悪い。ポケモンGOの距離は「ゆっくりした移動」か「歩数」で数える仕組みで、電動の乗り物で速く移動すると、その分の距離は付きにくい。シェア移動は「スポット間の移動」に使い、歩く区間と分けるのが正解になる。</p>
+            <p>仕組みを分けて書く。「いつでも冒険モード」は、端末のヘルスケアと連動して歩数から距離を付ける。つまり、歩けば付くし、乗っている間は歩数が増えないので付かない。アプリを開いている間の移動は、速度が速すぎると距離に反映されにくい仕様として知られている。境になる速度は公式に明記されておらず、この点は未確認である。攻略情報では時速10km前後が境とされることが多いが、断定はしない。</p>
+            <p>LUUPの電動アシスト自転車や電動キックボードは、歩行より速く移動するための道具である。乗っている時間は「距離稼ぎ」ではなく「移動」だと割り切ると、計画が立てやすい。遠くのジムやスポットへ行き、現地では歩く。タマゴを割りたい日は、最初から歩く前提で組む。歩数そのものは端末側に記録が残るので、健康側の記録とゲームの距離が一致しない日があっても、故障ではない。</p>
+            <dl class="verdict"><dt>やること</dt><dd>乗る区間と歩く区間を分ける。タマゴの日は歩く。</dd><dt>消していい</dt><dd>「乗れば距離も貯まるはず」という期待。仕組みがそうなっていない。</dd></dl>
+          </article>
+
+          <article class="mini" id="a-gift">
+            <h3>旅行先でギフトを集める意味</h3>
+            <p class="meta">節約・道具編 No.95 ／ 確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>旅行先のギフトには2つの意味がある。受け取る側には、遠くのポストカード（ビビヨンの模様）と7kmタマゴの入手経路になること。もう1つは、「遠くで捕れたポケモン」を作る材料になることである。</p>
+            <p>2つ目の意味は、レベル49のタスクに直結する。「捕れた場所が300km以上離れたポケモン同士の交換を10回」という条件があり（レベルアップタスクの攻略情報、確認日：2026年11月27日）、遠くのギフトからかえしたタマゴのポケモンは、そのギフトの場所で捕れた扱いになる。つまり、旅行先のギフトは、将来の交換の「距離」を仕込む道具でもある。ビビヨンの模様集めの話は<a href="#a-vivillon">ビビヨンの記事</a>に分けた。</p>
+            <p>日常の範囲でも、旅行先でギフトを切らさず拾って送ると、受け取った側の図鑑（模様）が埋まり、送った側はフレンド経験値の流れに乗る。やることは地味で、ポケストップを回したときにギフトの在庫を確認する、それだけである。</p>
+            <dl class="verdict"><dt>やること</dt><dd>旅行先ではギフトの在庫を切らさない。開ける順番は遠い順にすると、距離の仕込みが効く。</dd></dl>
+          </article>
+        </section>
+
+        <!-- ============ 公式お知らせ噛み砕き ============ -->
+        <section id="news-articles">
+          <h2><span class="no">10</span>公式お知らせ噛み砕き ― 「なにすればいいの」だけ先に書く</h2>
+          <p>公式のお知らせは専門ワードが多くて、初見だと「結局なにをすればいいのか」が掴みにくい。ここでは発表のたびに、言葉の意味と、やることだけを先に書く形で噛み砕く。数字と日時は公式記事のまま写し、出どころは各記事の末尾に付けた。まず2026年11月25〜26日発表の12月分、6本から。</p>
+
+          <article class="mini" id="news-inteleon">
+            <h3>キョダイマックスインテレオンのマックスバトルデイ ― 12月5日（土）14時〜17時、3時間だけ</h3>
+            <p class="meta">公式お知らせ噛み砕き ／ 公式発表：2026年11月26日 ／ 掲載・確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>12月5日（土）14:00〜17:00、パワースポットに出る「キョダイマックスインテレオン」を倒しに行く。それだけ。色違いが初登場するので、狙うならこの3時間が勝負。時間が溶けるお知らせです！</p>
+            <h4>専門ワードを先に潰す</h4>
+            <p>「キョダイマックス」は、でっかくなった姿で出てくる特別なポケモン。「マックスバトル」は、パワースポット（地図に出る光ってる場所）でしか挑めない、みんなで協力して倒すバトル。「マックス粒子」は、そのバトルに挑むのに必要なエネルギーみたいなもの。集める→挑む→倒す、の繰り返しだと思えばいい。インテレオンは水タイプのエージェントポケモンで、キョダイマックスは要するに「巨大化した特別仕様」。</p>
+            <h4>期間</h4>
+            <ul class="plain">
+              <li><strong>2026年12月5日（土）14:00〜17:00</strong>（日本時間）。この3時間だけが本番。</li>
+              <li>ボーナスの一部はもっと長い。12月5日00:00〜17:00は探索まわりのボーナスあり。リモートレイド（家から遠くのレイドに参加する仕組み）の上限アップは12月5日09:00〜12月6日13:00。</li>
+            </ul>
+            <h4>出るポケモン</h4>
+            <p>6つ星マックスバトルに「キョダイマックスインテレオン」が登場。色違いのキョダイマックスインテレオンは『Pokémon GO』では初登場で、運が良ければ出会える。</p>
+            <h4>この日のボーナス</h4>
+            <ul class="plain">
+              <li>「マックス粒子」を集められる上限が1,600まで増加</li>
+              <li>すべてのパワースポットでキョダイマックスポケモンが登場</li>
+              <li>パワースポットの更新間隔が短縮、追加のパワースポットも出現</li>
+              <li>パワースポットで得られるマックス粒子が8倍</li>
+              <li>「特別な交換」（普段は1日1回までの特別なポケモン交換）が1日3回まで可能</li>
+              <li>12月5日09:00〜12月6日13:00、1日あたりのリモートレイドの上限が10回から20回に増加</li>
+              <li>12月5日00:00〜17:00は、探索で得られるマックス粒子が2倍、受け取れる探索距離が4分の1</li>
+            </ul>
+            <p class="small">「探索」は、歩いて「付近のようす」メニューからマックス粒子を受け取る仕組み。「いつでも冒険モード」をオンにして歩行距離を記録しておくこと。受け取れるようになると「付近のようす」にアイコンが付く。</p>
+            <h4>やることリスト</h4>
+            <ol class="plain">
+              <li>12月5日の14時前に、近くのパワースポットをチェックしておく。公式のコミュニティマップで開催場所が確認できる。</li>
+              <li>マックス粒子を貯めておく。当日は上限が1,600まで上がり、パワースポットでもらえる量が8倍なので、朝のうちに集めておくと楽。</li>
+              <li>14:00〜17:00にパワースポットへ行って挑む。1人ではきつい相手なので、人が集まる場所を選ぶのが正解。コミュニティアンバサダー主催のミートアップ（みんなで集まって遊ぶ会）も公式マップで探せる。</li>
+              <li>色違い狙いなら、3時間でできるだけ多く回す。運の要素が大きいので、回数がものを言う。</li>
+            </ol>
+            <h4>有料チケット（買わなくていい人は買わなくていい）</h4>
+            <p>4.99米ドル（日本円では同等額）のチケットで、イベント限定の「タイムチャレンジ」（期間内に課題をこなすと報酬がもらえる仕組み）が遊べる。報酬は「ダイキノコ」1個、25,000 XP、「マックス粒子」6,400個。さらにマックスバトルでもらえるXPが2倍になる。タイムチャレンジの有効期間は12月5日14:00〜17:00、チケットはゲーム内ショップで12月5日17:00まで販売。ポケコインでは買えず現金のみ。「仲良し」以上のフレンドにプレゼントもできるが、一度買うと払い戻しはできない。Web Store版の「ハイパーチケットボックス」も4.99米ドルで、チケットにマックス粒子800個が付いてくる。財布が死ぬやつです、とまでは言わない。粒子6,400個＋XP2倍ならガチで回す人には悪くない。ただ、色違いの確率が上がるわけじゃないので、そこだけは勘違いしないこと。</p>
+            <aside class="note">
+              <p><strong>遠くから行くなら。</strong>このイベントは現地のパワースポットに行ってなんぼの形なので、遠征する人は当日の移動と前泊の手配が要る。ホテルの予約リンクと、電車・バスなど交通の予約リンクは、アフィリエイト登録が済み次第ここに入れる（現在は枠のみ・準備中）。3時間だけの開催なので、着く時間から逆算して動くこと。</p>
+            </aside>
+            <dl class="verdict">
+              <dt>残す</dt><dd>キョダイマックスインテレオン（色違いは特に）。ダイマックス系は後から取り返すのが面倒なので、取れたら残す。</dd>
+              <dt>消していい</dt><dd>このイベントで増えた通常のインテレオンの余り。ボックスが圧迫されたら整理。</dd>
+              <dt>やること</dt><dd>12月5日14時〜17時を空けておく。当日の朝にマックス粒子を集めておく。人が集まるパワースポットを事前に調べておく。</dd>
+            </dl>
+            <p class="small">出典：公式記事「あのエージェントポケモンがビッグに登場。『キョダイマックスインテレオン』の『マックスバトルデイ』をお楽しみに！」<a href="https://pokemongo.com/ja/news/gigantamax-inteleon-max-battle-day-2026" target="_blank" rel="noopener">pokemongo.com</a>（公開日：2026年11月26日、確認日：2026年11月27日）</p>
+          </article>
+
+          <article class="mini" id="news-champions">
+            <h3>『Pokémon Champions』コラボイベント ― 12月8日〜14日、伝説レイドが8体ローテーション</h3>
+            <p class="meta">公式お知らせ噛み砕き ／ 公式発表：2026年11月26日 ／ 掲載・確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>12月8日（月）10:00〜12月14日（日）20:00の1週間、伝説レイドを回して「スペシャル背景」付きの伝説ポケモンを狙うのと、GOパスを進めてアメ2倍などのボーナスをもらうのがやること。背景付きはこの期間だけしか捕まえられない。</p>
+            <h4>専門ワードを先に潰す</h4>
+            <p>『Pokémon Champions』は、ポケモンバトルに特化した別のゲーム。「スペシャル背景」は、捕まえたポケモンの背景が特別なデザインになる仕様で、見た目が違うだけで強さは変わらない。「Pokémon HOME」は、ポケモンを預けたり別のゲームへ送ったりするためのサービス。</p>
+            <h4>野生とレイドで出るポケモン</h4>
+            <ul class="plain">
+              <li>野生：ヒトカゲ、ムックル、サルノリなど。運が良ければアブソルやフカマル。ポケストップで「カクレオン」と出会いやすくなる。</li>
+              <li>1つ星レイド：タツベイ、ニャビー、セビエ</li>
+              <li>3つ星レイド：ライチュウ、ガブリアス、ゴリランダー</li>
+              <li>伝説レイド：ラティアス、ラティオス、ヒードラン、コバルオン、テラキオン、ビリジオン、レジエレキ、レジドラゴ</li>
+            </ul>
+            <p>伝説レイドは日によって出る顔ぶれが変わるローテーションで、8体が同時に全部出るわけじゃない。狙いのポケモンが出る日を逃さないこと。「スペシャル背景」をともなうポケモンは、コラボイベント開催期間中のみ捕まえることができる。</p>
+            <h4>イベントボーナス（GOパスのマイルストーン）</h4>
+            <ul class="plain">
+              <li><strong>ティア1（ランク1で開始）</strong>：『Pokémon GO』から『Pokémon HOME』にポケモンを転送する際に必要な「転送エナジー」の1時間あたりの獲得量が7倍</li>
+              <li><strong>ティア2（ランク10で開始）</strong>：ポケモンをつかまえた際に獲得できる「ポケモンのアメ」が2倍。ただし2026年12月のコミュニティ・デイのボーナスとは重複して換算されない</li>
+              <li><strong>ティア3（ランク20で開始）</strong>：レイドバトルを完了すると追加で3,000 XP。GOパスデラックスなら、ジムのフォトディスクを回すことで1日に無料の「レイドパス」を最大2個獲得</li>
+            </ul>
+            <p class="small">「転送エナジー」は、GOからHOMEへポケモンを送るときに使うエネルギー。普段は1時間に少しずつ回復する仕組みで、7倍になれば送れる量がぐっと増える。</p>
+            <h4>連動プレゼントと、リサーチ・ステッカー</h4>
+            <p>キャンペーン期間中に、GOで手に入れたポケモンを『Pokémon HOME』に転送し、そのポケモンを『Pokémon Champions』に遠征させると、『Pokémon Champions』内の「メールボックス」からプレゼントを入手できる。Championsを遊んでいる人向けの特典で、GOだけ遊んでいる人は無理にやらなくていい。イベント限定のフィールドリサーチをクリアすると「ふしぎなアメ」がもらえ、ポケストップを回したりギフトを開けたりするとイベントテーマのステッカーが手に入る。</p>
+            <h4>GOパス：コラボセレブレーションイベント</h4>
+            <p>期間は12月8日10:00〜12月14日20:00。無料のGOパスは12月8日10:00に自動的に受け取る。GOパスデラックスは4.99米ドル、「GOパスデラックス + 6ランク」は6.99米ドルで、ランク7に到達するのに必要なGOポイントが自動でもらえる。GOパスで手に入れたリワードは12月16日20:00で期限切れ。無料パスのリワードは、イベントにぴったりのポケモンとの出会い、きんのズリのみ、ぎんのパイルのみ、プレミアムバトルパスなど。デラックスはさらにポケモンとの出会い、プレミアムバトルパス、すごいわざマシン スペシャル、ふしぎなアメXLなど。Web Storeでデラックスにアップグレードすると購入特典も付く。Web Store限定ハイパーボックスの価格は公式記事内に記載なし。未確認。</p>
+            <h4>やることリスト</h4>
+            <ol class="plain">
+              <li>12月8日になったらGOパスを確認。無料でも報酬はもらえる。</li>
+              <li>伝説レイドは日替わりローテーションなので、狙いのポケモンが出る日をチェックして回す。背景付きは期間限定。</li>
+              <li>アメ2倍（ティア2、ランク10〜）を活かして捕獲数を稼ぐ。12月のコミュニティ・デイと重ねて使うことはできないので、使うならこっちの期間に集中。</li>
+              <li>カクレオン狙いならポケストップを回す。</li>
+              <li>GOパスの報酬は12月16日20:00で受け取れなくなる。受け取り忘れに注意。</li>
+            </ol>
+            <dl class="verdict">
+              <dt>残す</dt><dd>スペシャル背景付きの伝説ポケモン。期間限定なので、取れたら残す。色違いの伝説ももちろん残す。</dd>
+              <dt>消していい</dt><dd>野生で大量に出るヒトカゲ・ムックル・サルノリなどの余り。背景なし・色違いなしの伝説の余りも、ボックスがきつければ整理。</dd>
+              <dt>やること</dt><dd>伝説レイドのローテーション日程を確認する。GOパスを進めてアメ2倍を活かす。報酬の受け取り期限（12月16日20:00）を守る。</dd>
+            </dl>
+            <p class="small">出典：公式記事「『Pokémon Champions』コラボイベント開催！」<a href="https://pokemongo.com/ja/news/pokemon-champions-celebration-event-2026" target="_blank" rel="noopener">pokemongo.com</a>（公開日：2026年11月26日、確認日：2026年11月27日）。なお公式ニュース一覧に表示されていた旧URLは2026年11月27日時点で404になっており、記事はこの新URLに移転していることを確認済み。</p>
+          </article>
+
+          <article class="mini" id="news-tropical">
+            <h3>「熱帯楽園」イベント ― 12月1日〜7日、ナマコブシ初登場とメガヤドランの新境地</h3>
+            <p class="meta">公式お知らせ噛み砕き ／ 公式発表：2026年11月25日 ／ 掲載・確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>12月1日（月）10:00〜12月7日（日）20:00の1週間、やることは3つ。新しいポケモン「ナマコブシ」をレイドで捕まえる。ヤドンを野生で捕まえて、メガヤドランを育てるつもりならこの週にメガエナジーを貯める。GOパスを進めて報酬を受け取る。以上。</p>
+            <h4>専門ワードを先に潰す</h4>
+            <p>「メガシンカ」は、特定のポケモンがバトル中だけ姿を変えて強くなる仕組み（基本は<a href="#a-mega">メガシンカの記事</a>にも書いた）。「メガエナジー」はその変身に必要なエネルギー。「メガレベル」は、メガシンカを繰り返すと上がるランクで、上がるほどボーナスが増える。今回、そのメガレベルにさらに上の「スーパーマックスレベル」が初めて登場する。</p>
+            <h4>初登場：ナマコブシ</h4>
+            <p>アローラ地方（南の島が舞台の地方）のポケモン「ナマコブシ」が『Pokémon GO』に初登場。レイドバトルとGOパスで出会えて、運が良ければ色違いも出る。ナマコブシは今回以降、通常技の「みずびたし」を覚えられるようになる。威力はトレーナーバトル・レイドバトルともに6。数字だけ見ると地味だけど、技を覚えられるようになること自体が大事で、将来の使い道が広がる。</p>
+            <h4>メガヤドランが「スーパーマックスレベル」へ</h4>
+            <ul class="plain">
+              <li>今回以降、メガヤドランのメガレベルを「スーパーマックスレベル」まで上げられるようになる。『Pokémon GO』で初めてのこと。</li>
+              <li>まずメガレベルを3つ目のレベル「マックス」まで上げる必要がある。そこからさらに、ヤドランのメガエナジーを使ってパワーアップさせる。</li>
+              <li>メガシンカ中、ヤドランがゲージ技の「ひやみず+」を使えるようになる。トレーナーバトルでは威力45で相手の「こうげき」を必ず1段階下げる。レイドバトルでは威力160。</li>
+              <li>このわざの威力は、ポケモンのメガレベルに応じて強くなる。</li>
+            </ul>
+            <p>正直、メガレベルをマックスまで上げるのも、さらにエナジーを注ぎ込むのも時間と手間がかかる話。でもヤドランが好きな人、メガヤドランをバトルで使いたい人には、今回がスタート地点になる。</p>
+            <h4>野生とレイドで出るポケモン</h4>
+            <ul class="plain">
+              <li>野生：ヤドン、シェルダー、キャモメ、ナマケロなど。運が良ければカビゴン。12月4日10:00〜12月7日20:00はさらに、ハネッコ、ハスボー、キノココなど。運が良ければアローラのすがたのナッシー。</li>
+              <li>1つ星レイド：アローラのすがたのディグダ、プルリル（メスのすがた）、プルリル（オスのすがた）、スナバァ</li>
+              <li>3つ星レイド：ナマコブシ</li>
+            </ul>
+            <p>ナマコブシ目当てなら3つ星レイドを回すのが確実。イベントのフィールドリサーチを達成するとコダック、メノクラゲ、シェルダーなどと出会えて、一部のタスクではヤドランのメガエナジーも手に入る。</p>
+            <h4>GOパス：熱帯楽園</h4>
+            <p>「GOパス」は、期間中にタスクをこなして「GOポイント」を集めるとランクが上がって報酬がもらえる無料の進行トラックで、「GOパスデラックス」はその有料版。無料のGOパスは12月1日10:00に自動的に受け取る。デラックスは4.99米ドル、「GOパスデラックス + 6ランク」は6.99米ドル。GOパスで手に入れたリワードは12月9日20:00に受け取れなくなる。デラックスのリワードは、イベントにぴったりのポケモンとの追加の出会い、おこう、ヤドランのメガエナジー、プレミアムバトルパスなど。メジャーマイルストーン（ランクを上げると解放される大きな節目ボーナス）は、ティア1（ランク10）：レイドバトルで獲得できるXPが2倍。ティア2（ランク20）：ヤドランを1回以上メガシンカさせた後に、ヤドン・ヤドラン・ヤドキングのいずれかを相棒にして一緒に探索すると、メガエナジーを普段の5倍獲得。</p>
+            <h4>やることリスト</h4>
+            <ol class="plain">
+              <li>12月1日になったらGOパスを確認。無料でも報酬はもらえるので、タスクをこなしてランクを上げる。</li>
+              <li>ナマコブシ狙いなら3つ星レイドを回す。色違いも狙える。</li>
+              <li>ヤドランを育てる気があるなら、ヤドンを野生で捕まえておく。メガエナジーはフィールドリサーチとGOパスで集まる。</li>
+              <li>12月4日10:00以降は野生の顔ぶれが変わるので、アローラナッシー狙いの人は後半に歩く。</li>
+              <li>GOパスの報酬は12月9日20:00で受け取れなくなる。受け取り忘れに注意。</li>
+            </ol>
+            <dl class="verdict">
+              <dt>残す</dt><dd>ナマコブシ（初登場だし、色違いは特に）。ヤドン系はメガエナジー集めの相棒候補になるので、個体値のいいヤドンは残す。</dd>
+              <dt>消していい</dt><dd>野生で大量に出るヤドン・シェルダーなどの余り。ボックス整理の対象。</dd>
+              <dt>やること</dt><dd>GOパスを毎日進める。ナマコブシのレイドを回す。ヤドランのメガエナジーを集める。</dd>
+            </dl>
+            <p class="small">出典：公式記事「『Pokémon GO』の『熱帯楽園』イベントで南国気分を味わおう！」<a href="https://pokemongo.com/ja/news/tropical-paradise-2026" target="_blank" rel="noopener">pokemongo.com</a>（公開日：2026年11月25日、確認日：2026年11月27日）</p>
+          </article>
+          <article class="mini" id="news-gopass-dec">
+            <h3>「GOパス：12月」― 12月1日〜1月5日、キュレムとふかそうちが目玉</h3>
+            <p class="meta">公式お知らせ噛み砕き ／ 公式発表：2026年11月24日 ／ 掲載・確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>12月1日（月）10:00〜2027年1月5日（月）10:00の約1か月、普段通り遊んで「GOポイント」を集めてランクを上げるだけ。目玉はランクを上げると出会える「キュレム」と、有料版でもらえる「ジゲンふかそうち」。無料でも十分遊べるので、課金は中身を見てから決めればいい。</p>
+            <h4>専門ワードを先に潰す</h4>
+            <p>「GOパス」は、期間中にタスクをこなしてGOポイントを集めるとランクが上がって報酬がもらえる無料の進行トラック。「GOパスデラックス」は有料版で報酬が豪華になる。「ふかそうち」はタマゴをかえすのに使う道具で、「ムゲンふかそうち」は無限に使える基本のやつ。</p>
+            <h4>期間と価格</h4>
+            <ul class="plain">
+              <li>期間：<strong>2026年12月1日10:00〜2027年1月5日10:00</strong>。リワードの受け取り期限は<strong>2027年1月7日10:00</strong>。</li>
+              <li>2027年1月2日00:00〜1月3日23:59は、1日あたり獲得できるGOポイントの上限がなくなる。ラストスパートはこの2日間。</li>
+              <li>GOパスデラックス：7.99米ドル。「GOパスデラックス + 10ランク」：9.99米ドル（ランク11に到達するのに必要なGOポイントが自動で付与される）。Web Storeで買うと購入特典あり。</li>
+            </ul>
+            <h4>出会えるポケモンとリワード</h4>
+            <p>無料のGOパスでランクを上げると、「キュレム」と出会える（運が良ければ色違い）。ほかに「ふしぎなアメXL」「プレミアムバトルパス」「しあわせタマゴ」など。デラックスにアップグレードすると、さらに「ジゲンふかそうち」1個、「スーパーふかそうち」1個、追加のポケモンとの出会いが付く。キュレムは<a href="#kyurem">合体の素材になるポケモン</a>で、キュレムを持っていない人、合体用にもう1匹欲しい人には、レイドに行かずに手に入るチャンスになる。</p>
+            <h4>「メジャーマイルストーン」のボーナス</h4>
+            <ul class="plain">
+              <li><strong>ティア1（ランク1で開始）</strong>：仲良し度の上昇で手に入るXPが増加。レイドバトルのフレンドボーナスで与えるダメージが2倍。</li>
+              <li><strong>ティア2（ランク25で開始）</strong>：1日にギフトを最大40個まで開封できる。フォトディスクからギフトを最大125個まで入手可能。道具バッグの中にギフトを所持できる上限が10個増加。</li>
+              <li><strong>ティア3（ランク50で開始）</strong>：「おさんぽおこう」の効果時間が2倍。</li>
+              <li><strong>ティア4（ランク75で開始）</strong>：タマゴをかえしたときにもらえるXPと「ほしのすな」が増加。</li>
+            </ul>
+            <p class="small">デラックスにアップグレードするとティア2が強化され、ギフト開封が1日50個まで、フォトディスクからのギフト入手が最大150個まで、バッグ内のギフト所持上限が20個増加になる。</p>
+            <h4>ジゲンふかそうち</h4>
+            <p>デラックスのランク20でもらえる新しいふかそうち。すでに持っている「ムゲンふかそうち」に加えて、タマゴをかえすときに何回でも使えるふかそうちが期間限定で1個追加される。入手した時点から、そのGOパスの終了1週間後まで有効で、「GOパスデラックス：12月」で入手したものは入手時期にかかわらず<strong>2027年1月12日10:00に期限切れ</strong>。期限切れのときに中に入っているタマゴは、新しいふかそうちに移し替えられる（そのふかそうちは1回のみ使用でき、タマゴがかえると消える）。要するに、12月〜1月上旬はタマゴを2個並行でかえせる期間ができる、ということ。</p>
+            <h4>やることリスト</h4>
+            <ol class="plain">
+              <li>12月1日になったらGOパスを確認。自動で受け取れる。</li>
+              <li>普段通り遊んでGOポイントを集める。ランクが上がれば報酬がもらえる。</li>
+              <li>キュレムが欲しい人は、ランクを上げて出会いを狙う。</li>
+              <li>デラックスを買うかは、ジゲンふかそうちと追加報酬が欲しいかどうかで決める。買うならWeb Store版の購入特典も比べてみるといい。</li>
+              <li>報酬の受け取りは2027年1月7日10:00まで。忘れずに受け取る。</li>
+              <li>1月2日〜3日はGOポイントの上限がなくなるので、ランクを上げきれていない人はこの2日間に集中する。</li>
+            </ol>
+            <dl class="verdict">
+              <dt>残す</dt><dd>GOパスでもらえるキュレム。合体用に使えるので、個体値が低くてもすぐ博士に送らないこと。タイトル通りである。</dd>
+              <dt>消していい</dt><dd>このパスでもらえるポケモンの余り（キュレム以外）。ボックスがきつければ整理。</dd>
+              <dt>やること</dt><dd>毎日コツコツGOポイントを集める。1月2日〜3日の上限なし期間を逃さない。報酬の受け取り期限（1月7日10:00）を守る。</dd>
+            </dl>
+            <p class="small">出典：公式記事「『GOパス：12月』にはタマらないリワードが待っています！」<a href="https://pokemongo.com/ja/news/go-pass-december-2026" target="_blank" rel="noopener">pokemongo.com</a>（公開日：2026年11月24日、確認日：2026年11月27日）</p>
+          </article>
+
+          <article class="mini" id="news-dec-update">
+            <h3>12月の最新情報 ― 熱帯楽園、イーブイのコミュニティ・デイ、メテノシャワー、そしてジム表示の改善</h3>
+            <p class="meta">公式お知らせ噛み砕き ／ 公式発表：2026年11月24日（更新：11月26日） ／ 掲載・確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>12月はイベントが3本立て。「熱帯楽園」（12月1日〜7日）、毎年恒例の締めくくり「コミュニティ・デイ」（イーブイ）、「メテノシャワー」イベント。あとはジムとレイドバトルの表示が少し見やすくなる。全部追う必要はない。行きたいイベントだけ拾えばいい。</p>
+            <h4>専門ワードを先に潰す</h4>
+            <p>「コミュニティ・デイ」は、特定のポケモンが大量に出て、特別な技を覚えられる、月に1度の恒例イベント。「メテノ」は隕石みたいな見た目のポケモンで、姿（コアの色）がいくつもある変わり種。</p>
+            <h4>12月の柱</h4>
+            <ol class="plain">
+              <li><strong>「熱帯楽園」イベント</strong>（12月1日10:00〜12月7日20:00）― ナマコブシ初登場、メガヤドランの「スーパーマックスレベル」解放。詳しくは<a href="#news-tropical">熱帯楽園の噛み砕き記事</a>に分けた。</li>
+              <li><strong>毎年恒例の1年の締めくくりとなる「コミュニティ・デイ」</strong> ― 2026年12月のコミュニティ・デイは「イーブイ」。</li>
+              <li><strong>「メテノシャワー」イベント</strong> ― 詳細は公式の続報待ち。現時点では名前だけの発表で、期間や内容は未確認。続報が出たら別記事で噛み砕く。</li>
+            </ol>
+            <h4>ジムとレイドバトルの表示アップデート</h4>
+            <ul class="plain">
+              <li>レイドバトルが開催されていないジムは低く表示されるようになり、開催されているジムとの違いがよりわかりやすくなる。</li>
+              <li>ジムとレイドバトルに関連するアイコンやタイマーの表示もアップデートされる。</li>
+            </ul>
+            <p>地味な改善に見えるけど、地図を見て「どこでレイドがやってるか」がひと目で分かるようになるのは、普段遊ぶうえでは地味に効いてくる。いつから反映されるかは公式記事に日付の記載なし。未確認。</p>
+            <h4>やることリスト</h4>
+            <ol class="plain">
+              <li>12月1日〜7日の「熱帯楽園」は<a href="#news-tropical">別記事</a>を読んで、ナマコブシとGOパスを押さえる。</li>
+              <li>12月のコミュニティ・デイ（イーブイ）の日程をカレンダーに入れる。</li>
+              <li>「メテノシャワー」の続報を待つ。名前だけでは何もできないので、発表されたら改めて確認する。</li>
+              <li>ジム表示のアップデートは、反映後に地図を見れば分かる。特別な操作はいらない。</li>
+            </ol>
+            <p class="small">出典：公式記事「12月の最新情報」<a href="https://pokemongo.com/ja/news/monthly-content-update-dec2026" target="_blank" rel="noopener">pokemongo.com</a>（公開日：2026年11月24日、更新日：2026年11月26日、確認日：2026年11月27日）</p>
+          </article>
+
+          <article class="mini" id="news-choose-path">
+            <h3>シーズン「うたた寝の途」の「選べるタイムチャレンジ」― イベントのない週は自分でコースを選ぶ</h3>
+            <p class="meta">公式お知らせ噛み砕き ／ 公式発表：2026年11月25日 ／ 掲載・確認日：2026年11月27日</p>
+            <p class="conclusion"><strong>結論：</strong>シーズン「うたた寝の途」のあいだ、イベントが開催されない週は「選べるタイムチャレンジ」で遊べる。3つのコース（「探索」「ポケモンをつかまえる」「バトル」）から1つ選んで、その週の課題とボーナスを決めるだけ。自分の遊び方に合うコースを選べばいい。</p>
+            <h4>専門ワードを先に潰す</h4>
+            <p>「タイムチャレンジ」は、期間内に課題をこなすと報酬がもらえる仕組み。「シーズン」は数か月単位の区切りで、シーズンごとにイベントやボーナスが変わる。「うたた寝の途」は今のシーズンの名前。</p>
+            <h4>期間（全4回）</h4>
+            <ul class="plain">
+              <li>2026年12月15日10:00〜2026年12月21日20:00</li>
+              <li>2027年1月12日10:00〜2027年1月18日20:00</li>
+              <li>2027年1月26日10:00〜2027年2月1日20:00</li>
+              <li>2027年2月16日10:00〜2027年2月21日20:00</li>
+            </ul>
+            <h4>仕組み</h4>
+            <ul class="plain">
+              <li>開催される週間中は、「探索」「ポケモンをつかまえる」「バトル」の3つのコースから1つを選択できる。</li>
+              <li>選んだコースによって、その週のタイムチャレンジのリサーチタスクとボーナスが決まる。他のトレーナーとはリサーチの内容が異なっているかもしれない。</li>
+              <li>「選べるタイムチャレンジ」には期限がある。終了時刻は、受け取った際のタイムゾーンに基づいて決定される。タスクの完了とリワードの受け取りは終了日までに必ず行うこと。</li>
+            </ul>
+            <p>コースごとの具体的なタスク内容とボーナスは、この公式記事には書かれていない。未確認。開催週になったらゲーム内で確認するしかない。</p>
+            <h4>どのコースを選べばいいか</h4>
+            <ul class="plain">
+              <li>普段よく歩く人、外に出る機会が多い人 → 「探索」</li>
+              <li>捕獲数を稼ぎたい人、ほしのすなやアメを貯めたい人 → 「ポケモンをつかまえる」</li>
+              <li>レイドやバトルリーグをよくやる人 → 「バトル」</li>
+            </ul>
+            <p>自分の遊び方に合うものを選ぶのが一番。コースを間違えたからといって詰む仕組みではない（はず）。詳細は開催週の続報待ち。やらなくていい人はマジでやらなくていい系の仕組みでもあるので、気が向いた週だけ拾えばいい。</p>
+            <h4>やることリスト</h4>
+            <ol class="plain">
+              <li>12月15日〜21日の週、1月12日〜18日の週、1月26日〜2月1日の週、2月16日〜21日の週の4回、それぞれコースを選ぶ。</li>
+              <li>選んだら、その週のうちにタスクを終わらせて報酬を受け取る。期限を過ぎると受け取れなくなる。</li>
+              <li>コースごとのタスクとボーナスはゲーム内で確認する。</li>
+            </ol>
+            <p class="small">出典：公式記事「シーズン『うたた寝の途』では『選べるタイムチャレンジ』で探索を自由に楽しもう」<a href="https://pokemongo.com/ja/news/choose-your-path-daydream-destinations-2026" target="_blank" rel="noopener">pokemongo.com</a>（公開日：2026年11月25日、確認日：2026年11月27日）。なお、同日付で公式ニュース一覧に載っていた『Pokémon Champions』関連の「どの道を選ぶ？」の旧記事は2026年11月27日時点で404になっており一覧からも消えている。内容が異なるため、本記事はその代用ではない。</p>
+          </article>
+        </section>
+
+        <!-- ============ 100円 ============ -->
+        <section id="goal100">
+          <h2><span class="no">11</span>100円までの計算 ― 最初の収益はどこから来るか</h2>
+          <p class="conclusion"><strong>結論：</strong>このサイトの最初の目標は「合計100円」で、内訳は持ちもの記事のアフィリエイト報酬を想定している。2026年11月27日時点の収益は0円で、購入リンクは登録が済むまで枠だけ置いてある。正直にそこから書く。</p>
+          <p>計算すると、100円は意外と小さい。たとえば3,000円のモバイルバッテリーが紹介経由で1個売れて、料率が仮に3％なら報酬は90円。あと10円は、別の小さな買い物1件で届く範囲になる。料率はプログラムと商品カテゴリで変わるため、3％は確定値ではなく計算用の仮置きとして書いている（各プログラムの料率表は登録後に確認する、現時点では未確認）。</p>
+          <div class="table-scroll"><table><thead><tr><th>想定ルート</th><th>計算</th><th class="num">報酬の目安</th><th>状態（2026年11月27日）</th></tr></thead><tbody>
+          <tr><td>モバイルバッテリー 3,000円 × 料率3％（仮）</td><td>3,000 × 0.03</td><td class="num">90円</td><td>リンク枠のみ・登録待ち</td></tr>
+          <tr><td>タッチペン等 500円 × 料率3％（仮）</td><td>500 × 0.03</td><td class="num">15円</td><td>リンク枠のみ・登録待ち</td></tr>
+          <tr><td>合計</td><td>90 ＋ 15</td><td class="num"><b>105円</b></td><td>目標100円に届く組み合わせの一例</td></tr>
+          </tbody></table></div>
+          <p>大事なのは順番で、記事が読まれる前にリンクだけ増やしても0円のままになる。だから先に100本の目次を決め、全文を順に足して、検索で見つかる形（見出し、結論の先出し、出典つきの表）を整えた。全文は現在101本（100本計画の95本＋速報枠6本）まで来ている。収益が出たら、この節に日付と金額を追記して更新する。出ていない間は「0円」と書き続ける。</p>
+          <p class="small">この節の数字は、料率を仮置きした試算であり、実際の報酬額ではない。プログラム登録と料率が確定したら、試算と実績を分けて書き直す。</p>
+        </section>
+
+        <!-- ============ サイトマップ ============ -->
+        <section id="sitemap">
+          <h2><span class="no">12</span>サイトマップ ― 全記事へのリンク</h2>
+          <p>記事は1本ごとに個別ページ（URL末尾の #〜）で開く作りにした。サイトマップもここに置き、全101本の全文へのリンクはここに集めた。</p>
+          <ul class="plain">
+            <li><a href="#top">トップ ― このページの結論（博士に送るな。とは何か）</a></li>
+            <li><a href="#start">1. 最初の1週間</a> ／ <a href="#routine">2. 毎日の10分</a> ／ <a href="#words">3. 用語集（検索つき）</a></li>
+            <li><a href="#kyurem">4. キュレムの合体</a> ／ <a href="#reshiram">5. レシラムの技</a> ／ <a href="#goods">6. 外あそびの持ちもの</a> ／ <a href="#faq">7. つまずいた所（FAQ）</a></li>
+            <li><a href="#articles">8. 記事一覧・100本計画</a> ／ <a href="#new-articles">9. 新着記事87本</a> ／ <a href="#news-articles">10. 公式お知らせ噛み砕き6本</a> ／ <a href="#goal100">11. 100円までの計算</a></li>
+            <li>公式お知らせ噛み砕きの内訳：<a href="#news-inteleon">キョダイマックスインテレオン</a>、<a href="#news-champions">Championsコラボ</a>、<a href="#news-tropical">熱帯楽園</a>、<a href="#news-gopass-dec">GOパス：12月</a>、<a href="#news-dec-update">12月の最新情報</a>、<a href="#news-choose-path">選べるタイムチャレンジ</a></li>
+            <li>新着87本の内訳：<a href="#a-ball">投げ方</a>、<a href="#a-berry">きのみ</a>、<a href="#a-egg">タマゴ</a>、<a href="#a-buddy">相棒</a>、<a href="#a-evolve">進化</a>、<a href="#a-incense">おこうとルアー</a>、<a href="#a-research">リサーチ</a>、<a href="#a-gym">ジム防衛</a>、<a href="#a-gbl">バトルリーグ</a>、<a href="#a-rocket">ロケット団</a>、<a href="#a-mega">メガシンカ</a>、<a href="#a-eggstar">タマゴとかけら</a>、<a href="#a-shiny">色違いの確率</a>、<a href="#a-trade">交換とキラ</a>、<a href="#a-coin">無料コイン</a>、<a href="#a-bag">拡張の順番</a>、<a href="#a-weather">悪天候の日</a>、<a href="#a-nobuy">買わなくていいもの</a>、<a href="#a-stopgym">ストップとジム</a>、<a href="#a-ar">ARの切り方</a>、<a href="#a-settings">設定</a>、<a href="#a-freeze">固まったとき</a>、<a href="#a-gps">位置情報のずれ</a>、<a href="#a-type">タイプ相性</a>、<a href="#a-shadow">シャドウの浄化</a>、<a href="#a-secondmove">2つ目の技</a>、<a href="#a-counter">カウンター</a>、<a href="#a-comday">コミュニティ・デイ</a>、<a href="#a-spotlight">スポットライトアワー</a>、<a href="#a-remote">リモートレイド</a>、<a href="#a-search">検索文字列</a>、<a href="#a-tag">タグ</a>、<a href="#a-specialtrade">特別な交換</a>、<a href="#a-luckyfriend">キラフレンド</a>、<a href="#a-first1000">最初の課金</a>、<a href="#a-hand">手が痛い人向け</a>、<a href="#a-account">名前とチーム</a>、<a href="#a-kids">子どもの安全設定</a>、<a href="#a-oldphone">古いスマホ</a>、<a href="#a-move">引っ越し・旅行</a>、<a href="#a-tm">わざマシン</a>、<a href="#a-candyxl">アメXL</a>、<a href="#a-cplimit">CP上限</a>、<a href="#a-raidnum">倒し切る人数</a>、<a href="#a-boostuse">天候ブースト</a>、<a href="#a-goldrazz">金ズリ防衛</a>、<a href="#a-practice">フレンド対戦</a>、<a href="#a-passback">負けたレイドのパス</a>、<a href="#a-raidhour">レイドアワー遅刻</a>、<a href="#a-invite">招待レイド</a>、<a href="#a-legacymove">限定技の付き方</a>、<a href="#a-ticket">チケットの見所</a>、<a href="#a-season">シーズンの切替</a>、<a href="#a-nest">巣と大発生</a>、<a href="#a-eventend">終了直前リスト</a>、<a href="#a-transfer">博士送りの線引き</a>、<a href="#a-shinycheck">色違いの確認</a>、<a href="#a-dex">図鑑の見た・捕まえた</a>、<a href="#a-nickname">名前変更で管理</a>、<a href="#a-tradecost">交換コストの読み方</a>、<a href="#a-vivillon">ビビヨン</a>、<a href="#a-battery">バッテリー容量</a>、<a href="#a-heat">熱対策</a>、<a href="#a-night">夜の安全</a>、<a href="#a-photo">写真のマナー</a>、<a href="#a-data">データ通信量（実測待ち）</a>、<a href="#a-ivdiff">個体値の差の計算</a>、<a href="#a-festtour">フェストとツアー</a>、<a href="#a-wildarea">ワイルドエリアの持ちもの</a>、<a href="#a-stamprally">スタンプラリー</a>、<a href="#a-pikachu">限定ピカチュウ</a>、<a href="#a-weatherbonus">天気とボーナス</a>、<a href="#a-raidday">レイドデイの配分</a>、<a href="#a-raidballs">レイドのボール数</a>、<a href="#a-catchcalm">捕獲チャレンジ</a>、<a href="#a-costume">コスチュームの置き場</a>、<a href="#a-regional">地域限定</a>、<a href="#a-medal">メダル</a>、<a href="#a-bestbuddy">ベストバディ</a>、<a href="#a-screenshot">スクショ記録</a>、<a href="#a-multiacct">2つ目のアカウントと規約</a>、<a href="#a-tradedist">遠距離交換</a>、<a href="#a-collection">コレクションチャレンジ</a>、<a href="#a-keepcriteria">捨てられないポケモン</a>、<a href="#a-ticketcost">月額チケットの損得</a>、<a href="#a-luup">LUUPと歩数</a>、<a href="#a-gift">旅行先のギフト</a></li>
+            <li><a href="#about">13. 運営者情報</a></li>
+          </ul>
+          <p class="small">検索エンジンとAI向けのファイルも置いてある。<a href="assets/sitemap.xml">sitemap.xml</a>、<a href="assets/robots.txt">robots.txt</a>、<a href="assets/llms.txt">llms.txt（AI向けの要約と全記事の一覧）</a>。ただしsitemap内のURLとcanonicalは、公開ドメインが決まるまで仮置きのままにしてある。ドメインが決まったら実URLに差し替える。</p>
+        </section>
+
+        <!-- ============ 運営者情報 ============ -->
+        <section id="about">
+          <h2><span class="no">13</span>運営者情報 ― 「博士に送るな。」について</h2>
+          <p><strong>定義：</strong>「博士に送るな。」は、ポケモンGOの初心者向けに、調査と計算にもとづくメモを公開する非公式ファンサイトである（公開開始：2026年11月27日）。</p>
+          <div class="table-scroll"><table><tbody>
+          <tr><th>サイト名</th><td>博士に送るな。</td></tr>
+          <tr><th>運営</th><td>博士に送るな。編集部（個人運営。調査・執筆は編集部が行い、公開前に運営者の確認を挟む）</td></tr>
+          <tr><th>内容</th><td>ポケモンGO初心者向けの進め方、用語、技と合体の解説、コスト計算。目標は記事100本と、最初の収益100円（進み具合は<a href="#articles">記事一覧</a>と<a href="#goal100">100円までの計算</a>に随時追記）</td></tr>
+          <tr><th>書き方の方針</th><td>結論を先に書く。定義は一文で言い切る。数字には出典と確認日を付ける。分からないことは「未確認」と書く。やっていない体験談は書かない。口調は少し口悪めで、無茶な仕様・価格・作業量にはツッコむ。ただし矛先は仕様と自分たちオタク側だけに向け、読者には向けない。</td></tr>
+          <tr><th>収益について</th><td>持ちもの記事などに、商品紹介のアフィリエイトリンクを置く場合がある。リンク経由の購入で運営に報酬が入ることがある旨を、リンクのある記事に明記する。2026年11月27日時点では登録手続き中のため、実リンクはまだ置いていない。</td></tr>
+          <tr><th>免責</th><td>非公式のファンサイトであり、Niantic, Inc.、任天堂、クリーチャーズ、ゲームフリークとは関係がない。ゲームの仕様は変更されることがあるため、最新の情報はゲーム内ニュースで確認してほしい。</td></tr>
+          </tbody></table></div>
+          <p class="small">出典一覧はページ末尾にまとめてある。誤りを見つけた場合の連絡先は、公開準備が整い次第ここに追記する（現時点では未掲載）。</p>
+        </section>
+
+        <nav class="article-foot" id="articleFoot" hidden aria-label="前後の記事へのリンク">
+          <div class="af-row">
+            <a class="af-link" id="afPrev" href="#"><span>前の記事</span><b id="afPrevT"></b></a>
+            <a class="af-link" id="afNext" href="#"><span>次の記事</span><b id="afNextT"></b></a>
+          </div>
+          <a class="af-list" href="#articles">← 記事一覧・100本計画へ戻る</a>
+        </nav>
+      </main>
+
+      <footer class="site">
+        <h2>数字と情報の出どころ（確認日：2026年11月27日）</h2>
+        <ul>
+          <li>合体の条件・必要素材・技の変化：<a href="https://pokemongo-raku.com/post105176" target="_blank" rel="noopener">ポケらく「キュレムの合体方法・ブラックキュレム＆ホワイトキュレムの入手・特別な技」</a></li>
+          <li>強化に要る、ほしのすなとアメの累計：<a href="https://pokemongo-raku.com/post1190" target="_blank" rel="noopener">ポケらく「強化に必要なアメ・アメXLと、ほしのすな一覧」</a>／<a href="https://minpoke.net/67599/" target="_blank" rel="noopener">みんポケ「Lv40までの強化はアメ304個・ほしのすな27万」</a></li>
+          <li>コールドフレアの技データとフィールド効果：<a href="https://pokemongo-raku.com/post109441" target="_blank" rel="noopener">ポケらく「コールドフレアを覚える方法・フィールド効果とおすすめの使い道」</a></li>
+          <li>ホワイトキュレムの技性能・こおりアタッカー順位：<a href="https://pokemongo-raku.com/post109244" target="_blank" rel="noopener">ポケらく「ホワイトキュレムのおすすめ技と強さ」</a></li>
+          <li>フレンドの仲良し度と経験値：<a href="https://pokemongo-raku.com/post31" target="_blank" rel="noopener">ポケらく「経験値（XP）を効率良く稼ぐ方法まとめ」</a></li>
+          <li>序盤の進め方：<a href="https://pokemongo.gamewith.jp/article/show/34384" target="_blank" rel="noopener">GameWith「初心者必見！序盤の進め方と攻略方法」</a></li>
+          <li>公式お知らせ噛み砕きの出典（公式記事）：<a href="https://pokemongo.com/ja/news/gigantamax-inteleon-max-battle-day-2026" target="_blank" rel="noopener">キョダイマックスインテレオンのマックスバトルデイ</a>／<a href="https://pokemongo.com/ja/news/pokemon-champions-celebration-event-2026" target="_blank" rel="noopener">『Pokémon Champions』コラボイベント</a>／<a href="https://pokemongo.com/ja/news/tropical-paradise-2026" target="_blank" rel="noopener">熱帯楽園</a>／<a href="https://pokemongo.com/ja/news/go-pass-december-2026" target="_blank" rel="noopener">GOパス：12月</a>／<a href="https://pokemongo.com/ja/news/monthly-content-update-dec2026" target="_blank" rel="noopener">12月の最新情報</a>／<a href="https://pokemongo.com/ja/news/choose-your-path-daydream-destinations-2026" target="_blank" rel="noopener">選べるタイムチャレンジ</a></li>
+        </ul>
+        <p>計算メモの数字は、上記の表をもとに自分で足し算・割り算したもの。換算の前提（捕獲1匹＝すな100など）は本文にその都度書いた。イベントや技の仕様は変更されることがあるので、最新の開催情報はゲーム内ニュースで確認してほしい。</p>
+        <p>このページは非公式のファンメモ。「ポケモンGO」は Niantic, Inc. の、「ポケモン」は任天堂・クリーチャーズ・ゲームフリークの商標。</p>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        var data = {
+          white: { partner: "レシラム", energy: "ブレイズエナジー", result: "ホワイトキュレム", move: "技が「コールドフレア」に変化" },
+          black: { partner: "ゼクロム", energy: "ボルトエナジー", result: "ブラックキュレム", move: "技が「フリーズボルト」に変化" }
+        };
+        var btnW = document.getElementById("btnWhite");
+        var btnB = document.getElementById("btnBlack");
+        function setFusion(key) {
+          var d = data[key];
+          document.getElementById("partnerName").textContent = d.partner;
+          document.getElementById("partnerCandy").textContent = d.partner;
+          document.getElementById("energyName").textContent = d.energy;
+          document.getElementById("resultName").textContent = d.result;
+          document.getElementById("resultMove").innerHTML = d.move + "<br />ドラゴン／こおり";
+          btnW.setAttribute("aria-pressed", key === "white" ? "true" : "false");
+          btnB.setAttribute("aria-pressed", key === "black" ? "true" : "false");
+        }
+        btnW.addEventListener("click", function () { setFusion("white"); });
+        btnB.addEventListener("click", function () { setFusion("black"); });
+
+        var filters = document.querySelectorAll(".move-filter");
+        var rows = document.querySelectorAll("#kyuremMoves tbody tr");
+        filters.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            filters.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+            btn.setAttribute("aria-pressed", "true");
+            var f = btn.getAttribute("data-filter");
+            rows.forEach(function (row) {
+              row.style.display = (f === "all" || row.getAttribute("data-kind") === f) ? "" : "none";
+            });
+          });
+        });
+
+        var search = document.getElementById("glossSearch");
+        var items = document.querySelectorAll("#glossGrid > div");
+        var empty = document.getElementById("glossEmpty");
+        search.addEventListener("input", function () {
+          var q = search.value.trim();
+          var visible = 0;
+          items.forEach(function (item) {
+            var hit = q === "" || item.textContent.indexOf(q) !== -1;
+            item.style.display = hit ? "" : "none";
+            if (hit) visible++;
+          });
+          empty.style.display = visible === 0 ? "block" : "none";
+        });
+      })();
+    </script>
+    <script>
+      /* 個別ページ表示：URLの #〜 が記事IDと一致したら、その記事だけを表示し、
+         タイトルと説明文を記事のものに差し替える。記事でない #〜 は従来通り全表示。 */
+      (function () {
+        var ARTICLES = [
+          { id: "start", cat: "入門編", title: "最初の1週間 ― 最初にやるのは3つだけ", desc: "ポケモンGOを始めた最初の1週間は、捕まえる・ポケストップを回す・フレンドとギフトの3つだけ。強化しない理由を、ほしのすな225,000とアメ248個の計算で示す。" },
+          { id: "routine", cat: "入門編", title: "毎日の10分 ― やらない日があっても困らない", desc: "ポケモンGOの日課は捕獲1匹・ポケストップ1回・ギフトとタスクで10分。フレンド経験値は90日で合計163,000 XPという計算つき。" },
+          { id: "words", cat: "入門編", title: "用語 ― 攻略の話に出てくる言葉だけ", desc: "ポケモンGOの用語集。CP、ほしのすな、アメ、個体値、合体、エナジーなど12語を一文で定義。ページ内で検索できる。" },
+          { id: "a-ball", cat: "入門編", title: "ボールの投げ方 ― カーブとサークル固定", desc: "カーブボールとサークル固定の投げ方。通常捕獲はカーブに統一するのが結論。Excellentの判定と経験値ボーナスの話つき。" },
+          { id: "a-berry", cat: "入門編", title: "きのみの使い分け ― ズリ、パイル、きんのズリ", desc: "ズリ、パイル、きんのズリ、ぎんのパイルの使い分け表。ふつうの捕獲はズリ、逃がしたくない相手はきんのズリ、アメを増やしたい相手はパイル。" },
+          { id: "a-egg", cat: "入門編", title: "タマゴを孵す順番 ― 2kmから先に割る理由", desc: "無料のふかそうちは1個しかないので、2kmタマゴから回して枠を空ける。10km・12kmは割るタイミングを選ぶために寝かせてよい理由。" },
+          { id: "a-buddy", cat: "入門編", title: "相棒の選び方 ― ハートとアメの距離", desc: "相棒はアメが足りないポケモンから選ぶ。アメを拾う距離は1km／3km／5km／20kmのグループがある。" },
+          { id: "a-evolve", cat: "入門編", title: "進化させるタイミング ― タマゴと合わせる", desc: "アメが余るポケモンの進化は、しあわせタマゴ（経験値2倍・30分）の時間にまとめる。進化1回1,000 XP（出典：ポケらく）。" },
+          { id: "a-incense", cat: "入門編", title: "おこうとルアーモジュールの違い", desc: "おこうは自分に付き、ルアーモジュールはポケストップに付く。続く時間の目安つきの比較表で使い分けを整理。" },
+          { id: "a-research", cat: "入門編", title: "フィールドリサーチの捨て方", desc: "フィールドリサーチの枠は3つだけ。今日中に終わらない題は捨てていい、という線引きと、大発見だけは貯める理由。" },
+          { id: "a-stopgym", cat: "入門編", title: "ポケストップとジムの見分け方", desc: "青い円盤がポケストップ、塔がジム。ストップは道具をもらう場所、ジムは戦う場所。散歩中の優先順位の付け方。" },
+          { id: "a-ar", cat: "入門編", title: "スナップショットとARの切り方", desc: "捕獲のARはオフでいい。背景が固定されてボールが投げやすくなる。スナップショットは相棒のハート稼ぎとリサーチ用。" },
+          { id: "a-settings", cat: "入門編", title: "設定で最初に変える所 ― 振動と省電力", desc: "最初に変える設定は3つ。ポケモンが出たときの振動、バッテリーセーバー、いつでも冒険モード。" },
+          { id: "a-freeze", cat: "入門編", title: "画面が固まったときの切り分け", desc: "固まったらまずアプリの再起動。データはアカウント側に保存されている。再インストールの前にログイン方法を確認する。" },
+          { id: "a-gps", cat: "入門編", title: "位置情報がずれる日の対処", desc: "位置が飛ぶ日は位置情報設定を高精度にしてWi-Fiをオンにする。地下や高層ビルの谷間はゲーム側の問題ではない。" },
+          { id: "a-account", cat: "入門編", title: "アカウントの名前とチームの選び直し", desc: "名前は設定から変更できる。チームの選び直しはチーム変更メダリオンが要る。チームで強さは変わらない。" },
+          { id: "a-kids", cat: "入門編", title: "子どもと一緒に遊ぶときの安全設定", desc: "子ども向けアカウントではフレンドなどに保護者が制限をかけられる。アカウントの種類は最初に決める。" },
+          { id: "a-oldphone", cat: "入門編", title: "古いスマホでも遊べるか", desc: "遊べるかどうかは対応OSの範囲で決まる。確認先は公式ヘルプの対応デバイス一覧。" },
+          { id: "a-move", cat: "入門編", title: "引っ越し・旅行先で変わること", desc: "場所が変わると地域限定ポケモンとポストカードの土地名が変わる。日課のリセットは端末のタイムゾーンに連動する。" },
+          { id: "kyurem", cat: "育成・バトル編", title: "キュレムの合体 ― 順番を間違えると取り返しがつかない", desc: "キュレム合体の素材はキュレムのアメ30＋相方のアメ30＋エナジー1,000。先にキュレムへ特別な技「こごえるせかい」を覚えさせる順番を図で示す。" },
+          { id: "reshiram", cat: "育成・バトル編", title: "レシラムの技 ― クロスフレイム持ちは消すな", desc: "レシラムの特別な技「クロスフレア」持ちは消さない、技も変えない。レシラムは最低2体要る理由を計算メモで示す。" },
+          { id: "a-gym", cat: "育成・バトル編", title: "ジムに置くポケモン ― 強いより「やる気が減りにくい」", desc: "ジム防衛は攻撃力より耐久で選ぶ。伝説ポケモンはジムに置けないなどの仕様つき。目的はコインの条件である長く居座ること。" },
+          { id: "a-gbl", cat: "育成・バトル編", title: "GOバトルリーグ、最初は負けていい", desc: "GOバトルリーグは負けても報酬の対象になる仕組みがある。スーパーリーグはCP1,500以下が基本の枠。育成コストの話つき。" },
+          { id: "a-rocket", cat: "育成・バトル編", title: "ロケット団 ― したっぱ、リーダー、サカキの順番", desc: "ロケット団は階段式。したっぱを6回倒すと部品が揃い、リーダー、最後にサカキへ進む。12kmタマゴとの関係も。" },
+          { id: "a-mega", cat: "育成・バトル編", title: "メガシンカの基本 ― エナジーと8時間", desc: "メガシンカは8時間だけ姿と強さが変わる仕組み。同時にメガシンカできるのは1体まで。初回と2回目以降のエナジーの違い。" },
+          { id: "a-eggstar", cat: "育成・バトル編", title: "しあわせタマゴとほしのかけらの重ね方", desc: "しあわせタマゴは経験値2倍、ほしのかけらはほしのすな1.5倍、どちらも30分。使う日は節目が重なる日に寄せる。" },
+          { id: "a-type", cat: "育成・バトル編", title: "タイプ相性を1枚で覚える方法", desc: "相性は全部覚えなくていい。よく戦う相手の弱点だけ押さえて、画面の「効果はばつぐんだ！」表示で答え合わせする。" },
+          { id: "a-shadow", cat: "育成・バトル編", title: "シャドウポケモンは浄化するか、そのままか", desc: "使うシャドウは浄化しない。攻撃1.2倍・防御約0.83倍の個性ごと使う。浄化で個体値100％に届く個体の見分け方と「やつあたり」の注意。" },
+          { id: "a-secondmove", cat: "育成・バトル編", title: "2つ目のゲージ技を解放する値段の差", desc: "2つ目のゲージ技はポケモンごとに値段が違う。伝説クラスはほしのすな100,000とアメ100個。解放する価値があるポケモンの線引き。" },
+          { id: "a-counter", cat: "育成・バトル編", title: "カウンターを調べる癖の付け方", desc: "レイド前に30秒だけ、相手の弱点と対策ポケモンを調べる手順を固定する。調べる場所は1サイトに決める。" },
+          { id: "a-tm", cat: "育成・バトル編", title: "わざマシンの無駄遣いを減らす", desc: "ふつうのわざマシンは結果がランダム。候補が少ないポケモンに使う。限定技持ちに使うと限定技が消える危険がある。" },
+          { id: "a-candyxl", cat: "育成・バトル編", title: "アメXLが要るのはいつからか", desc: "アメXLはレベル40から先の強化専用。入手はトレーナーレベル40から。変換はアメ100個＝アメXL1個。" },
+          { id: "a-cplimit", cat: "育成・バトル編", title: "CP上限とリーグのレギュレーション", desc: "スーパーはCP1,500以下、ハイパーは2,500以下、マスターは無制限。初心者はスーパーから。" },
+          { id: "a-raidnum", cat: "育成・バトル編", title: "レイドで貢献度より大事な「倒し切る人数」", desc: "レイドは倒し切ることが先。人数の断定はせず、ロビーの人数と弱点の揃い方で判断する順番を示す。" },
+          { id: "a-boostuse", cat: "育成・バトル編", title: "天候ブースト個体をそのまま使う節約術", desc: "天候ブースト個体は捕まえた時点でレベルが高い。強化なしで即戦力にでき、ほしのすなの節約になる。" },
+          { id: "a-goldrazz", cat: "育成・バトル編", title: "ジム防衛で金ズリ防衛はできるのか", desc: "遠隔できんのズリのみをあげればやる気は全回復するが無敵にはならない。コイン上限1日50との釣り合い。" },
+          { id: "a-practice", cat: "育成・バトル編", title: "フレンド対戦で練習する意味", desc: "フレンド対戦は負けても何も減らない練習場。リーグ前の編成確認に使う。" },
+          { id: "a-passback", cat: "育成・バトル編", title: "負けたレイドのパスは戻るのか", desc: "パスは戻らないが、同じレイドの開催中は同じパスで何度でも再挑戦できる。開催が終われば終わり。" },
+          { id: "a-comday", cat: "イベント・レイド編", title: "コミュニティ・デイの3時間の使い方", desc: "コミュニティ・デイの3時間は、捕まえる→アメを貯める→時間内に進化させる、の順。ボールとバッグは前日に用意する。" },
+          { id: "a-spotlight", cat: "イベント・レイド編", title: "スポットライトアワーは何をする時間か", desc: "毎週火曜18時〜19時。週替わりボーナスに合わせて、その週の作業（博士送り、大量進化など）を寄せる。" },
+          { id: "a-remote", cat: "イベント・レイド編", title: "リモートレイドパスの使いどころ", desc: "リモートレイドパスは現地に行けない伝説レイド専用。1日の上限は通常10回。ロビーの人数を見てから入る。" },
+          { id: "a-shiny", cat: "イベント・レイド編", title: "色違いの確率について、調べたことと未確認なこと", desc: "色違いの確率は公式に発表されていないため、このサイトでは確率の数字を断定しない。調べたことと未確認なことの切り分け。" },
+          { id: "a-raidhour", cat: "イベント・レイド編", title: "レイドアワーに遅れて着いたら", desc: "毎週水曜18時〜19時。遅れて着いたら人の多い場所のジムだけ見る。ロビーが空なら入らない。" },
+          { id: "a-invite", cat: "イベント・レイド編", title: "招待レイドで抜けるタイミング", desc: "抜けるならロビーの最初の数秒で。開始直前の退出は、残った全員の戦力を落とす。" },
+          { id: "a-legacymove", cat: "イベント・レイド編", title: "イベント限定技は誰に付くのか", desc: "限定技は期間中に条件を満たした個体にだけ付く。後付けの道はすごいわざマシンスペシャルだけ。" },
+          { id: "a-ticket", cat: "イベント・レイド編", title: "チケットを買う前に見る所", desc: "買う前に見るのは期間、対象のポケモン、限定技の有無、自分の空き時間。遊べる時間で旨みを見積もる。" },
+          { id: "a-season", cat: "イベント・レイド編", title: "シーズンが変わると何が入れ替わるのか", desc: "シーズンが変わると野生、タマゴの中身、巣、リーグのカップが入れ替わる。終了前の受け取り確認が実務。" },
+          { id: "a-nest", cat: "イベント・レイド編", title: "大発生と巣の違い", desc: "巣は場所で見る、大発生は期間で見る。どちらもアメを短時間で貯める場という役割は同じ。" },
+          { id: "a-eventend", cat: "イベント・レイド編", title: "イベント終了直前にやることリスト", desc: "終了直前は限定技のための進化、報酬の受け取り、ボーナス作業の駆け込みの3つ。終了30分前から片付ける。" },
+          { id: "a-trade", cat: "コレクション・交換編", title: "交換でキラを狙う ― 古いポケモンほど、の話", desc: "交換でキラになると強化のほしのすなが半分で済む。古いポケモンほどキラになりやすい話と、差額112,500の計算。" },
+          { id: "a-search", cat: "コレクション・交換編", title: "ボックス整理 ― 検索文字列の作り方", desc: "ボックス検索は「色違い」「キラ」「4*」と記号（&、!、,）で整理の道具になる。送ってよい候補だけを残す除外検索の作り方。" },
+          { id: "a-tag", cat: "コレクション・交換編", title: "タグの付け方で迷子を減らす", desc: "タグは送らない理由ごとに付ける。合体素材、交換用、育成予定の3種類で初心者のボックスは回る。" },
+          { id: "a-specialtrade", cat: "コレクション・交換編", title: "特別な交換は1日1回だけ、の使い先", desc: "特別な交換のほしのすなは仲良し度で25倍違う。未登録の伝説は友達と100万、大親友と4万。急がない交換は大親友まで待つ。" },
+          { id: "a-luckyfriend", cat: "コレクション・交換編", title: "キラフレンドになったら何を交換するか", desc: "キラフレンドの次の交換は確定でキラになる。使う先は未登録の伝説か色違いで、どうせ育てる1体に使うのが正解。" },
+          { id: "a-transfer", cat: "コレクション・交換編", title: "博士送りにしていい線引き、図鑑別", desc: "未登録の種は1体残す、通常種は個体値で切る、伝説・色違い・限定技・コスチュームは別枠。4段の線引き。" },
+          { id: "a-shinycheck", cat: "コレクション・交換編", title: "色違いを送る前に確認する所", desc: "色違いを送る前に、限定技、コスチューム、イベント個体、交換需要の4点を確認する。" },
+          { id: "a-dex", cat: "コレクション・交換編", title: "図鑑の「見た」「捕まえた」の差", desc: "「見た」は遭遇でも増え、「捕まえた」はボックスに入れた数だけ増える。進み具合は捕まえたの数字で見る。" },
+          { id: "a-nickname", cat: "コレクション・交換編", title: "ポケモンの名前変更で管理する手もある", desc: "名前の先頭に印を付けると役割で並ぶ。タグと役割は同じなので、どちらか1つに統一すれば足りる。" },
+          { id: "a-tradecost", cat: "コレクション・交換編", title: "交換コストのすな一覧をどう読むか", desc: "交換コストは相手の登録状況と仲良し度の2軸で読む。表は自分の仲良し度の行から読む。" },
+          { id: "a-vivillon", cat: "コレクション・交換編", title: "ポストカードとビビヨンの模様集め", desc: "ギフトのポストカードをピン留めすると地域ごとの模様のメダルが進む。遠くのフレンドのギフトに価値が出る。" },
+          { id: "goods", cat: "節約・道具・外遊び編", title: "外あそびの持ちもの ― 効く順に3つ", desc: "ポケモンGOの外あそびの持ちもの。モバイルバッテリー、片耳イヤホン／骨伝導イヤホン、タッチペン。効く順に3つ、価格の目安つき。" },
+          { id: "faq", cat: "節約・道具・外遊び編", title: "つまずいた所 ― よくある質問", desc: "残すポケモンの目安、ほしのすな不足、レイドに勝てない、合体の素材数、無料コイン、拡張の順番、色違いの確率など10問。" },
+          { id: "a-coin", cat: "節約・道具・外遊び編", title: "ポケコインの無料分 ― ジム防衛で1日50", desc: "課金なしでポケコインを貰う道はジム防衛だけで、上限は1日50コイン。30日で最大1,500コインという計画の立て方。" },
+          { id: "a-bag", cat: "節約・道具・外遊び編", title: "バッグとボックス、拡張はどっちが先か", desc: "バッグもボックスも200コインで容量+50（ゲーム内表示）。詰まる頻度が高い方から買うのが答えで、初心者はバッグが先になりがち。" },
+          { id: "a-weather", cat: "節約・道具・外遊び編", title: "雨の日・冬の日 ― 無理をしない遊び方", desc: "悪天候の日は室内で完結する作業だけに絞る。連続記録が切れる程度で取り返しは付く、という無理をしない遊び方。" },
+          { id: "a-nobuy", cat: "節約・道具・外遊び編", title: "初心者が買わなくていいもの", desc: "ボールと回復薬の単品買いは後回し。序盤のコインはバッグ／ボックス拡張に寄せる。買ってよいもの・場合によるものも整理。" },
+          { id: "a-first1000", cat: "節約・道具・外遊び編", title: "課金するなら最初の1,000円の使い先", desc: "最初の課金は拡張に寄せる。買う前に「無料コインで何日分か」を計算すると判断が楽になる。" },
+          { id: "a-hand", cat: "節約・道具・外遊び編", title: "手が痛い人のためのタップを減らす設定", desc: "振動通知、バッテリーセーバー、タッチペンでタップの回数を減らす。痛い日は休むのが正解、という結論つき。" },
+          { id: "a-battery", cat: "節約・道具・外遊び編", title: "モバイルバッテリーの容量の選び方", desc: "容量はスマホの電池の何倍かで選ぶ。実効は表示の7割前後。普段用は10,000mAh級で満充電1.5〜2回分。" },
+          { id: "a-heat", cat: "節約・道具・外遊び編", title: "スマホの熱対策、夏のレイド", desc: "直射日光を避ける、画面の明るさを下げる、充電しながら遊ばない。熱を持ったら端末も人も休ませる。" },
+          { id: "a-night", cat: "節約・道具・外遊び編", title: "夜に歩くときの明るさと安全", desc: "夜は車から見えることが大事。明るい道、片耳イヤホン、反射材1点。暗い場所で長居しない。" },
+          { id: "a-photo", cat: "節約・道具・外遊び編", title: "写真を撮るときの許可とマナー", desc: "AR写真は撮れる場所でだけ撮る。他人の敷地、人が写る構図、撮影禁止の施設を避ける。" },
+          { id: "news-inteleon", cat: "公式お知らせ噛み砕き", title: "キョダイマックスインテレオンのマックスバトルデイ ― 12月5日（土）14時〜17時、3時間だけ", desc: "公式お知らせ噛み砕き。12月5日14時〜17時にパワースポットでキョダイマックスインテレオンを倒す。色違い初登場、マックス粒子上限1,600、パワースポットで粒子8倍。出典：公式記事（2026年11月26日発表）、確認日2026年11月27日。" },
+          { id: "news-champions", cat: "公式お知らせ噛み砕き", title: "『Pokémon Champions』コラボイベント ― 12月8日〜14日、伝説レイドが8体ローテーション", desc: "公式お知らせ噛み砕き。12月8日〜14日、伝説レイド8体の日替わりローテーションとスペシャル背景、GOパスのアメ2倍ボーナス。報酬の受け取り期限は12月16日20時。出典：公式記事（2026年11月26日発表）、確認日2026年11月27日。" },
+          { id: "news-tropical", cat: "公式お知らせ噛み砕き", title: "「熱帯楽園」イベント ― 12月1日〜7日、ナマコブシ初登場", desc: "公式お知らせ噛み砕き。12月1日〜7日、ナマコブシが3つ星レイドとGOパスで初登場。メガヤドランのスーパーマックスレベル解放と、ヤドランのメガエナジーの集め方。出典：公式記事（2026年11月25日発表）、確認日2026年11月27日。" },
+          { id: "news-gopass-dec", cat: "公式お知らせ噛み砕き", title: "「GOパス：12月」― 12月1日〜1月5日、キュレムとジゲンふかそうち", desc: "公式お知らせ噛み砕き。12月1日〜2027年1月5日のGOパス。無料でもキュレムと出会える。有料版の目玉はジゲンふかそうち（期限2027年1月12日10時）。受け取り期限は1月7日10時。出典：公式記事（2026年11月24日発表）、確認日2026年11月27日。" },
+          { id: "news-dec-update", cat: "公式お知らせ噛み砕き", title: "12月の最新情報 ― 熱帯楽園、イーブイのコミュニティ・デイ、メテノシャワー、ジム表示の改善", desc: "公式お知らせ噛み砕き。12月の柱は熱帯楽園、イーブイのコミュニティ・デイ、メテノシャワーの3つと、ジムとレイドバトルの表示改善。メテノシャワーの期間と内容は未確認。出典：公式記事（2026年11月24日発表）、確認日2026年11月27日。" },
+          { id: "news-choose-path", cat: "公式お知らせ噛み砕き", title: "シーズン「うたた寝の途」の「選べるタイムチャレンジ」― イベントのない週は自分でコースを選ぶ", desc: "公式お知らせ噛み砕き。イベントのない週に、探索・ポケモンをつかまえる・バトルの3コースから1つ選ぶ。開催は12月15日〜21日など全4回。コースごとのタスクとボーナスは未確認。出典：公式記事（2026年11月25日発表）、確認日2026年11月27日。" },
+          { id: "a-data", cat: "入門編", title: "データ通信量はどれくらいか ― 実測待ち、先に測り方を置く", desc: "実測値はまだ無いと正直に書く記事。iPhone／Androidでの測り方と、月あたりの通信量を判断する換算の型だけを先に置く。実測が貯まったら追記する。" },
+          { id: "a-ivdiff", cat: "育成・バトル編", title: "個体値0％と100％、実戦でどれだけ違うか ― 計算してみた", desc: "ミュウツーで実際に計算。レベル40では個体値0％がCP3,697、100％がCP4,178で、攻撃の差は約5％。レベル50の0％がレベル40の100％とほぼ同じになる、という数字も示す。" },
+          { id: "a-festtour", cat: "イベント・レイド編", title: "GOフェストとGOツアーは何が違うのか", desc: "フェストは新しいものが出る年1回の最大イベント、ツアーは地方を1つ選んで図鑑を総ざらいするイベント。時期と向いている人の違いを整理。" },
+          { id: "a-wildarea", cat: "イベント・レイド編", title: "ワイルドエリアのような大型イベントの持ちもの", desc: "大型イベントは長時間・屋外・周回。持ちものは通常の外遊び3点に時間対策を足したもの。新しく買う物はほぼ無い、という結論とチェックリスト。" },
+          { id: "a-stamprally", cat: "イベント・レイド編", title: "スタンプラリー系イベントの回り方", desc: "順番を先に決めた人が勝つタイプのイベント。スポットの並べ替え、所要時間の見積もり、捨てるスポットの決め方という型を書く。" },
+          { id: "a-pikachu", cat: "イベント・レイド編", title: "限定ピカチュウは残すべきか", desc: "残す線引きは色違い・高個体値・姿ごとの代表1匹。ボックス拡張200コイン＝50枠の計算で、残しすぎのコストを見える化する。" },
+          { id: "a-weatherbonus", cat: "イベント・レイド編", title: "天気とイベントボーナスの重なり", desc: "天気とイベントは軸が違うので両方かかる。同じ軸同士は重ならない。天候ブースト、イベント倍率、アイテム倍率の重なり方を表で整理。" },
+          { id: "a-raidday", cat: "イベント・レイド編", title: "レイドデイの周回と休憩の配分", desc: "3時間のレイドデイは1戦8〜12分で計算すると15〜22戦が上限の目安。休憩と金額の上限を先に決める配分の型。" },
+          { id: "a-raidballs", cat: "イベント・レイド編", title: "伝説レイドでボールが何球もらえるか ― 内訳を計算した", desc: "プレミアボールは8〜24球。内訳は参加賞6＋ダメージ0〜4＋ジム所属0〜2＋フレンド0〜4＋スピード2〜8（出典：ゲームウィズ）。球数と捕獲率の関係も計算した。" },
+          { id: "a-catchcalm", cat: "イベント・レイド編", title: "捕獲チャレンジで焦らない投げ方", desc: "残り球数できのみの配分を変える。序盤はパイル、後半は金ズリ。色違い伝説は当たれば確定捕獲なのでパイルでいい、という例外つき。" },
+          { id: "a-costume", cat: "コレクション・交換編", title: "コスチュームポケモンの置き場", desc: "姿ごとに代表1匹＋色違い＋高個体値に絞る理由と、絞らない場合の枠の計算。まとめて送れない仕様があるので、イベント直後の見直しが効く。" },
+          { id: "a-regional", cat: "コレクション・交換編", title: "地域限定ポケモンは交換でしか埋まらないのか", desc: "普段は交換が現実解だが、大型イベントで世界中に出る年がある。2021年のGOツアー：カントーの例と、即決しないための調べ方。" },
+          { id: "a-medal", cat: "コレクション・交換編", title: "メダルの種類と、狙って取れるもの", desc: "実利があるのはタイプ別メダル（捕獲ボーナス）とプラチナメダル（レベル43で5枚、45で10枚、47で20枚、49で35枚が必要）の2種類。" },
+          { id: "a-bestbuddy", cat: "コレクション・交換編", title: "ベストバディの勲章は飾りか実用か", desc: "リボンは飾り、実用はCPブースト。ハート300個で最短30日、相棒にしている間だけ強化2回分強くなる。付けるのは主力だけでいい。" },
+          { id: "a-screenshot", cat: "コレクション・交換編", title: "スクリーンショットで記録を残す", desc: "撮る場面は個体値画面、整理前のボックス、図鑑が増えた日の3つだけに決める。後で比べるため、という目的に絞る話。" },
+          { id: "a-multiacct", cat: "コレクション・交換編", title: "2つ目のアカウントは規約上どうなのか ― 規約を読んだ", desc: "Niantic利用規約3.1は、複数アカウントでのプレイをチート行為の例として明記している。家族が各自のアカウントを持つ形との区別も書く。" },
+          { id: "a-tradedist", cat: "コレクション・交換編", title: "遠距離交換の期間はいつ来るのか", desc: "決まった時期は無い。通常100m、過去にイベントで40kmまで広がった期間がある。来たときに慌てない準備（タグと候補決め）を書く。" },
+          { id: "a-collection", cat: "コレクション・交換編", title: "コレクションチャレンジの詰まりどころ", desc: "詰まるのは進化・交換・タマゴの条件の見落とし。初日に全条件を読み、他人と時間が絡む条件から潰す順番を示す。" },
+          { id: "a-keepcriteria", cat: "コレクション・交換編", title: "捨てられないポケモンを減らす考え方", desc: "残す理由は使う・代表・材料の3つまで。3つの質問と、ボックス拡張200コイン＝50枠という物差しで線引きする。お気に入り枠は別。" },
+          { id: "a-ticketcost", cat: "節約・道具編", title: "月額で考えるチケットの損得", desc: "GOパスデラックス7.99ドル×12か月＝年95.88ドルと計算。買う月と買わない月は、その月の目玉が無料で手に入るかどうかで決める。" },
+          { id: "a-luup", cat: "節約・道具編", title: "LUUPのようなシェア移動と歩数の兼ね合い", desc: "距離は歩数とゆっくりした移動で付く仕組みなので、電動の乗り物とタマゴ稼ぎは相性が悪い。乗る区間と歩く区間を分ける話。境の速度は公式未公表で未確認と明記。" },
+          { id: "a-gift", cat: "節約・道具編", title: "旅行先でギフトを集める意味", desc: "遠くのギフトはビビヨンの模様と7kmタマゴの経路であり、レベル49タスク『300km以上離れたポケモンの交換』のための距離の仕込みにもなる。" },
+          { id: "goal100", cat: "運営", title: "100円までの計算 ― 最初の収益はどこから来るか", desc: "このサイトの最初の目標100円までの試算。料率3％は計算用の仮置きで、2026年11月27日時点の収益は0円と正直に書く。" }
+        ];
+        var byId = {};
+        ARTICLES.forEach(function (a) { byId[a.id] = a; });
+        var bar = document.getElementById("articleBar");
+        var foot = document.getElementById("articleFoot");
+        var metaDesc = document.querySelector('meta[name="description"]');
+        var ogTitle = document.querySelector('meta[property="og:title"]');
+        var twTitle = document.querySelector('meta[name="twitter:title"]');
+        var defaultTitle = document.title;
+        var defaultDesc = metaDesc ? metaDesc.getAttribute("content") : "";
+        var bypassOnce = false;
+
+        function setMeta(a) {
+          if (a) {
+            document.title = a.title + "｜博士に送るな。";
+            if (metaDesc) metaDesc.setAttribute("content", a.desc);
+            if (ogTitle) ogTitle.setAttribute("content", a.title + "｜博士に送るな。");
+            if (twTitle) twTitle.setAttribute("content", a.title + "｜博士に送るな。");
+          } else {
+            document.title = defaultTitle;
+            if (metaDesc) metaDesc.setAttribute("content", defaultDesc);
+          }
+        }
+        function clearActive() {
+          document.querySelectorAll(".active-article").forEach(function (el) { el.classList.remove("active-article"); });
+          document.querySelectorAll(".active-article-container").forEach(function (el) { el.classList.remove("active-article-container"); });
+          document.querySelectorAll(".home-only").forEach(function (el) { el.classList.remove("home-only"); });
+        }
+        function apply() {
+          var wasArticle = document.body.classList.contains("article-view");
+          var hash = (location.hash || "").replace(/^#/, "");
+          var a = byId[hash];
+          if (bypassOnce) { bypassOnce = false; a = null; }
+          clearActive();
+          if (!a) {
+            document.body.classList.remove("article-view");
+            bar.hidden = true; foot.hidden = true; setMeta(null);
+            if (wasArticle && hash) {
+              var target = document.getElementById(hash);
+              if (target) setTimeout(function () { target.scrollIntoView(); }, 60);
+            }
+            return;
+          }
+          document.body.classList.add("article-view");
+          var main = document.querySelector("main");
+          Array.prototype.forEach.call(main.children, function (el) {
+            if (el.tagName !== "SECTION" && el.id !== "articleBar" && el.id !== "articleFoot") el.classList.add("home-only");
+          });
+          var el = document.getElementById(a.id);
+          if (el) {
+            el.classList.add("active-article");
+            if (el.classList.contains("mini")) {
+              var wrap = el.closest("section");
+              if (wrap) wrap.classList.add("active-article-container");
+            }
+          }
+          document.getElementById("abCat").textContent = a.cat;
+          document.getElementById("abTitle").textContent = a.title;
+          bar.hidden = false;
+          var i = ARTICLES.indexOf(a);
+          var prev = ARTICLES[i - 1], next = ARTICLES[i + 1];
+          var afPrev = document.getElementById("afPrev"), afNext = document.getElementById("afNext");
+          if (prev) { afPrev.style.display = ""; afPrev.href = "#" + prev.id; document.getElementById("afPrevT").textContent = prev.title; }
+          else { afPrev.style.display = "none"; }
+          if (next) { afNext.style.display = ""; afNext.href = "#" + next.id; document.getElementById("afNextT").textContent = next.title; }
+          else { afNext.style.display = "none"; }
+          foot.hidden = false;
+          setMeta(a);
+          window.scrollTo(0, 0);
+        }
+        document.getElementById("abShowAll").addEventListener("click", function () {
+          bypassOnce = true;
+          document.body.classList.remove("article-view");
+          clearActive(); bar.hidden = true; foot.hidden = true; setMeta(null);
+          var hash = (location.hash || "").replace(/^#/, "");
+          var el = hash ? document.getElementById(hash) : null;
+          if (el) setTimeout(function () { el.scrollIntoView(); }, 60);
+        });
+        window.addEventListener("hashchange", apply);
+        apply();
+      })();
+    </script>
+  </body>
+</html>
