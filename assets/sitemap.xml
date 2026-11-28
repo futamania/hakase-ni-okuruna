@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  博士に送るな。 sitemap.xml（仮置き版）
-  公開ドメインが未定のため、loc は予約済みTLDの仮ドメイン futamania.github.io/hakase-ni-okuruna で書いてある。
-  公開時にこのドメイン部分を実ドメインへ一括置換し、robots.txt の Sitemap 行も有効化すること。
+  ウィローに送るな。 sitemap.xml
+  公開ドメインは https://futamania.github.io/hakase-ni-okuruna/ で確定（2026-11-28に実ドメインへ差し替え済み）。
   各記事はフラグメント（#〜）の個別ページURLで指している（開くとその記事だけが表示される）。
-  最終更新：2026-11-27
+  最終更新：2026-11-28（実ドメイン化、遠征・英語コーナー・カテゴリ入口・解析編）
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://futamania.github.io/hakase-ni-okuruna/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <image:image>
       <image:loc>https://futamania.github.io/hakase-ni-okuruna/assets/hero-park.webp</image:loc>
       <image:title>公園でポケモンGOを遊んでいる様子</image:title>
@@ -451,5 +450,57 @@
   <url>
     <loc>https://futamania.github.io/hakase-ni-okuruna/#a-gift</loc>
     <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#hubs</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#expedition</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#exp-gear</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#exp-domestic</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#exp-overseas</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#exp-regional</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#exp-stamp</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#english</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#en-japan-basics</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#en-events</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#en-stamp-rally</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#en-pokefuta</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://futamania.github.io/hakase-ni-okuruna/#willow-lab</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
 </urlset>
