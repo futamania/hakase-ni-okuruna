@@ -1,0 +1,916 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ウィローに送るな。 Atom フィード。記事はフラグメント（#〜）のURLで指す。最終生成：2026-11-28 -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ウィローに送るな。｜ポケモンGO初心者ガイド</title>
+  <subtitle>ポケモンGO初心者向けサイト「ウィローに送るな。」の記事一覧フィード。始め方、毎日の10分、キュレムの合体、レシラムの技、遠征と英語コーナー、解析編まで、全113本。</subtitle>
+  <link href="https://futamania.github.io/hakase-ni-okuruna/" />
+  <link rel="self" href="https://futamania.github.io/hakase-ni-okuruna/assets/atom.xml" type="application/atom+xml" />
+  <id>https://futamania.github.io/hakase-ni-okuruna/</id>
+  <updated>2026-11-28T09:00:00+09:00</updated>
+  <author><name>ケモスケ</name></author>
+  <icon>https://futamania.github.io/hakase-ni-okuruna/assets/ogp.jpg</icon>
+  <entry>
+    <title>最初の1週間 ― 最初にやるのは3つだけ</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#start" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#start</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>最初にやるのは、捕まえる・ポケストップを回す・フレンドとギフトの3つ。強化はしない。</summary>
+  </entry>
+  <entry>
+    <title>毎日の10分 ― やらない日があっても困らない</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#routine" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#routine</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>捕獲1匹、ポケストップ1回、ギフトとタスクで10分。フレンド経験値は90日で合計163,000 XPという計算つき。</summary>
+  </entry>
+  <entry>
+    <title>用語 ― 攻略の話に出てくる言葉だけ</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#words" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#words</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>CP、ほしのすな、個体値など12語。ページ内で検索できる用語集。</summary>
+  </entry>
+  <entry>
+    <title>キュレムの合体 ― 順番を間違えると取り返しがつかない</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#kyurem" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#kyurem</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>合体の素材はアメ30＋30とエナジー1,000。先にキュレムへ「こごえるせかい」を覚えさせる順番を図で示す。</summary>
+  </entry>
+  <entry>
+    <title>レシラムの技 ― クロスフレイム持ちは消すな</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#reshiram" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#reshiram</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>特別な技「クロスフレア」持ちは消さない。レシラムは最低2体要る理由を計算メモで示す。</summary>
+  </entry>
+  <entry>
+    <title>外あそびの持ちもの ― 効く順に3つ</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#goods" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#goods</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>モバイルバッテリー、片耳イヤホン、タッチペン。効く順に3つ、価格の目安つき。</summary>
+  </entry>
+  <entry>
+    <title>つまずいた所 ― よくある質問</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#faq" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#faq</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>残すポケモンの目安、すな不足、レイドに勝てない、合体の素材数、無料コイン、拡張の順番、色違いの確率など10問。</summary>
+  </entry>
+  <entry>
+    <title>ボールの投げ方 ― カーブとサークル固定</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-ball" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-ball</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>カーブボールとサークル固定の投げ方。通常捕獲はカーブに統一するのが結論。</summary>
+  </entry>
+  <entry>
+    <title>きのみの使い分け ― ズリ、パイル、きんのズリ</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-berry" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-berry</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>ズリ、パイル、きんのズリの使い分け表。効果の倍率は未確認として数字を載せていない。</summary>
+  </entry>
+  <entry>
+    <title>タマゴを孵す順番 ― 2kmから先に割る理由</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-egg" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-egg</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>無料のふかそうち1個は2kmから回す。10km・12kmタマゴは割るタイミングを選ぶために寝かせてよい。</summary>
+  </entry>
+  <entry>
+    <title>相棒の選び方 ― ハートとアメの距離</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-buddy" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-buddy</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>相棒はアメが足りないポケモンから選ぶ。アメを拾う距離は1km／3km／5km／20kmのグループがある。</summary>
+  </entry>
+  <entry>
+    <title>進化させるタイミング ― タマゴと合わせる</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-evolve" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-evolve</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>アメが余るポケモンの進化は、しあわせタマゴ（経験値2倍・30分）の時間にまとめる。進化1回1,000 XP（出典：ポケらく）。</summary>
+  </entry>
+  <entry>
+    <title>おこうとルアーモジュールの違い</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-incense" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-incense</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>おこうは自分に付き、ルアーモジュールはポケストップに付く。続く時間の目安つきの比較表。</summary>
+  </entry>
+  <entry>
+    <title>フィールドリサーチの捨て方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-research" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-research</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>リサーチの枠は3つだけ。今日中に終わらない題は捨てていい、という線引き。</summary>
+  </entry>
+  <entry>
+    <title>ジムに置くポケモン ― 強いより「やる気が減りにくい」</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-gym" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-gym</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>ジム防衛は攻撃力より耐久で選ぶ。伝説ポケモンはジムに置けない、などの仕様つき。</summary>
+  </entry>
+  <entry>
+    <title>GOバトルリーグ、最初は負けていい</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-gbl" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-gbl</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>GOバトルリーグは負けても報酬の対象になる仕組みがある。スーパーリーグはCP1,500以下が基本の枠。</summary>
+  </entry>
+  <entry>
+    <title>ロケット団 ― したっぱ、リーダー、サカキの順番</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-rocket" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-rocket</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>したっぱを6回倒すと部品が揃い、リーダー、最後にサカキへ進む階段の解説。</summary>
+  </entry>
+  <entry>
+    <title>メガシンカの基本 ― エナジーと8時間</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-mega" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-mega</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>メガシンカは8時間だけ姿と強さが変わる仕組み。同時にメガシンカできるのは1体まで。</summary>
+  </entry>
+  <entry>
+    <title>しあわせタマゴとほしのかけらの重ね方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-eggstar" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-eggstar</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>しあわせタマゴは経験値2倍、ほしのかけらは ほしのすな1.5倍、どちらも30分。節目が重なる日に寄せる。</summary>
+  </entry>
+  <entry>
+    <title>色違いの確率について、調べたことと未確認なこと</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-shiny" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-shiny</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>色違いの確率は公式に発表されていないため断定しない。調べたことと未確認なことの切り分け。</summary>
+  </entry>
+  <entry>
+    <title>交換でキラを狙う ― 古いポケモンほど、の話</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-trade" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-trade</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>交換でキラになると強化の ほしのすな が半分で済む。古いポケモンほどキラになりやすい、の計算つき。</summary>
+  </entry>
+  <entry>
+    <title>ポケコインの無料分 ― ジム防衛で1日50</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-coin" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-coin</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>課金なしでポケコインを貰う道はジム防衛だけで、上限は1日50コイン。30日で最大1,500コイン。</summary>
+  </entry>
+  <entry>
+    <title>バッグとボックス、拡張はどっちが先か</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-bag" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-bag</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>バッグもボックスも200コインで容量+50（ゲーム内表示）。詰まる頻度が高い方から買う。</summary>
+  </entry>
+  <entry>
+    <title>雨の日・冬の日 ― 無理をしない遊び方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-weather" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-weather</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>悪天候の日は室内で完結する作業だけに絞る。連続記録が切れる程度で取り返しは付く。</summary>
+  </entry>
+  <entry>
+    <title>初心者が買わなくていいもの</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-nobuy" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-nobuy</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>ボールと回復薬の単品買いは後回し。序盤のコインはバッグ／ボックス拡張に寄せる。</summary>
+  </entry>
+  <entry>
+    <title>100円までの計算 ― 最初の収益はどこから来るか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#goal100" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#goal100</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>最初の収益100円までの試算。料率3％は計算用の仮置きで、2026年11月27日時点の収益は0円。</summary>
+  </entry>
+  <entry>
+    <title>キョダイマックスインテレオンのマックスバトルデイ ― 12月5日（土）14時〜17時、3時間だけ</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#news-inteleon" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#news-inteleon</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>公式お知らせ噛み砕き。12月5日14時〜17時にパワースポットでキョダイマックスインテレオンを倒す。色違い初登場。出典：公式記事、確認日2026年11月27日。</summary>
+  </entry>
+  <entry>
+    <title>『Pokémon Champions』コラボイベント ― 12月8日〜14日、伝説レイドが8体ローテーション</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#news-champions" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#news-champions</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>公式お知らせ噛み砕き。伝説レイド8体の日替わりローテーションとスペシャル背景、アメ2倍のGOパスボーナス。出典：公式記事、確認日2026年11月27日。</summary>
+  </entry>
+  <entry>
+    <title>「熱帯楽園」イベント ― 12月1日〜7日、ナマコブシ初登場</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#news-tropical" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#news-tropical</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>公式お知らせ噛み砕き。ナマコブシが3つ星レイドとGOパスで初登場。メガヤドランのスーパーマックスレベル解放。出典：公式記事、確認日2026年11月27日。</summary>
+  </entry>
+  <entry>
+    <title>「GOパス：12月」― 12月1日〜1月5日、キュレムとジゲンふかそうち</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#news-gopass-dec" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#news-gopass-dec</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>公式お知らせ噛み砕き。無料でもキュレムと出会える。有料版の目玉はジゲンふかそうち。受け取り期限は2027年1月7日10時。出典：公式記事、確認日2026年11月27日。</summary>
+  </entry>
+  <entry>
+    <title>12月の最新情報 ― 熱帯楽園、イーブイのコミュニティ・デイ、メテノシャワー、ジム表示の改善</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#news-dec-update" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#news-dec-update</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>公式お知らせ噛み砕き。12月の柱は熱帯楽園、イーブイのコミュニティ・デイ、メテノシャワーの3つと、ジム表示の改善。メテノシャワーの詳細は未確認。出典：公式記事、確認日2026年11月27日。</summary>
+  </entry>
+  <entry>
+    <title>シーズン「うたた寝の途」の「選べるタイムチャレンジ」― イベントのない週は自分でコースを選ぶ</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#news-choose-path" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#news-choose-path</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>公式お知らせ噛み砕き。探索・つかまえる・バトルの3コースから1つ選ぶ。開催は12月15日〜21日など全4回。コース別の詳細は未確認。出典：公式記事、確認日2026年11月27日。</summary>
+  </entry>
+  <entry>
+    <title>ポケストップとジムの見分け方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-stopgym" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-stopgym</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>ストップは道具をもらう場所、ジムは戦う場所。散歩中の優先順位つき。</summary>
+  </entry>
+  <entry>
+    <title>スナップショットとARの切り方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-ar" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-ar</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>捕獲のARはオフでいい。スナップショットは相棒のハート稼ぎとリサーチ用。</summary>
+  </entry>
+  <entry>
+    <title>設定で最初に変える所 ― 振動と省電力</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-settings" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-settings</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>変えるのは振動、バッテリーセーバー、いつでも冒険モードの3つ。</summary>
+  </entry>
+  <entry>
+    <title>画面が固まったときの切り分け</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-freeze" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-freeze</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>まずアプリの再起動。データはアカウント側に保存されている。</summary>
+  </entry>
+  <entry>
+    <title>位置情報がずれる日の対処</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-gps" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-gps</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>高精度＋Wi-Fiオン。地下やビルの谷間は諦めて移動する。</summary>
+  </entry>
+  <entry>
+    <title>タイプ相性を1枚で覚える方法</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-type" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-type</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>全部覚えなくていい。よく戦う相手の弱点だけ押さえる。</summary>
+  </entry>
+  <entry>
+    <title>シャドウポケモンは浄化するか、そのままか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-shadow" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-shadow</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>使うシャドウは浄化しない。攻撃1.2倍・防御約0.83倍の個性ごと使う。</summary>
+  </entry>
+  <entry>
+    <title>2つ目のゲージ技を解放する値段の差</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-secondmove" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-secondmove</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>伝説クラスは ほしのすな100,000とアメ100個。解放する価値の線引き。</summary>
+  </entry>
+  <entry>
+    <title>カウンターを調べる癖の付け方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-counter" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-counter</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>レイド前に30秒だけ調べる手順を固定する。</summary>
+  </entry>
+  <entry>
+    <title>コミュニティ・デイの3時間の使い方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-comday" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-comday</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>捕獲→アメ集め→時間内に進化、の順番。準備は前日に。</summary>
+  </entry>
+  <entry>
+    <title>スポットライトアワーは何をする時間か</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-spotlight" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-spotlight</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>毎週火曜18時〜19時。週替わりボーナスに作業を寄せる。</summary>
+  </entry>
+  <entry>
+    <title>リモートレイドパスの使いどころ</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-remote" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-remote</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>現地に行けない伝説レイド専用。1日の上限は通常10回。</summary>
+  </entry>
+  <entry>
+    <title>ボックス整理 ― 検索文字列の作り方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-search" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-search</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>「色違い」「キラ」「4*」と記号で絞り込む。除外検索の作り方。</summary>
+  </entry>
+  <entry>
+    <title>タグの付け方で迷子を減らす</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-tag" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-tag</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>タグは送らない理由ごとに、3〜5種類に絞る。</summary>
+  </entry>
+  <entry>
+    <title>特別な交換は1日1回だけ、の使い先</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-specialtrade" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-specialtrade</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>ほしのすな は仲良し度で25倍違う。急がない交換は大親友まで待つ。</summary>
+  </entry>
+  <entry>
+    <title>キラフレンドになったら何を交換するか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-luckyfriend" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-luckyfriend</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>次の交換は確定でキラ。どうせ育てる1体に使うのが正解。</summary>
+  </entry>
+  <entry>
+    <title>課金するなら最初の1,000円の使い先</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-first1000" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-first1000</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>最初の課金は拡張に寄せる。無料コインで何日分か、を先に計算する。</summary>
+  </entry>
+  <entry>
+    <title>手が痛い人のためのタップを減らす設定</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-hand" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-hand</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>振動＋伏せ置き＋タッチペン。痛い日は休むのが正解。</summary>
+  </entry>
+  <entry>
+    <title>アカウントの名前とチームの選び直し</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-account" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-account</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>名前は設定から変更できる。チームの選び直しはチーム変更メダリオンが要る。チームで強さは変わらない。</summary>
+  </entry>
+  <entry>
+    <title>子どもと一緒に遊ぶときの安全設定</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-kids" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-kids</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>子ども向けアカウントではフレンドなどに保護者が制限をかけられる。アカウントの種類は最初に決める。</summary>
+  </entry>
+  <entry>
+    <title>古いスマホでも遊べるか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-oldphone" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-oldphone</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>遊べるかどうかは対応OSの範囲で決まる。確認先は公式ヘルプの対応デバイス一覧。</summary>
+  </entry>
+  <entry>
+    <title>引っ越し・旅行先で変わること</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-move" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-move</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>場所が変わると地域限定ポケモンとポストカードの土地名が変わる。日課のリセットは端末のタイムゾーンに連動する。</summary>
+  </entry>
+  <entry>
+    <title>わざマシンの無駄遣いを減らす</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-tm" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-tm</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>ふつうのわざマシンは結果がランダム。候補が少ないポケモンに使う。限定技持ちに使うと限定技が消える危険がある。</summary>
+  </entry>
+  <entry>
+    <title>アメXLが要るのはいつからか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-candyxl" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-candyxl</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>アメXLはレベル40から先の強化専用。入手はトレーナーレベル40から。変換はアメ100個＝アメXL1個。</summary>
+  </entry>
+  <entry>
+    <title>CP上限とリーグのレギュレーション</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-cplimit" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-cplimit</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>スーパーはCP1,500以下、ハイパーは2,500以下、マスターは無制限。初心者はスーパーから。</summary>
+  </entry>
+  <entry>
+    <title>レイドで貢献度より大事な「倒し切る人数」</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-raidnum" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-raidnum</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>レイドは倒し切ることが先。人数の断定はせず、ロビーの人数と弱点の揃い方で判断する順番を示す。</summary>
+  </entry>
+  <entry>
+    <title>天候ブースト個体をそのまま使う節約術</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-boostuse" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-boostuse</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>天候ブースト個体は捕まえた時点でレベルが高い。強化なしで即戦力にでき、ほしのすなの節約になる。</summary>
+  </entry>
+  <entry>
+    <title>ジム防衛で金ズリ防衛はできるのか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-goldrazz" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-goldrazz</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>遠隔できんのズリのみをあげればやる気は全回復するが無敵にはならない。コイン上限1日50との釣り合い。</summary>
+  </entry>
+  <entry>
+    <title>フレンド対戦で練習する意味</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-practice" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-practice</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>フレンド対戦は負けても何も減らない練習場。リーグ前の編成確認に使う。</summary>
+  </entry>
+  <entry>
+    <title>負けたレイドのパスは戻るのか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-passback" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-passback</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>パスは戻らないが、同じレイドの開催中は同じパスで何度でも再挑戦できる。開催が終われば終わり。</summary>
+  </entry>
+  <entry>
+    <title>レイドアワーに遅れて着いたら</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-raidhour" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-raidhour</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>毎週水曜18時〜19時。遅れて着いたら人の多い場所のジムだけ見る。ロビーが空なら入らない。</summary>
+  </entry>
+  <entry>
+    <title>招待レイドで抜けるタイミング</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-invite" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-invite</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>抜けるならロビーの最初の数秒で。開始直前の退出は、残った全員の戦力を落とす。</summary>
+  </entry>
+  <entry>
+    <title>イベント限定技は誰に付くのか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-legacymove" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-legacymove</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>限定技は期間中に条件を満たした個体にだけ付く。後付けの道はすごいわざマシンスペシャルだけ。</summary>
+  </entry>
+  <entry>
+    <title>チケットを買う前に見る所</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-ticket" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-ticket</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>買う前に見るのは期間、対象のポケモン、限定技の有無、自分の空き時間。遊べる時間で旨みを見積もる。</summary>
+  </entry>
+  <entry>
+    <title>シーズンが変わると何が入れ替わるのか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-season" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-season</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>シーズンが変わると野生、タマゴの中身、巣、リーグのカップが入れ替わる。終了前の受け取り確認が実務。</summary>
+  </entry>
+  <entry>
+    <title>大発生と巣の違い</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-nest" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-nest</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>巣は場所で見る、大発生は期間で見る。どちらもアメを短時間で貯める場という役割は同じ。</summary>
+  </entry>
+  <entry>
+    <title>イベント終了直前にやることリスト</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-eventend" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-eventend</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>終了直前は限定技のための進化、報酬の受け取り、ボーナス作業の駆け込みの3つ。終了30分前から片付ける。</summary>
+  </entry>
+  <entry>
+    <title>博士送りにしていい線引き、図鑑別</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-transfer" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-transfer</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>未登録の種は1体残す、通常種は個体値で切る、伝説・色違い・限定技・コスチュームは別枠。4段の線引き。</summary>
+  </entry>
+  <entry>
+    <title>色違いを送る前に確認する所</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-shinycheck" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-shinycheck</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>色違いを送る前に、限定技、コスチューム、イベント個体、交換需要の4点を確認する。</summary>
+  </entry>
+  <entry>
+    <title>図鑑の「見た」「捕まえた」の差</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-dex" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-dex</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>「見た」は遭遇でも増え、「捕まえた」はボックスに入れた数だけ増える。進み具合は捕まえたの数字で見る。</summary>
+  </entry>
+  <entry>
+    <title>ポケモンの名前変更で管理する手もある</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-nickname" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-nickname</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>名前の先頭に印を付けると役割で並ぶ。タグと役割は同じなので、どちらか1つに統一すれば足りる。</summary>
+  </entry>
+  <entry>
+    <title>交換コストのすな一覧をどう読むか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-tradecost" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-tradecost</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>交換コストは相手の登録状況と仲良し度の2軸で読む。表は自分の仲良し度の行から読む。</summary>
+  </entry>
+  <entry>
+    <title>ポストカードとビビヨンの模様集め</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-vivillon" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-vivillon</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>ギフトのポストカードをピン留めすると地域ごとの模様のメダルが進む。遠くのフレンドのギフトに価値が出る。</summary>
+  </entry>
+  <entry>
+    <title>モバイルバッテリーの容量の選び方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-battery" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-battery</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>容量はスマホの電池の何倍かで選ぶ。実効は表示の7割前後。普段用は10,000mAh級で満充電1.5〜2回分。</summary>
+  </entry>
+  <entry>
+    <title>スマホの熱対策、夏のレイド</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-heat" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-heat</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>直射日光を避ける、画面の明るさを下げる、充電しながら遊ばない。熱を持ったら端末も人も休ませる。</summary>
+  </entry>
+  <entry>
+    <title>夜に歩くときの明るさと安全</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-night" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-night</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>夜は車から見えることが大事。明るい道、片耳イヤホン、反射材1点。暗い場所で長居しない。</summary>
+  </entry>
+  <entry>
+    <title>写真を撮るときの許可とマナー</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-photo" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-photo</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>AR写真は撮れる場所でだけ撮る。他人の敷地、人が写る構図、撮影禁止の施設を避ける。</summary>
+  </entry>
+  <entry>
+    <title>データ通信量はどれくらいか ― 実測待ち、先に測り方を置く</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-data" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-data</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>実測値はまだ無い。測り方と判断基準だけを先に置いた記事。</summary>
+  </entry>
+  <entry>
+    <title>個体値0％と100％、実戦でどれだけ違うか ― 計算してみた</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-ivdiff" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-ivdiff</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>ミュウツーで計算。レベル40でCP3,697対4,178、攻撃の差は約5％。</summary>
+  </entry>
+  <entry>
+    <title>GOフェストとGOツアーは何が違うのか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-festtour" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-festtour</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>フェストは初登場の祭り、ツアーは地方の図鑑を埋める祭り。</summary>
+  </entry>
+  <entry>
+    <title>ワイルドエリアのような大型イベントの持ちもの</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-wildarea" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-wildarea</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>長時間・屋外・周回に合わせた持ちもの。買う物はほぼ無い。</summary>
+  </entry>
+  <entry>
+    <title>スタンプラリー系イベントの回り方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-stamprally" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-stamprally</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>順路と切り上げ時間を先に決めるのが型。</summary>
+  </entry>
+  <entry>
+    <title>限定ピカチュウは残すべきか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-pikachu" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-pikachu</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>残すのは色違い・高個体値・姿ごとの代表1匹まで。</summary>
+  </entry>
+  <entry>
+    <title>天気とイベントボーナスの重なり</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-weatherbonus" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-weatherbonus</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>軸が違うボーナスは重なり、同じ軸同士は重ならない。</summary>
+  </entry>
+  <entry>
+    <title>レイドデイの周回と休憩の配分</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-raidday" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-raidday</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>3時間で15〜22戦が計算上の上限。休憩を予定に入れる。</summary>
+  </entry>
+  <entry>
+    <title>伝説レイドでボールが何球もらえるか ― 内訳を計算した</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-raidballs" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-raidballs</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>8〜24球。内訳と、球数ごとの捕獲率の試算つき。</summary>
+  </entry>
+  <entry>
+    <title>捕獲チャレンジで焦らない投げ方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-catchcalm" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-catchcalm</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>残り球数できのみの配分を変える。</summary>
+  </entry>
+  <entry>
+    <title>コスチュームポケモンの置き場</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-costume" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-costume</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>代表制で枠を計算。イベント直後の見直しが効く。</summary>
+  </entry>
+  <entry>
+    <title>地域限定ポケモンは交換でしか埋まらないのか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-regional" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-regional</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>普段は交換、大型イベントで世界中に出る年がある。</summary>
+  </entry>
+  <entry>
+    <title>メダルの種類と、狙って取れるもの</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-medal" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-medal</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>実利はタイプ別メダルとプラチナメダルの2種類。</summary>
+  </entry>
+  <entry>
+    <title>ベストバディの勲章は飾りか実用か</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-bestbuddy" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-bestbuddy</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>リボンは飾り、実用はCPブースト。主力だけでいい。</summary>
+  </entry>
+  <entry>
+    <title>スクリーンショットで記録を残す</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-screenshot" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-screenshot</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>撮る場面を3つに固定する。</summary>
+  </entry>
+  <entry>
+    <title>2つ目のアカウントは規約上どうなのか ― 規約を読んだ</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-multiacct" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-multiacct</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>利用規約3.1が複数アカウントをチート行為の例として明記。</summary>
+  </entry>
+  <entry>
+    <title>遠距離交換の期間はいつ来るのか</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-tradedist" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-tradedist</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>決まった時期は無い。通常100m、イベントで40kmの実績あり。</summary>
+  </entry>
+  <entry>
+    <title>コレクションチャレンジの詰まりどころ</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-collection" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-collection</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>進化・交換・タマゴ条件の見落としが詰まりどころ。</summary>
+  </entry>
+  <entry>
+    <title>捨てられないポケモンを減らす考え方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-keepcriteria" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-keepcriteria</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>残す理由は使う・代表・材料の3つまで。</summary>
+  </entry>
+  <entry>
+    <title>月額で考えるチケットの損得</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-ticketcost" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-ticketcost</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>GOパスデラックスは年95.88ドル。月ごとに目玉で判断する。</summary>
+  </entry>
+  <entry>
+    <title>LUUPのようなシェア移動と歩数の兼ね合い</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-luup" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-luup</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>距離稼ぎとシェア移動は相性が悪い。区間を分ける。</summary>
+  </entry>
+  <entry>
+    <title>旅行先でギフトを集める意味</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#a-gift" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#a-gift</id>
+    <published>2026-11-27T09:00:00+09:00</published>
+    <updated>2026-11-27T09:00:00+09:00</updated>
+    <summary>模様集めと、300km交換タスクのための距離の仕込み。</summary>
+  </entry>
+  <entry>
+    <title>遠征 ― 近所の散歩が、そのまま旅になる</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#expedition" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#expedition</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>遠征の節の入口。装備、費用と予約、海外の注意点、地域限定、スタンプラリーの5本への導線。</summary>
+  </entry>
+  <entry>
+    <title>遠征の基本装備と段取り ― 電池・通信・荷物の3点だけ</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#exp-gear" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#exp-gear</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>遠征の装備は電池・通信・荷物の3点。出発から逆算する段取りつき。</summary>
+  </entry>
+  <entry>
+    <title>国内イベント遠征の費用と予約の順番 ― チケット→交通→宿</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#exp-domestic" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#exp-domestic</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>予約はチケット→交通→宿の順。費用は4項目で見積もる試算例つき。</summary>
+  </entry>
+  <entry>
+    <title>海外イベント遠征の注意点 ― 時差・通信・支払い・治安</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#exp-overseas" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#exp-overseas</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>時差、eSIMと現地通信、支払い、治安。出典は外務省たびレジ、確認日2026年11月28日。</summary>
+  </entry>
+  <entry>
+    <title>地域限定ポケモンを遠征で狙うときの考え方</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#exp-regional" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#exp-regional</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>場所・期間・保険の3点セットで遠征を組む考え方。</summary>
+  </entry>
+  <entry>
+    <title>スタンプラリー遠征の回り方 ― 組み立て例つき</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#exp-stamp" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#exp-stamp</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>前日に順路と切り上げを決める型。調べた情報で組んだ組み立て例つき。</summary>
+  </entry>
+  <entry>
+    <title>English Corner — Pokémon GO in Japan, for visiting players</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#english" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#english</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>英語コーナーの入り口。日本で遊ぶ海外プレイヤー向けの案内。</summary>
+  </entry>
+  <entry>
+    <title>Playing Pokémon GO in Japan — The Basics</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#en-japan-basics" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#en-japan-basics</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>Time zone, connectivity, regionals, gifts, and manners for visiting players.</summary>
+  </entry>
+  <entry>
+    <title>Joining Events in Japan</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#en-events" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#en-events</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>Event types, tickets, raid lobbies, and booking order for events in Japan.</summary>
+  </entry>
+  <entry>
+    <title>Stamp Rallies in Japan — How They Work</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#en-stamp-rally" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#en-stamp-rally</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>How stamp rallies work and how to plan a route.</summary>
+  </entry>
+  <entry>
+    <title>Poké Lids — Pokémon Manhole Covers as a Trip Plan</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#en-pokefuta" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#en-pokefuta</id>
+    <published>2026-11-28T09:00:00+09:00</published>
+    <updated>2026-11-28T09:00:00+09:00</updated>
+    <summary>Poké Lids are Pokémon manhole covers and PokéStops. Plan by town cluster. Source: official Poké Lids site.</summary>
+  </entry>
+  <entry>
+    <title>ウィローに送られたのは何匹か ― 総数を推定して、大きさとデータ量に換算した</title>
+    <link href="https://futamania.github.io/hakase-ni-okuruna/#willow-lab" />
+    <id>https://futamania.github.io/hakase-ni-okuruna/#willow-lab</id>
+    <published>2026-11-28T12:00:00+09:00</published>
+    <updated>2026-11-28T12:00:00+09:00</updated>
+    <summary>ウィロー博士に送られたポケモンの総数を、公式発表の累計捕獲数から逆算した推定記事。推定は約9,400億匹。大きさ・重さ・データ量への換算と、送られた先の管理の形の推定つき。</summary>
+  </entry>
+</feed>
