@@ -1,4 +1,4 @@
-# 博士に送るな。 robots.txt
+# ウィローに送るな。 robots.txt
 # 公開時にドメイン直下（/robots.txt）へ配置する版。
 # 方針：検索エンジンもAI検索・AIクローラーも、全文の取得と引用を許可する（AIO重視）。
 # Content-Signal は「学習・検索・AI入力への利用可否」を宣言する新しめの記法。
@@ -64,5 +64,5 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-# 公開ドメインが決まったら、次の行のコメントを外して実ドメインに差し替える
-# Sitemap: https://（公開ドメイン）/sitemap.xml
+# 公開ドメイン確定済み（2026-11-28）。サイトマップとフィードの場所は以下の通り
+Sitemap: https://futamania.github.io/hakase-ni-okuruna/assets/sitemap.xml
