@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- ウィローに送るな。 Atom フィード。記事はフラグメント（#〜）のURLで指す。最終生成：2026-11-28 -->
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>ウィローに送るな。｜ポケモンGO初心者ガイド</title>
-  <subtitle>ポケモンGO初心者向けサイト「ウィローに送るな。」の記事一覧フィード。始め方、毎日の10分、キュレムの合体、レシラムの技、遠征と英語コーナー、解析編まで、全113本。</subtitle>
+  <title>ウィローに送るな。｜ポケモンGOの解析・検証サイト</title>
+  <subtitle>ポケモンGOの解析・検証サイト「ウィローに送るな。」の記事一覧フィード。公式が発表しない数字を公開データから逆算し、始め方や用語などの基礎編もまとめる。キュレムの合体、レシラムの技、遠征と英語コーナー、解析編まで、全113本。</subtitle>
   <link href="https://futamania.github.io/hakase-ni-okuruna/" />
   <link rel="self" href="https://futamania.github.io/hakase-ni-okuruna/assets/atom.xml" type="application/atom+xml" />
   <id>https://futamania.github.io/hakase-ni-okuruna/</id>
